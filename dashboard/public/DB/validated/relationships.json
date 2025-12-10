@@ -1,0 +1,469 @@
+[
+  {
+    "start_id": "dept:cal-poly-humboldt:department-of-forestry-fire-and-rangeland",
+    "end_id": "univ-cal-poly-humboldt",
+    "type": "PART_OF",
+    "properties": {}
+  },
+  {
+    "start_id": "dept:cal-poly-san-luis-obispo:college-of-agriculture-food-and-environm",
+    "end_id": "univ-cal-poly-san-luis-obispo",
+    "type": "PART_OF",
+    "properties": {}
+  },
+  {
+    "start_id": "dept:cal-poly-san-luis-obispo:college-of-engineering",
+    "end_id": "univ-cal-poly-san-luis-obispo",
+    "type": "PART_OF",
+    "properties": {}
+  },
+  {
+    "start_id": "dept:clemson-university:environmental-and-natural-resources",
+    "end_id": "univ-clemson-university",
+    "type": "PART_OF",
+    "properties": {}
+  },
+  {
+    "start_id": "dept:clemson-university:forestry",
+    "end_id": "univ-clemson-university",
+    "type": "PART_OF",
+    "properties": {}
+  },
+  {
+    "start_id": "dept:clemson-university:geography",
+    "end_id": "univ-clemson-university",
+    "type": "PART_OF",
+    "properties": {}
+  },
+  {
+    "start_id": "dept:colorado-state-university:department-of-computer-science",
+    "end_id": "univ-colorado-state-university",
+    "type": "PART_OF",
+    "properties": {}
+  },
+  {
+    "start_id": "dept:colorado-state-university:department-of-forest-and-rangeland-stew",
+    "end_id": "univ-colorado-state-university",
+    "type": "PART_OF",
+    "properties": {}
+  },
+  {
+    "start_id": "dept:colorado-state-university:warner-college-of-natural-resources",
+    "end_id": "univ-colorado-state-university",
+    "type": "PART_OF",
+    "properties": {}
+  },
+  {
+    "start_id": "dept:duke-university:nicholas-school-of-the-environment",
+    "end_id": "univ-duke-university",
+    "type": "PART_OF",
+    "properties": {}
+  },
+  {
+    "start_id": "dept:michigan-state-university:college-of-agriculture-and-natural-resou",
+    "end_id": "univ-michigan-state-university",
+    "type": "PART_OF",
+    "properties": {}
+  },
+  {
+    "start_id": "dept:michigan-technological-university:department-of-computer-science",
+    "end_id": "univ-michigan-technological-university",
+    "type": "PART_OF",
+    "properties": {}
+  },
+  {
+    "start_id": "dept:mississippi-state-university:college-of-forest-resources",
+    "end_id": "univ-mississippi-state-university",
+    "type": "PART_OF",
+    "properties": {}
+  },
+  {
+    "start_id": "dept:northern-arizona-university:forestry",
+    "end_id": "univ-northern-arizona-university",
+    "type": "PART_OF",
+    "properties": {}
+  },
+  {
+    "start_id": "dept:northern-arizona-university:geospatial-science-and-planning",
+    "end_id": "univ-northern-arizona-university",
+    "type": "PART_OF",
+    "properties": {}
+  },
+  {
+    "start_id": "dept:oregon-state-university:college-of-forestry",
+    "end_id": "univ-oregon-state-university",
+    "type": "PART_OF",
+    "properties": {}
+  },
+  {
+    "start_id": "prog:cal-poly-humboldt:--",
+    "end_id": "dept:cal-poly-humboldt:department-of-forestry-fire-and-rangeland",
+    "type": "OFFERED_BY",
+    "properties": {}
+  },
+  {
+    "start_id": "prog:colorado-state-university:--",
+    "end_id": "dept:colorado-state-university:department-of-forest-and-rangeland-stew",
+    "type": "OFFERED_BY",
+    "properties": {}
+  },
+  {
+    "start_id": "prog:duke-university:--",
+    "end_id": "dept:duke-university:nicholas-school-of-the-environment",
+    "type": "OFFERED_BY",
+    "properties": {}
+  },
+  {
+    "start_id": "prog:university-of-montana:--",
+    "end_id": "dept:university-of-montana:w-a-franke-college-of-forestry-and-conser",
+    "type": "OFFERED_BY",
+    "properties": {}
+  },
+  {
+    "start_id": "prog:university-of-washington:--",
+    "end_id": "dept:university-of-washington:school-of-environmental-and-forest-scien",
+    "type": "OFFERED_BY",
+    "properties": {}
+  },
+  {
+    "start_id": "prog:cal-poly-humboldt:--",
+    "end_id": "univ-cal-poly-humboldt",
+    "type": "OFFERED_BY",
+    "properties": {}
+  },
+  {
+    "start_id": "prog:colorado-state-university:--",
+    "end_id": "univ-colorado-state-university",
+    "type": "OFFERED_BY",
+    "properties": {}
+  },
+  {
+    "start_id": "prog:duke-university:--",
+    "end_id": "univ-duke-university",
+    "type": "OFFERED_BY",
+    "properties": {}
+  },
+  {
+    "start_id": "prog:state-university-of-new-york--esf:--",
+    "end_id": "univ-state-university-of-new-york-college-of-environmental-science-and-forestry",
+    "type": "OFFERED_BY",
+    "properties": {}
+  },
+  {
+    "start_id": "prog:university-of-montana:--",
+    "end_id": "univ-university-of-montana",
+    "type": "OFFERED_BY",
+    "properties": {}
+  },
+  {
+    "start_id": "prog:university-of-washington:--",
+    "end_id": "univ-university-of-washington",
+    "type": "OFFERED_BY",
+    "properties": {}
+  },
+  {
+    "start_id": "course:univ-cal-poly-san-luis-obispo:BRAE:345",
+    "end_id": "prog:cal-poly-san-luis-obispo:--",
+    "type": "PART_OF",
+    "properties": {
+      "offered_by_forestry_unit": false,
+      "status": "unknown",
+      "ai_related": true,
+      "ai_tags": "['Remote Sensing']",
+      "cross_listed": true
+    }
+  },
+  {
+    "start_id": "course:univ-cal-poly-san-luis-obispo:GEOG:218",
+    "end_id": "prog:cal-poly-san-luis-obispo:--",
+    "type": "PART_OF",
+    "properties": {
+      "offered_by_forestry_unit": false,
+      "status": "core",
+      "ai_related": true,
+      "ai_tags": "['GIS']",
+      "cross_listed": true
+    }
+  },
+  {
+    "start_id": "course:univ-cal-poly-san-luis-obispo:NR:418",
+    "end_id": "prog:cal-poly-san-luis-obispo:--",
+    "type": "PART_OF",
+    "properties": {
+      "offered_by_forestry_unit": true,
+      "status": "core",
+      "ai_related": true,
+      "ai_tags": "['GIS']",
+      "cross_listed": true
+    }
+  },
+  {
+    "start_id": "course:univ-cal-poly-san-luis-obispo:CSC:480",
+    "end_id": "prog:cal-poly-san-luis-obispo:--",
+    "type": "PART_OF",
+    "properties": {
+      "offered_by_forestry_unit": false,
+      "status": "elective",
+      "ai_related": true,
+      "ai_tags": "['AI']",
+      "cross_listed": false
+    }
+  },
+  {
+    "start_id": "course:univ-cal-poly-san-luis-obispo:CSC:481",
+    "end_id": "prog:cal-poly-san-luis-obispo:--",
+    "type": "PART_OF",
+    "properties": {
+      "offered_by_forestry_unit": false,
+      "status": "core",
+      "ai_related": true,
+      "cross_listed": false
+    }
+  },
+  {
+    "start_id": "course:univ-cal-poly-san-luis-obispo:CSC:587",
+    "end_id": "prog:cal-poly-san-luis-obispo:--",
+    "type": "PART_OF",
+    "properties": {
+      "offered_by_forestry_unit": false,
+      "status": "elective",
+      "ai_related": true,
+      "ai_tags": "['AI']",
+      "cross_listed": false
+    }
+  },
+  {
+    "start_id": "fac-yu-wei",
+    "end_id": "dept:colorado-state-university:department-of-forest-and-rangeland-stew",
+    "type": "MEMBER_OF",
+    "properties": {}
+  },
+  {
+    "start_id": "fac-jody-vogeler",
+    "end_id": "dept:colorado-state-university:department-of-forest-and-rangeland-stew",
+    "type": "MEMBER_OF",
+    "properties": {}
+  },
+  {
+    "start_id": "fac-kyle-horton",
+    "end_id": "dept:colorado-state-university:warner-college-of-natural-resources",
+    "type": "MEMBER_OF",
+    "properties": {}
+  },
+  {
+    "start_id": "fac-zhu-hua-ning",
+    "end_id": "dept:southern-university-a-m-college:department-of-forestry",
+    "type": "MEMBER_OF",
+    "properties": {}
+  },
+  {
+    "start_id": "fac-yaw-twumasi",
+    "end_id": "dept:southern-university-a-m-college:department-of-forestry",
+    "type": "MEMBER_OF",
+    "properties": {}
+  },
+  {
+    "start_id": "fac-gillian-galford",
+    "end_id": "dept:university-of-vermont:college-of-engineering-and-mathematical-s",
+    "type": "MEMBER_OF",
+    "properties": {}
+  },
+  {
+    "start_id": "fac-asim-zia",
+    "end_id": "dept:university-of-vermont:college-of-engineering-and-mathematical-s",
+    "type": "MEMBER_OF",
+    "properties": {}
+  },
+  {
+    "start_id": "fac-timothy-m-young",
+    "end_id": "dept:university-of-tennessee:department-of-forestry",
+    "type": "MEMBER_OF",
+    "properties": {}
+  },
+  {
+    "start_id": "fac-hao-gan",
+    "end_id": "dept:university-of-tennessee:department-of-forestry",
+    "type": "MEMBER_OF",
+    "properties": {}
+  },
+  {
+    "start_id": "fac-alabama-a-m-university-wubishet-tadesse",
+    "end_id": "dept:alabama-a-m-university:department-of-forestry",
+    "type": "MEMBER_OF",
+    "properties": {}
+  },
+  {
+    "start_id": "fac-alabama-a-m-university-ranjani-kulawardhana",
+    "end_id": "dept:alabama-a-m-university:department-of-forestry",
+    "type": "MEMBER_OF",
+    "properties": {}
+  },
+  {
+    "start_id": "fac-oregon-state-university-michael-wing",
+    "end_id": "dept:oregon-state-university:college-of-forestry",
+    "type": "MEMBER_OF",
+    "properties": {}
+  },
+  {
+    "start_id": "fac-oregon-state-university-bogdan-strimbu",
+    "end_id": "dept:oregon-state-university:college-of-forestry",
+    "type": "MEMBER_OF",
+    "properties": {}
+  },
+  {
+    "start_id": "center-university-of-georgia-center-for-geospatial-research-cgr",
+    "end_id": "univ-university-of-georgia",
+    "type": "HAS_CENTER",
+    "properties": {}
+  },
+  {
+    "start_id": "center-university-of-georgia-institute-for-artificial-intelligence",
+    "end_id": "univ-university-of-georgia",
+    "type": "HAS_CENTER",
+    "properties": {}
+  },
+  {
+    "start_id": "center-utah-state-university-rs-gis-laboratory",
+    "end_id": "univ-utah-state-university",
+    "type": "HAS_CENTER",
+    "properties": {}
+  },
+  {
+    "start_id": "center-duke-university-marine-robotics-and-remote-sensing-marss-lab",
+    "end_id": "univ-duke-university",
+    "type": "HAS_CENTER",
+    "properties": {}
+  },
+  {
+    "start_id": "center-university-of-new-hampshire-earth-systems-research-center-esrc",
+    "end_id": "univ-university-of-new-hampshire",
+    "type": "HAS_CENTER",
+    "properties": {}
+  },
+  {
+    "start_id": "center-west-virginia-university-natural-resource-analysis-center-nrac",
+    "end_id": "univ-west-virginia-university",
+    "type": "HAS_CENTER",
+    "properties": {}
+  },
+  {
+    "start_id": "center-university-of-washington-escience-institute",
+    "end_id": "univ-university-of-washington",
+    "type": "HAS_CENTER",
+    "properties": {}
+  },
+  {
+    "start_id": "center-university-of-washington-computing-for-the-environment-cs4env",
+    "end_id": "univ-university-of-washington",
+    "type": "HAS_CENTER",
+    "properties": {}
+  },
+  {
+    "start_id": "center-university-of-maine-umaine-ai-initiative",
+    "end_id": "univ-university-of-maine",
+    "type": "HAS_CENTER",
+    "properties": {}
+  },
+  {
+    "start_id": "center-university-of-maine-arcsim-advanced-research-computing",
+    "end_id": "univ-university-of-maine",
+    "type": "HAS_CENTER",
+    "properties": {}
+  },
+  {
+    "start_id": "center-texas-a-m-university-texas-a-m-institute-of-data-science-tamids",
+    "end_id": "univ-texas-a-m-university",
+    "type": "HAS_CENTER",
+    "properties": {}
+  },
+  {
+    "start_id": "center-texas-a-m-university-center-for-geospatial-sciences-applications-technology-geosat",
+    "end_id": "univ-texas-a-m-university",
+    "type": "HAS_CENTER",
+    "properties": {}
+  },
+  {
+    "start_id": "center-texas-a-m-university-high-performance-research-computing-hprc",
+    "end_id": "univ-texas-a-m-university",
+    "type": "HAS_CENTER",
+    "properties": {}
+  },
+  {
+    "start_id": "center-pennsylvania-state-university-icds-roar-supercomputing",
+    "end_id": "univ-pennsylvania-state-university",
+    "type": "HAS_CENTER",
+    "properties": {}
+  },
+  {
+    "start_id": "center-pennsylvania-state-university-institute-for-computational-and-data-sciences",
+    "end_id": "univ-pennsylvania-state-university",
+    "type": "HAS_CENTER",
+    "properties": {}
+  },
+  {
+    "start_id": "center-salish-kootenai-college-indigenous-research-center-irc",
+    "end_id": "univ-salish-kootenai-college",
+    "type": "HAS_CENTER",
+    "properties": {}
+  },
+  {
+    "start_id": "center-clemson-university-artificial-intelligence-research-institute-for-science-and-engineering-airise",
+    "end_id": "univ-clemson-university",
+    "type": "HAS_CENTER",
+    "properties": {}
+  },
+  {
+    "start_id": "center-clemson-university-clemson-center-for-geospatial-technologies-ccgt",
+    "end_id": "univ-clemson-university",
+    "type": "HAS_CENTER",
+    "properties": {}
+  },
+  {
+    "start_id": "center-alabama-a-m-university-usfs-partnership-co-located",
+    "end_id": "univ-alabama-a-m-university",
+    "type": "HAS_CENTER",
+    "properties": {}
+  },
+  {
+    "start_id": "fac-gillian-galford",
+    "end_id": "dept:university-of-vermont:college-of-engineering-and-mathematical-s",
+    "type": "JOINT_APPOINTMENT",
+    "properties": {}
+  },
+  {
+    "start_id": "fac-asim-zia",
+    "end_id": "dept:university-of-vermont:college-of-engineering-and-mathematical-s",
+    "type": "JOINT_APPOINTMENT",
+    "properties": {}
+  },
+  {
+    "start_id": "fac-kyle-horton",
+    "end_id": "dept:colorado-state-university:warner-college-of-natural-resources",
+    "type": "JOINT_APPOINTMENT",
+    "properties": {}
+  },
+  {
+    "start_id": "fac-yu-wei",
+    "end_id": "dept:colorado-state-university:department-of-forest-and-rangeland-stew",
+    "type": "JOINT_APPOINTMENT",
+    "properties": {}
+  },
+  {
+    "start_id": "fac-jody-vogeler",
+    "end_id": "dept:colorado-state-university:department-of-forest-and-rangeland-stew",
+    "type": "JOINT_APPOINTMENT",
+    "properties": {}
+  },
+  {
+    "start_id": "fac-timothy-m-young",
+    "end_id": "dept:university-of-tennessee:department-of-forestry",
+    "type": "JOINT_APPOINTMENT",
+    "properties": {}
+  },
+  {
+    "start_id": "fac-hao-gan",
+    "end_id": "dept:university-of-tennessee:department-of-forestry",
+    "type": "JOINT_APPOINTMENT",
+    "properties": {}
+  }
+]

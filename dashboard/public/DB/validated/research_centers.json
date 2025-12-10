@@ -1,0 +1,1019 @@
+[
+  {
+    "id": "center-university-of-georgia-center-for-geospatial-research-cgr",
+    "name": "Center for Geospatial Research (CGR)",
+    "focus": "Geospatial",
+    "tags": [
+      "GIS",
+      "Remote Sensing",
+      "Data Science"
+    ],
+    "university_id": "univ-university-of-georgia"
+  },
+  {
+    "id": "center-university-of-georgia-harley-langdale-jr-center-for-forest-business-cfb",
+    "name": "Harley Langdale Jr. Center for Forest Business (CFB)",
+    "focus": "Forest Business",
+    "tags": [],
+    "university_id": "univ-university-of-georgia"
+  },
+  {
+    "id": "center-university-of-georgia-plantation-management-research-cooperative-pmrc",
+    "name": "Plantation Management Research Cooperative (PMRC)",
+    "focus": "Forest Biometrics",
+    "tags": [],
+    "university_id": "univ-university-of-georgia"
+  },
+  {
+    "id": "center-university-of-georgia-institute-for-artificial-intelligence",
+    "name": "Institute for Artificial Intelligence",
+    "focus": "AI",
+    "tags": [
+      "AI",
+      "Machine Learning",
+      "Data Science"
+    ],
+    "university_id": "univ-university-of-georgia"
+  },
+  {
+    "id": "center-utah-state-university-rs-gis-laboratory",
+    "name": "RS/GIS Laboratory",
+    "focus": "Geospatial",
+    "tags": [
+      "GIS",
+      "Remote Sensing"
+    ],
+    "university_id": "univ-utah-state-university"
+  },
+  {
+    "id": "center-duke-university-marine-robotics-and-remote-sensing-marss-lab",
+    "name": "Marine Robotics and Remote Sensing (MARSS) Lab",
+    "focus": "UAS/Remote Sensing",
+    "tags": [
+      "Drones",
+      "Remote Sensing",
+      "Data Science"
+    ],
+    "university_id": "univ-duke-university"
+  },
+  {
+    "id": "center-university-of-new-hampshire-earth-systems-research-center-esrc",
+    "name": "Earth Systems Research Center (ESRC)",
+    "focus": "Geospatial",
+    "tags": [
+      "GIS",
+      "Remote Sensing",
+      "Data Science"
+    ],
+    "university_id": "univ-university-of-new-hampshire"
+  },
+  {
+    "id": "center-west-virginia-university-natural-resource-analysis-center-nrac",
+    "name": "Natural Resource Analysis Center (NRAC)",
+    "focus": "Geospatial",
+    "tags": [
+      "GIS",
+      "Remote Sensing"
+    ],
+    "university_id": "univ-west-virginia-university"
+  },
+  {
+    "id": "center-university-of-washington-escience-institute",
+    "name": "eScience Institute",
+    "focus": "Data Science",
+    "tags": [
+      "AI",
+      "Machine Learning",
+      "Data Science"
+    ],
+    "university_id": "univ-university-of-washington"
+  },
+  {
+    "id": "center-university-of-washington-computing-for-the-environment-cs4env",
+    "name": "Computing for the Environment (CS4Env)",
+    "focus": "Interdisciplinary",
+    "tags": [
+      "AI",
+      "Data Science",
+      "Remote Sensing"
+    ],
+    "university_id": "univ-university-of-washington"
+  },
+  {
+    "id": "center-university-of-maine-umaine-ai-initiative",
+    "name": "UMaine AI Initiative",
+    "focus": "AI",
+    "tags": [
+      "AI",
+      "Machine Learning",
+      "Data Science"
+    ],
+    "university_id": "univ-university-of-maine"
+  },
+  {
+    "id": "center-university-of-maine-arcsim-advanced-research-computing",
+    "name": "ARCSIM (Advanced Research Computing)",
+    "focus": "HPC",
+    "tags": [
+      "AI",
+      "Data Science"
+    ],
+    "university_id": "univ-university-of-maine"
+  },
+  {
+    "id": "center-texas-a-m-university-texas-a-m-institute-of-data-science-tamids",
+    "name": "Texas A&M Institute of Data Science (TAMIDS)",
+    "focus": "Data Science",
+    "tags": [
+      "AI",
+      "Machine Learning",
+      "Data Science"
+    ],
+    "university_id": "univ-texas-a-m-university"
+  },
+  {
+    "id": "center-texas-a-m-university-center-for-geospatial-sciences-applications-technology-geosat",
+    "name": "Center for Geospatial Sciences, Applications & Technology (GEOSAT)",
+    "focus": "Geospatial",
+    "tags": [
+      "GIS",
+      "Remote Sensing",
+      "GeoAI"
+    ],
+    "university_id": "univ-texas-a-m-university"
+  },
+  {
+    "id": "center-texas-a-m-university-high-performance-research-computing-hprc",
+    "name": "High Performance Research Computing (HPRC)",
+    "focus": "HPC",
+    "tags": [
+      "AI",
+      "Data Science"
+    ],
+    "university_id": "univ-texas-a-m-university"
+  },
+  {
+    "id": "center-pennsylvania-state-university-icds-roar-supercomputing",
+    "name": "ICDS Roar Supercomputing",
+    "focus": "HPC",
+    "tags": [
+      "AI",
+      "Data Science"
+    ],
+    "university_id": "univ-pennsylvania-state-university"
+  },
+  {
+    "id": "center-pennsylvania-state-university-institute-for-computational-and-data-sciences",
+    "name": "Institute for Computational and Data Sciences",
+    "focus": "Data Science",
+    "tags": [
+      "AI",
+      "Machine Learning",
+      "Data Science",
+      "HPC"
+    ],
+    "university_id": "univ-pennsylvania-state-university"
+  },
+  {
+    "id": "center-salish-kootenai-college-indigenous-research-center-irc",
+    "name": "Indigenous Research Center (IRC)",
+    "focus": "Indigenous research; GIS/RS use cases",
+    "tags": [
+      "Remote Sensing",
+      "GIS",
+      "Data Science"
+    ],
+    "university_id": "univ-salish-kootenai-college"
+  },
+  {
+    "id": "center-clemson-university-artificial-intelligence-research-institute-for-science-and-engineering-airise",
+    "name": "Artificial Intelligence Research Institute for Science and Engineering (AIRISE)",
+    "focus": "AI research and education",
+    "tags": [
+      "AI",
+      "Machine Learning",
+      "Data Science"
+    ],
+    "university_id": "univ-clemson-university"
+  },
+  {
+    "id": "center-clemson-university-clemson-center-for-geospatial-technologies-ccgt",
+    "name": "Clemson Center for Geospatial Technologies (CCGT)",
+    "focus": "Campus GIS training and workshops",
+    "tags": [
+      "GIS",
+      "Spatial Analysis",
+      "Data Science"
+    ],
+    "university_id": "univ-clemson-university"
+  },
+  {
+    "id": "center-alabama-a-m-university-usfs-partnership-co-located",
+    "name": "USFS Partnership (Co-located)",
+    "focus": "Agency collaboration for forestry research",
+    "tags": [
+      "Remote Sensing",
+      "GIS",
+      "Wildlife"
+    ],
+    "university_id": "univ-alabama-a-m-university"
+  },
+  {
+    "id": "center-louisiana-state-university-center-for-computation-technology-cct",
+    "name": "Center for Computation & Technology (CCT)",
+    "focus": "HPC and computational research",
+    "tags": [
+      "AI",
+      "Data Science",
+      "HPC"
+    ],
+    "university_id": "univ-louisiana-state-university"
+  },
+  {
+    "id": "center-louisiana-state-university-institute-for-energy-innovation-iei",
+    "name": "Institute for Energy Innovation (IEI)",
+    "focus": "Applied AI in energy",
+    "tags": [
+      "AI",
+      "Data Science"
+    ],
+    "university_id": "univ-louisiana-state-university"
+  },
+  {
+    "id": "center-louisiana-state-university-lsu-agcenter-digital-agriculture",
+    "name": "LSU AgCenter Digital Agriculture",
+    "focus": "AI/ML in agriculture",
+    "tags": [
+      "AI",
+      "Machine Learning",
+      "Remote Sensing",
+      "Data Science"
+    ],
+    "university_id": "univ-louisiana-state-university"
+  },
+  {
+    "id": "center-north-carolina-state-university-center-for-geospatial-analytics-cga",
+    "name": "Center for Geospatial Analytics (CGA)",
+    "focus": "Spatial data science and GeoAI",
+    "tags": [
+      "GIS",
+      "Remote Sensing",
+      "AI",
+      "Machine Learning",
+      "Data Science"
+    ],
+    "university_id": "univ-north-carolina-state-university"
+  },
+  {
+    "id": "center-north-carolina-state-university-data-science-ai-academy-dsa",
+    "name": "Data Science & AI Academy (DSA)",
+    "focus": "University-wide AI/DS hub",
+    "tags": [
+      "AI",
+      "Machine Learning",
+      "Data Science"
+    ],
+    "university_id": "univ-north-carolina-state-university"
+  },
+  {
+    "id": "center-oregon-state-university-aerial-information-systems-laboratory-aisl",
+    "name": "Aerial Information Systems Laboratory (AISL)",
+    "focus": "UAS, lidar, precision forestry",
+    "tags": [
+      "Remote Sensing",
+      "UAS",
+      "GIS",
+      "Data Science"
+    ],
+    "university_id": "univ-oregon-state-university"
+  },
+  {
+    "id": "center-oregon-state-university-environmental-remote-sensing-applications-lab-ersal",
+    "name": "Environmental Remote Sensing Applications Lab (ERSAL)",
+    "focus": "Remote sensing applications",
+    "tags": [
+      "Remote Sensing",
+      "GIS"
+    ],
+    "university_id": "univ-oregon-state-university"
+  },
+  {
+    "id": "center-oregon-state-university-center-for-quantitative-life-sciences-cqls",
+    "name": "Center for Quantitative Life Sciences (CQLS)",
+    "focus": "Bioinformatics & data science",
+    "tags": [
+      "AI",
+      "Machine Learning",
+      "Data Science"
+    ],
+    "university_id": "univ-oregon-state-university"
+  },
+  {
+    "id": "center-university-of-california-berkeley-berkeley-institute-for-data-science-bids",
+    "name": "Berkeley Institute for Data Science (BIDS)",
+    "focus": "Data science methods and practice",
+    "tags": [
+      "AI",
+      "Machine Learning",
+      "Data Science"
+    ],
+    "university_id": "univ-university-of-california-berkeley"
+  },
+  {
+    "id": "center-university-of-california-berkeley-bair-lab",
+    "name": "BAIR Lab",
+    "focus": "Foundational AI research",
+    "tags": [
+      "AI",
+      "Machine Learning"
+    ],
+    "university_id": "univ-university-of-california-berkeley"
+  },
+  {
+    "id": "center-university-of-california-berkeley-schmidt-data-science-environment-center-dse",
+    "name": "Schmidt Data Science & Environment Center (DSE)",
+    "focus": "Env. data science (Rausser + CDSS)",
+    "tags": [
+      "AI",
+      "Data Science",
+      "Remote Sensing"
+    ],
+    "university_id": "univ-university-of-california-berkeley"
+  },
+  {
+    "id": "center-university-of-california-berkeley-geospatial-innovation-facility-gif",
+    "name": "Geospatial Innovation Facility (GIF)",
+    "focus": "GIS/Remote Sensing training and services",
+    "tags": [
+      "GIS",
+      "Remote Sensing"
+    ],
+    "university_id": "univ-university-of-california-berkeley"
+  },
+  {
+    "id": "center-michigan-state-university-institute-for-cyber-enabled-research-icer",
+    "name": "Institute for Cyber-Enabled Research (ICER)",
+    "focus": "HPCC for research",
+    "tags": [
+      "AI",
+      "Data Science",
+      "HPC"
+    ],
+    "university_id": "univ-michigan-state-university"
+  },
+  {
+    "id": "center-michigan-state-university-forest-carbon-climate-program-fccp",
+    "name": "Forest Carbon & Climate Program (FCCP)",
+    "focus": "Forestry + climate modeling",
+    "tags": [
+      "Data Science",
+      "Modeling"
+    ],
+    "university_id": "univ-michigan-state-university"
+  },
+  {
+    "id": "center-michigan-state-university-quantitative-fisheries-center",
+    "name": "Quantitative Fisheries Center",
+    "focus": "Fisheries Management",
+    "tags": [
+      "Data Science",
+      "Modeling",
+      "Statistics"
+    ],
+    "university_id": "univ-michigan-state-university"
+  },
+  {
+    "id": "center-auburn-university-geospatial-environmental-informatics-gei-group",
+    "name": "Geospatial & Environmental Informatics (GEI) Group",
+    "focus": "Geospatial analytics and modeling",
+    "tags": [
+      "Remote Sensing",
+      "GIS",
+      "AI",
+      "Machine Learning"
+    ],
+    "university_id": "univ-auburn-university"
+  },
+  {
+    "id": "center-northern-arizona-university-ecological-restoration-institute-eri",
+    "name": "Ecological Restoration Institute (ERI)",
+    "focus": "Forest restoration research",
+    "tags": [
+      "Remote Sensing",
+      "GIS",
+      "Data Science"
+    ],
+    "university_id": "univ-northern-arizona-university"
+  },
+  {
+    "id": "center-northern-arizona-university-siccs-school-of-informatics-computing-cyber-systems",
+    "name": "SICCS (School of Informatics, Computing & Cyber Systems)",
+    "focus": "AI/ML and informatics research",
+    "tags": [
+      "AI",
+      "Machine Learning",
+      "Data Science"
+    ],
+    "university_id": "univ-northern-arizona-university"
+  },
+  {
+    "id": "center-northern-arizona-university-monsoon-hpc-cluster",
+    "name": "Monsoon HPC Cluster",
+    "focus": "GPU-enabled cluster",
+    "tags": [
+      "HPC",
+      "AI"
+    ],
+    "university_id": "univ-northern-arizona-university"
+  },
+  {
+    "id": "center-colorado-state-university-natural-resource-ecology-laboratory",
+    "name": "Natural Resource Ecology Laboratory (NREL)",
+    "focus": "Ecosystem Science",
+    "tags": [
+      "Modeling",
+      "Data Science",
+      "Climate Change"
+    ],
+    "university_id": "univ-colorado-state-university"
+  },
+  {
+    "id": "center-colorado-state-university-data-science-research-institute",
+    "name": "Data Science Research Institute (DSRI)",
+    "focus": "Data Science",
+    "tags": [
+      "AI",
+      "Machine Learning",
+      "HPC"
+    ],
+    "university_id": "univ-colorado-state-university"
+  },
+  {
+    "id": "center-purdue-university-institute-for-a-sustainable-future",
+    "name": "Institute for a Sustainable Future",
+    "focus": "Sustainability",
+    "tags": [
+      "Data Science",
+      "Modeling",
+      "Climate Change"
+    ],
+    "university_id": "univ-purdue-university"
+  },
+  {
+    "id": "center-university-of-minnesota-institute-on-the-environment",
+    "name": "Institute on the Environment (IonE)",
+    "focus": "Sustainability",
+    "tags": [
+      "Data Science",
+      "Modeling",
+      "Climate Change"
+    ],
+    "university_id": "univ-university-of-minnesota"
+  },
+  {
+    "id": "center-university-of-minnesota-ai-institute-for-climate-land-interactions-mitigation-adaptation-and-sustainability",
+    "name": "AI Institute for Climate-Land Interactions, Mitigation, Adaptation, and Sustainability (AI-CLIMAS)",
+    "focus": "AI and Climate",
+    "tags": [
+      "AI",
+      "Machine Learning",
+      "Climate Modeling"
+    ],
+    "university_id": "univ-university-of-minnesota"
+  },
+  {
+    "id": "center-michigan-technological-university-michigan-tech-research-institute",
+    "name": "Michigan Tech Research Institute (MTRI)",
+    "focus": "Applied AI and Remote Sensing",
+    "tags": [
+      "AI",
+      "Machine Learning",
+      "Remote Sensing",
+      "Data Science"
+    ],
+    "university_id": "univ-michigan-technological-university"
+  },
+  {
+    "id": "center-yale-university-yale-center-for-research-computing",
+    "name": "Yale Center for Research Computing (YCRC)",
+    "focus": "HPC",
+    "tags": [
+      "HPC",
+      "AI",
+      "Data Science"
+    ],
+    "university_id": "univ-yale-university"
+  },
+  {
+    "id": "center-yale-university-yale-center-for-biodiversity-and-global-change",
+    "name": "Yale Center for Biodiversity and Global Change (BGC)",
+    "focus": "Biodiversity",
+    "tags": [
+      "Data Science",
+      "Modeling",
+      "GIS",
+      "Remote Sensing"
+    ],
+    "university_id": "univ-yale-university"
+  },
+  {
+    "id": "center-louisiana-tech-university-center-for-applied-physics-studies",
+    "name": "Center for Applied Physics Studies (CAPS)",
+    "focus": "Computational Modeling",
+    "tags": [
+      "HPC",
+      "Modeling",
+      "Simulation"
+    ],
+    "university_id": "univ-louisiana-tech"
+  },
+  {
+    "id": "center-university-of-kentucky-center-for-applied-ai",
+    "name": "Center for Applied AI (CAAI)",
+    "focus": "AI",
+    "tags": [
+      "AI",
+      "Machine Learning",
+      "LLM",
+      "Computer Vision"
+    ],
+    "university_id": "univ-university-of-kentucky"
+  },
+  {
+    "id": "center-mississippi-state-university-high-performance-computing-collaboratory",
+    "name": "High Performance Computing Collaboratory (HPC²)",
+    "focus": "HPC",
+    "tags": [
+      "HPC",
+      "AI",
+      "Data Science"
+    ],
+    "university_id": "univ-mississippi-state-university"
+  },
+  {
+    "id": "center-mississippi-state-university-geosystems-research-institute",
+    "name": "Geosystems Research Institute (GRI)",
+    "focus": "Geospatial",
+    "tags": [
+      "GIS",
+      "Remote Sensing",
+      "UAS"
+    ],
+    "university_id": "univ-mississippi-state-university"
+  },
+  {
+    "id": "center-southern-illinois-university-center-for-predictive-analytics",
+    "name": "Center for Predictive Analytics (C-PAN)",
+    "focus": "Data Science",
+    "tags": [
+      "Modeling",
+      "Statistics",
+      "Data Science"
+    ],
+    "university_id": "univ-southern-illinois-university"
+  },
+  {
+    "id": "center-university-of-wisconsin-madison-center-for-sustainability-and-the-global-environment",
+    "name": "Center for Sustainability and the Global Environment (SAGE)",
+    "focus": "Sustainability",
+    "tags": [
+      "Modeling",
+      "Climate Change",
+      "Remote Sensing"
+    ],
+    "university_id": "univ-university-of-wisconsin-madison"
+  },
+  {
+    "id": "center-iowa-state-university-ai-institute-for-resilient-agriculture",
+    "name": "AI Institute for Resilient Agriculture (AIIRA)",
+    "focus": "AI and Agriculture",
+    "tags": [
+      "AI",
+      "Machine Learning",
+      "Robotics"
+    ],
+    "university_id": "univ-iowa-state"
+  },
+  {
+    "id": "center-university-of-tennessee-institute-for-advanced-materials-and-manufacturing",
+    "name": "Institute for Advanced Materials and Manufacturing (IAMM)",
+    "focus": "Materials Science",
+    "tags": [
+      "AI",
+      "Machine Learning",
+      "HPC"
+    ],
+    "university_id": "univ-university-of-tennessee-knoxville"
+  },
+  {
+    "id": "center-university-of-vermont-vermont-complex-systems-institute",
+    "name": "Vermont Complex Systems Institute (VCSI)",
+    "focus": "Complex Systems",
+    "tags": [
+      "AI",
+      "Data Science",
+      "Modeling"
+    ],
+    "university_id": "univ-university-of-vermont"
+  },
+  {
+    "id": "center-southern-university-a-and-m-college-su-answers-institute",
+    "name": "SU ANSWERS Institute",
+    "focus": "Environmental Science",
+    "tags": [
+      "GIS",
+      "Remote Sensing",
+      "Environmental Monitoring"
+    ],
+    "university_id": "univ-southern-university-a-and-m-college"
+  },
+  {
+    "id": "center-university-of-wisconsin-stevens-point-gis-center",
+    "name": "GIS Center",
+    "focus": "Geospatial",
+    "tags": [
+      "GIS",
+      "Remote Sensing",
+      "Spatial Analysis"
+    ],
+    "university_id": "univ-university-of-wisconsin-stevens-point"
+  },
+  {
+    "id": "center-cal-poly-humboldt-schatz-energy-research-center",
+    "name": "Schatz Energy Research Center",
+    "focus": "Energy",
+    "tags": [
+      "Modeling",
+      "Renewable Energy",
+      "GIS"
+    ],
+    "university_id": "univ-cal-poly-humboldt"
+  },
+  {
+    "id": "center-abraham-baldwin-agricultural-college-center-for-rural-prosperity",
+    "name": "Center for Rural Prosperity",
+    "focus": "Rural Development",
+    "tags": [
+      "GIS",
+      "Economic Development",
+      "Agriculture"
+    ],
+    "university_id": "univ-abraham-baldwin-agricultural-college"
+  },
+  {
+    "id": "center-university-of-idaho-institute-for-modeling-collaboration-and-innovation",
+    "name": "Institute for Modeling Collaboration and Innovation (IMCI)",
+    "focus": "Interdisciplinary Modeling",
+    "tags": [
+      "Modeling",
+      "Data Science",
+      "Bioinformatics"
+    ],
+    "university_id": "univ-university-of-idaho"
+  },
+  {
+    "id": "center-university-of-idaho-center-for-forest-nursery-and-seedling-research",
+    "name": "Center for Forest Nursery and Seedling Research",
+    "focus": "Forest Regeneration",
+    "tags": [
+      "Silviculture",
+      "Genetics",
+      "Ecology"
+    ],
+    "university_id": "univ-university-of-idaho"
+  },
+  {
+    "id": "center-university-of-massachusetts-amherst-center-for-data-science",
+    "name": "Center for Data Science",
+    "focus": "Data Science",
+    "tags": [
+      "AI",
+      "Machine Learning",
+      "Data Science"
+    ],
+    "university_id": "univ-university-of-massachusetts-amherst"
+  },
+  {
+    "id": "center-university-of-massachusetts-amherst-northeast-climate-adaptation-science-center",
+    "name": "Northeast Climate Adaptation Science Center",
+    "focus": "Climate Science",
+    "tags": [
+      "Climate Change",
+      "Modeling",
+      "Ecology"
+    ],
+    "university_id": "univ-university-of-massachusetts-amherst"
+  },
+  {
+    "id": "center-new-mexico-highlands-university-gis-and-remote-sensing-laboratory",
+    "name": "GIS and Remote Sensing Laboratory",
+    "focus": "Geospatial",
+    "tags": [
+      "GIS",
+      "Remote Sensing",
+      "Natural Resources"
+    ],
+    "university_id": "univ-new-mexico-highlands-university"
+  },
+  {
+    "id": "center-ohio-state-university-byrd-polar-and-climate-research-center",
+    "name": "Byrd Polar and Climate Research Center",
+    "focus": "Climate Science",
+    "tags": [
+      "Climate Change",
+      "Remote Sensing",
+      "Modeling"
+    ],
+    "university_id": "univ-ohio-state-university"
+  },
+  {
+    "id": "center-ohio-state-university-center-for-urban-and-regional-analysis",
+    "name": "Center for Urban and Regional Analysis (CURA)",
+    "focus": "Geospatial",
+    "tags": [
+      "GIS",
+      "Spatial Analysis",
+      "Data Science"
+    ],
+    "university_id": "univ-ohio-state-university"
+  },
+  {
+    "id": "center-paul-smiths-college-adirondack-watershed-institute",
+    "name": "Adirondack Watershed Institute",
+    "focus": "Water Resources",
+    "tags": [
+      "Water Quality",
+      "Ecology",
+      "GIS"
+    ],
+    "university_id": "univ-paul-smiths-college-of-arts-and-sciences"
+  },
+  {
+    "id": "center-stephen-f-austin-state-university-national-center-for-pharmaceutical-crops",
+    "name": "National Center for Pharmaceutical Crops",
+    "focus": "Natural Products",
+    "tags": [
+      "Botany",
+      "Chemistry",
+      "Agriculture"
+    ],
+    "university_id": "univ-stephen-f-austin-state-university"
+  },
+  {
+    "id": "center-university-of-arkansas-monticello-arkansas-forest-resources-center",
+    "name": "Arkansas Forest Resources Center",
+    "focus": "Forestry Research",
+    "tags": [
+      "Forest Management",
+      "Silviculture",
+      "Economics"
+    ],
+    "university_id": "univ-university-of-arkansas-at-monticello"
+  },
+  {
+    "id": "center-university-of-florida-water-institute",
+    "name": "Water Institute",
+    "focus": "Water Resources",
+    "tags": [
+      "Hydrology",
+      "Water Quality",
+      "Modeling"
+    ],
+    "university_id": "univ-university-of-florida"
+  },
+  {
+    "id": "center-virginia-tech-conservation-management-institute",
+    "name": "Conservation Management Institute",
+    "focus": "Conservation",
+    "tags": [
+      "GIS",
+      "Wildlife",
+      "Data Management"
+    ],
+    "university_id": "univ-virginia-tech"
+  },
+  {
+    "id": "center-washington-state-university-center-for-sustaining-agriculture-and-natural-resources",
+    "name": "Center for Sustaining Agriculture and Natural Resources (CSANR)",
+    "focus": "Sustainable Agriculture",
+    "tags": [
+      "Agriculture",
+      "Climate Change",
+      "Data Science"
+    ],
+    "university_id": "univ-washington-state-university"
+  },
+  {
+    "id": "center-rutgers-university-center-for-remote-sensing-and-spatial-analysis",
+    "name": "Center for Remote Sensing and Spatial Analysis (CRSSA)",
+    "focus": "Remote Sensing",
+    "tags": [
+      "Remote Sensing",
+      "GIS",
+      "Spatial Analysis",
+      "Geospatial"
+    ],
+    "university_id": "univ-rutgers-university"
+  },
+  {
+    "id": "center-oklahoma-state-university-kiamichi-forestry-research-station",
+    "name": "Kiamichi Forestry Research Station",
+    "focus": "Forestry Research",
+    "tags": [
+      "Forestry",
+      "Silviculture",
+      "Forest Management",
+      "Research"
+    ],
+    "university_id": "univ-oklahoma-state-university"
+  },
+  {
+    "id": "center-southern-university-aandm-college-answers-institute",
+    "name": "Research Institute for Air, Nutrient, Soil, Water, Ecosystem, and Remote Sensing (The ANSWERS Institute)",
+    "focus": "Environmental Research",
+    "tags": [
+      "Air Quality",
+      "Nutrient Management",
+      "Soil Science",
+      "Water Resources",
+      "Ecosystem Science",
+      "Remote Sensing",
+      "GIS"
+    ],
+    "university_id": "univ-southern-university-and-a-m-college"
+  },
+  {
+    "id": "center-university-of-montana-national-center-for-landscape-fire-analysis",
+    "name": "National Center for Landscape Fire Analysis (NCLFA)",
+    "focus": "Fire Science and Management",
+    "tags": [
+      "Fire Science",
+      "Remote Sensing",
+      "LiDAR",
+      "Fire Modeling",
+      "Fuel Management",
+      "GIS"
+    ],
+    "university_id": "univ-university-of-montana"
+  },
+  {
+    "id": "center-university-of-montana-numerical-terradynamic-simulation-group",
+    "name": "Numerical Terradynamic Simulation Group (NTSG)",
+    "focus": "Environmental Modeling",
+    "tags": [
+      "Remote Sensing",
+      "Ecological Modeling",
+      "AI",
+      "Machine Learning",
+      "Satellite Data",
+      "Ecohydrology",
+      "Computational Ecology"
+    ],
+    "university_id": "univ-university-of-montana"
+  },
+  {
+    "id": "center-university-of-montana-center-for-integrated-research-on-environment",
+    "name": "Center for Integrated Research on the Environment (CIRE)",
+    "focus": "Environmental Research",
+    "tags": [
+      "Remote Sensing",
+      "LiDAR",
+      "Hyperspectral Imaging",
+      "Environmental Monitoring",
+      "Natural Resources"
+    ],
+    "university_id": "univ-university-of-montana"
+  },
+  {
+    "id": "center:univ-university-of-british-columbia:centre-for-advanced-wood-processing",
+    "name": "Centre for Advanced Wood Processing (CAWP)",
+    "university_id": "univ-university-of-british-columbia",
+    "description": "Canada's national center for applied research, education, and training related to wood products processing and manufacturing"
+  },
+  {
+    "id": "center:univ-university-of-british-columbia:centre-for-wildfire-coexistence",
+    "name": "Centre for Wildfire Coexistence (CWC)",
+    "university_id": "univ-university-of-british-columbia",
+    "description": "Advances research, collaboration, and innovation in forest management, eco-cultural restoration, and wildfire management strategies, employing a data-led, proactive approach"
+  },
+  {
+    "id": "center:univ-university-of-british-columbia:centre-for-applied-conservation-research",
+    "name": "Centre for Applied Conservation Research",
+    "university_id": "univ-university-of-british-columbia",
+    "description": "Focuses on research relevant to conservation challenges"
+  },
+  {
+    "id": "center:univ-university-of-arkansas-at-monticello:arkansas-forest-resources-center",
+    "name": "Arkansas Forest Resources Center (AFRC)",
+    "university_id": "univ-university-of-arkansas-at-monticello",
+    "description": "University of Arkansas System Division of Agriculture Center of Excellence for forest-based natural resources research and extension activities statewide"
+  },
+  {
+    "id": "center:univ-university-of-arkansas-at-monticello:geospatial-science-lab",
+    "name": "UADA/UAM Geospatial Science Lab",
+    "university_id": "univ-university-of-arkansas-at-monticello",
+    "description": "Supports geospatial research state-wide, including GIS, GPS, remote sensing, sUAS, machine learning, and big data analytics"
+  },
+  {
+    "id": "center:univ-university-of-arkansas-at-monticello:arkansas-center-for-forest-business",
+    "name": "Arkansas Center for Forest Business",
+    "university_id": "univ-university-of-arkansas-at-monticello",
+    "description": "Focuses on forest business, economics, and management research"
+  },
+  {
+    "id": "center:univ-louisiana-tech-university:center-for-applied-physics-studies",
+    "name": "Center for Applied Physics Studies (CAPS)",
+    "university_id": "univ-louisiana-tech",
+    "description": "Center of Excellence fostering interdisciplinary work between physics and engineering, including Computational Physics, Chemistry and Biology. Associated with Cerberus HPC cluster."
+  },
+  {
+    "id": "center:univ-louisiana-tech-university:data-mining-machine-learning-lab",
+    "name": "Data Mining and Machine Learning Lab",
+    "university_id": "univ-louisiana-tech",
+    "description": "Directed by Dr. Pradeep Chowriappa, focuses on developing ML models for data-driven discovery and building context-aware decision support systems"
+  },
+  {
+    "id": "center:univ-louisiana-tech-university:louisiana-tech-wildlife-lab",
+    "name": "Louisiana Tech Wildlife Lab",
+    "university_id": "univ-louisiana-tech",
+    "description": "Directed by Dr. Heidi L. Adams, serves as hub for field-based ecological research, data collection, and quantitative analysis in wildlife habitat management"
+  },
+  {
+    "id": "center:univ-texas-a-m-university:texas-am-institute-of-data-science",
+    "name": "Texas A&M Institute of Data Science (TAMIDS)",
+    "university_id": "univ-texas-a-m-university",
+    "description": "University-level institute promoting data science across disciplines through research collaborations, educational programs (M.S. in Data Science), workshops, and partnerships. Actively engages in environmental and agricultural projects."
+  },
+  {
+    "id": "center:univ-texas-a-m-university:center-for-geospatial-sciences-applications-technology",
+    "name": "Center for Geospatial Sciences, Applications and Technology (GEOSAT)",
+    "university_id": "univ-texas-a-m-university",
+    "description": "Promotes multidisciplinary collaboration around geospatial technologies. Research includes GeoAI, urban digital twins, computational social science, urban data science, precision public health, and urban climate science."
+  },
+  {
+    "id": "center:univ-texas-a-m-university:texas-am-natural-resources-institute",
+    "name": "Texas A&M Natural Resources Institute (NRI)",
+    "university_id": "univ-texas-a-m-university",
+    "description": "Focused on applied research addressing natural resource challenges. Programs include Land Trends and Demography, Wildlife Conservation and Mitigation, Military Lands Sustainability, and Private Land Stewardship. Utilizes geospatial tools and data analytics."
+  },
+  {
+    "id": "center:univ-texas-a-m-university:high-performance-research-computing",
+    "name": "High Performance Research Computing (HPRC)",
+    "university_id": "univ-texas-a-m-university",
+    "description": "Provides essential computational infrastructure, training, and support for computationally intensive research. Administers multiple HPC clusters including Grace, FASTER, ACES, and Launch with substantial GPU resources."
+  },
+  {
+    "id": "center:univ-stephen-f-austin-state-university:arthur-temple-college-forestry-agriculture",
+    "name": "Arthur Temple College of Forestry and Agriculture (ATCOFA)",
+    "university_id": "univ-stephen-f-austin-state-university",
+    "description": "Leading institution providing students with in-field experiences and access to 12 million acres of forests. Houses SAF-accredited B.S. in Forestry program and multiple graduate programs."
+  },
+  {
+    "id": "center:univ-university-of-wisconsin-stevens-point:center-for-land-use-education",
+    "name": "Center for Land Use Education (CLUE)",
+    "university_id": "univ-university-of-wisconsin-stevens-point",
+    "description": "Joint venture between UWSP's College of Natural Resources and UW-Madison Division of Extension. Focuses on land-use planning and management education, offering applied research, teaching, and outreach on planning, zoning, sustainability, and shorelands."
+  },
+  {
+    "id": "center:univ-university-of-wisconsin-stevens-point:center-for-watershed-science-education",
+    "name": "Center for Watershed Science and Education (CWSE)",
+    "university_id": "univ-university-of-wisconsin-stevens-point",
+    "description": "Engages in water quality monitoring, assessment, research, and modeling. Conducts groundwater modeling workshops and watershed studies."
+  },
+  {
+    "id": "center:univ-university-of-wisconsin-stevens-point:wisconsin-center-for-wildlife",
+    "name": "Wisconsin Center for Wildlife (WCW)",
+    "university_id": "univ-university-of-wisconsin-stevens-point",
+    "description": "Concentrates on wildlife conservation research and outreach. Research activities involve population analysis, sampling methods, and field-based studies on wildlife populations and habitat restoration."
+  },
+  {
+    "id": "center:univ-university-of-wisconsin-stevens-point:gis-center",
+    "name": "GIS Center",
+    "university_id": "univ-university-of-wisconsin-stevens-point",
+    "description": "Hub for GIS education, research, and outreach. Provides geospatial support for watershed studies, wildfire mapping, and mobile applications. Collaborates across departments."
+  },
+  {
+    "id": "center:univ-state-university-of-new-york-college-of-environmental-science-and-forestry:adirondack-ecological-center",
+    "name": "Adirondack Ecological Center (AEC)",
+    "university_id": "univ-state-university-of-new-york-college-of-environmental-science-and-forestry",
+    "description": "Established in 1971, located on the Huntington Wildlife Forest, a 15,000-acre field station in Newcomb, NY. Serves as a hub for ecological research and education in the Adirondack Mountains."
+  },
+  {
+    "id": "center:univ-state-university-of-new-york-college-of-environmental-science-and-forestry:roosevelt-wild-life-station",
+    "name": "Roosevelt Wild Life Station",
+    "university_id": "univ-state-university-of-new-york-college-of-environmental-science-and-forestry",
+    "description": "Focuses on wildlife research and education, providing resources such as the Roosevelt Wild Life Collection of vertebrates. Directed by Professor Jacqueline Frair."
+  },
+  {
+    "id": "center:univ-state-university-of-new-york-college-of-environmental-science-and-forestry:cranberry-lake-biological-station",
+    "name": "Cranberry Lake Biological Station (CLBS)",
+    "university_id": "univ-state-university-of-new-york-college-of-environmental-science-and-forestry",
+    "description": "Situated in the heart of the Adirondack Park, CLBS has been a living classroom for over a century, providing a secluded environment for research and teaching in environmental and forest biology."
+  },
+  {
+    "id": "center:univ-state-university-of-new-york-college-of-environmental-science-and-forestry:svend-heiberg-memorial-forest",
+    "name": "Svend O. Heiberg Memorial Forest",
+    "university_id": "univ-state-university-of-new-york-college-of-environmental-science-and-forestry",
+    "description": "A 3,800-acre research forest established in 1948, utilized for teaching, research, and demonstration in environmental science and forestry."
+  }
+]

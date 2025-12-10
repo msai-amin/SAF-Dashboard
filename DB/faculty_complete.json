@@ -1,0 +1,1510 @@
+[
+    {
+      "id": "fac-yu-wei",
+      "name": "Yu Wei",
+      "department_id": "dept:colorado-state-university:department-of-forest-and-rangeland-stew",
+      "university_id": "univ-colorado-state-university",
+      "expertise": [
+        "Artificial Intelligence",
+        "Machine Learning",
+        "Decision Support"
+      ],
+      "interests": [
+        "Forest management",
+        "Wildfire modeling"
+      ]
+    },
+    {
+      "id": "fac-jody-vogeler",
+      "name": "Jody Vogeler",
+      "department_id": "dept:colorado-state-university:department-of-forest-and-rangeland-stew",
+      "university_id": "univ-colorado-state-university",
+      "expertise": [
+        "Remote Sensing",
+        "GIS",
+        "Data Science"
+      ],
+      "interests": [
+        "Forest remote sensing",
+        "LiDAR",
+        "SAR"
+      ]
+    },
+    {
+      "id": "fac-kyle-horton",
+      "name": "Kyle Horton",
+      "department_id": "dept:colorado-state-university:warner-college-of-natural-resources",
+      "university_id": "univ-colorado-state-university",
+      "expertise": [
+        "Machine Learning",
+        "Remote Sensing",
+        "Data Science"
+      ],
+      "interests": [
+        "Radar aeroecology",
+        "Migration forecasting"
+      ]
+    },
+    {
+      "id": "fac-chad-hoffman",
+      "name": "Chad Hoffman",
+      "department_id": "dept:colorado-state-university:department-of-forest-and-rangeland-stew",
+      "university_id": "univ-colorado-state-university",
+      "expertise": [
+        "Fire Science",
+        "Quantitative Ecology",
+        "Forest Management"
+      ],
+      "interests": [
+        "Wildfire modeling",
+        "Prescribed fire",
+        "Fuel dynamics"
+      ]
+    },
+    {
+      "id": "fac-monique-rocca",
+      "name": "Monique Rocca",
+      "department_id": "dept:colorado-state-university:department-of-forest-and-rangeland-stew",
+      "university_id": "univ-colorado-state-university",
+      "expertise": [
+        "Fire Ecology",
+        "Ecosystem Ecology"
+      ],
+      "interests": [
+        "Post-fire recovery",
+        "Forest resilience",
+        "Climate change impacts on fire regimes"
+      ]
+    },
+    {
+      "id": "fac-zhu-hua-ning",
+      "name": "Zhu Hua Ning",
+      "department_id": "dept:southern-university-a-m-college:department-of-forestry",
+      "university_id": "univ-southern-university-a-m-college",
+      "expertise": [
+        "Remote Sensing",
+        "Data Science"
+      ],
+      "interests": [
+        "Ecophysiology",
+        "Climate change"
+      ]
+    },
+    {
+      "id": "fac-yaw-twumasi",
+      "name": "Yaw Twumasi",
+      "department_id": "dept:southern-university-a-m-college:department-of-forestry",
+      "university_id": "univ-southern-university-a-m-college",
+      "expertise": [
+        "GIS",
+        "Remote Sensing"
+      ],
+      "interests": [
+        "Urban forestry geospatial analysis"
+      ]
+    },
+    {
+      "id": "fac-yadong-qi",
+      "name": "Yadong Qi",
+      "department_id": "dept:southern-university-a-m-college:department-of-forestry",
+      "university_id": "univ-southern-university-a-m-college",
+      "expertise": [
+        "Forest Ecology"
+      ],
+      "interests": [
+        "Forest ecology",
+        "Environmental science"
+      ]
+    },
+    {
+      "id": "fac-gillian-galford",
+      "name": "Gillian Galford",
+      "department_id": "dept:university-of-vermont:college-of-engineering-and-mathematical-s",
+      "university_id": "univ-university-of-vermont",
+      "expertise": [
+        "Remote Sensing",
+        "GIS",
+        "Data Science"
+      ],
+      "interests": [
+        "Ecosystems modeling",
+        "Land use change"
+      ]
+    },
+    {
+      "id": "fac-asim-zia",
+      "name": "Asim Zia",
+      "department_id": "dept:university-of-vermont:college-of-engineering-and-mathematical-s",
+      "university_id": "univ-university-of-vermont",
+      "expertise": [
+        "AI",
+        "Data Science",
+        "Modeling"
+      ],
+      "interests": [
+        "Computational social-ecological systems"
+      ]
+    },
+    {
+      "id": "fac-timothy-m-young",
+      "name": "Timothy M. Young",
+      "department_id": "dept:university-of-tennessee:department-of-forestry",
+      "university_id": "univ-university-of-tennessee",
+      "expertise": [
+        "Machine Learning",
+        "Data Science"
+      ],
+      "interests": [
+        "Forest products analytics",
+        "BART models"
+      ]
+    },
+    {
+      "id": "fac-hao-gan",
+      "name": "Hao Gan",
+      "department_id": "dept:university-of-tennessee:department-of-forestry",
+      "university_id": "univ-university-of-tennessee",
+      "expertise": [
+        "AI",
+        "Computer Vision",
+        "Data Science"
+      ],
+      "interests": [
+        "Smart agriculture",
+        "Sensors",
+        "Robotics"
+      ]
+    },
+    {
+      "id": "fac-adam-taylor",
+      "name": "Adam M. Taylor",
+      "department_id": "dept:university-of-tennessee:department-of-forestry",
+      "university_id": "univ-university-of-tennessee",
+      "expertise": [
+        "Wood Science",
+        "Forest Products"
+      ],
+      "interests": [
+        "Wood quality",
+        "Bioenergy",
+        "Forest products marketing"
+      ]
+    },
+    {
+      "id": "fac-alabama-a-m-university-wubishet-tadesse",
+      "name": "Wubishet Tadesse",
+      "interests": [
+        "Remote Sensing",
+        "GIS"
+      ],
+      "university_id": "univ-alabama-a-m-university",
+      "department_id": "dept:alabama-a-m-university:department-of-forestry"
+    },
+    {
+      "id": "fac-alabama-a-m-university-ranjani-kulawardhana",
+      "name": "Ranjani Kulawardhana",
+      "interests": [
+        "Remote Sensing",
+        "GIS"
+      ],
+      "university_id": "univ-alabama-a-m-university",
+      "department_id": "dept:alabama-a-m-university:department-of-forestry"
+    },
+    {
+      "id": "fac-alabama-a-m-university-kozma-naka",
+      "name": "Kozma Naka",
+      "interests": [
+        "Biometry",
+        "Forest Operations"
+      ],
+      "university_id": "univ-alabama-a-m-university",
+      "department_id": "dept:alabama-a-m-university:department-of-forestry"
+    },
+    {
+      "id": "fac-alabama-a-m-university-yong-wang",
+      "name": "Yong Wang",
+      "interests": [
+        "Wildlife",
+        "Biostatistics"
+      ],
+      "university_id": "univ-alabama-a-m-university",
+      "department_id": "dept:alabama-a-m-university:department-of-forestry"
+    },
+    {
+      "id": "fac-alabama-a-m-university-troy-bowman",
+      "name": "Troy Bowman",
+      "interests": [
+        "Forest Economics",
+        "Policy"
+      ],
+      "university_id": "univ-alabama-a-m-university",
+      "department_id": "dept:alabama-a-m-university:department-of-forestry"
+    },
+    {
+      "id": "fac-oregon-state-university-michael-wing",
+      "name": "Michael Wing",
+      "interests": [
+        "GIS",
+        "Remote Sensing",
+        "UAS",
+        "Spatial Statistics"
+      ],
+      "university_id": "univ-oregon-state-university",
+      "department_id": "dept:oregon-state-university:college-of-forestry"
+    },
+    {
+      "id": "fac-oregon-state-university-bogdan-strimbu",
+      "name": "Bogdan Strimbu",
+      "interests": [
+        "Forest Modeling",
+        "Remote Sensing",
+        "Algorithms"
+      ],
+      "university_id": "univ-oregon-state-university",
+      "department_id": "dept:oregon-state-university:college-of-forestry"
+    },
+    {
+      "id": "fac-temesgen-hailemariam",
+      "name": "Temesgen Hailemariam",
+      "department_id": "dept:oregon-state-university:college-of-forestry",
+      "university_id": "univ-oregon-state-university",
+      "expertise": [
+        "Forest Biometrics",
+        "Remote Sensing",
+        "Forest Inventory"
+      ],
+      "interests": [
+        "LiDAR applications",
+        "Growth and yield modeling",
+        "UAS in forestry"
+      ]
+    },
+    {
+      "id": "fac-michigan-state-university-andrew-finley",
+      "name": "Andrew Finley",
+      "interests": [
+        "Spatial Statistics",
+        "Bayesian Modeling",
+        "Data Science"
+      ],
+      "university_id": "univ-michigan-state-university",
+      "department_id": "dept:michigan-state-university:college-of-agriculture-and-natural-resou"
+    },
+    {
+      "id": "fac-michigan-state-university-richard-kobe",
+      "name": "Richard Kobe",
+      "interests": [
+        "Forest Ecology",
+        "Modeling"
+      ],
+      "university_id": "univ-michigan-state-university",
+      "department_id": "dept:michigan-state-university:college-of-agriculture-and-natural-resou"
+    },
+    {
+      "id": "fac-michigan-state-university-raju-pokharel",
+      "name": "Raju Pokharel",
+      "interests": [
+        "Forest Economics",
+        "GIS",
+        "Supply Chains"
+      ],
+      "university_id": "univ-michigan-state-university",
+      "department_id": "dept:michigan-state-university:college-of-agriculture-and-natural-resou"
+    },
+    {
+      "id": "fac-phoebe-zarnetske",
+      "name": "Phoebe Zarnetske",
+      "department_id": "dept:michigan-state-university:college-of-agriculture-and-natural-resou",
+      "university_id": "univ-michigan-state-university",
+      "expertise": [
+        "Community Ecology",
+        "Spatial and Temporal Modeling",
+        "Climate Change"
+      ],
+      "interests": [
+        "Ecological forecasting",
+        "Biodiversity",
+        "Species distribution models"
+      ]
+    },
+    {
+      "id": "fac-auburn-university-lana-l-narine",
+      "name": "Lana L. Narine",
+      "interests": [
+        "Machine Learning",
+        "LiDAR",
+        "GIS",
+        "Remote Sensing"
+      ],
+      "university_id": "univ-auburn-university",
+      "department_id": "dept:auburn-university:department-of-forestry"
+    },
+    {
+      "id": "fac-auburn-university-latif-kalin",
+      "name": "Latif Kalin",
+      "interests": [
+        "Hydrologic Modeling",
+        "ANN"
+      ],
+      "university_id": "univ-auburn-university",
+      "department_id": "dept:auburn-university:department-of-forestry"
+    },
+    {
+      "id": "fac-auburn-university-sanjiv-kumar",
+      "name": "Sanjiv Kumar",
+      "interests": [
+        "Earth System Modeling",
+        "Big Data"
+      ],
+      "university_id": "univ-auburn-university",
+      "department_id": "dept:auburn-university:department-of-forestry"
+    },
+    {
+      "id": "fac-auburn-university-zhaofei-joseph-fan",
+      "name": "Zhaofei (Joseph) Fan",
+      "interests": [
+        "Spatial Statistics",
+        "Modeling"
+      ],
+      "university_id": "univ-auburn-university",
+      "department_id": "dept:auburn-university:department-of-forestry"
+    },
+    {
+      "id": "fac-auburn-university-li-an",
+      "name": "Li An",
+      "interests": [
+        "AI",
+        "Modeling",
+        "Spatial Analysis"
+      ],
+      "university_id": "univ-auburn-university",
+      "department_id": "dept:auburn-university:department-of-forestry"
+    },
+    {
+      "id": "fac-auburn-university-timothy-m-shearman",
+      "name": "Timothy M. Shearman",
+      "interests": [
+        "Machine Learning",
+        "Disturbance Ecology"
+      ],
+      "university_id": "univ-auburn-university",
+      "department_id": "dept:auburn-university:department-of-forestry"
+    },
+    {
+      "id": "fac-auburn-university-brian-k-via",
+      "name": "Brian K. Via",
+      "interests": [
+        "Chemometrics",
+        "Statistical Modeling"
+      ],
+      "university_id": "univ-auburn-university",
+      "department_id": "dept:auburn-university:department-of-forestry"
+    },
+    {
+      "id": "fac-university-of-missouri-neil-fox",
+      "name": "Neil Fox",
+      "interests": [],
+      "university_id": "univ-university-of-missouri",
+      "department_id": "dept:university-of-missouri:college-of-engineering"
+    },
+    {
+      "id": "fac-university-of-missouri-baolin-deng",
+      "name": "Baolin Deng",
+      "interests": [],
+      "university_id": "univ-university-of-missouri",
+      "department_id": "dept:university-of-missouri:college-of-engineering"
+    },
+    {
+      "id": "fac-university-of-missouri-yaw-adu",
+      "name": "Yaw Adu",
+      "interests": [],
+      "university_id": "univ-university-of-missouri",
+      "department_id": "dept:university-of-missouri:college-of-engineering"
+    },
+    {
+      "id": "fac-university-of-missouri-timothy-matisziw",
+      "name": "Timothy Matisziw",
+      "interests": [],
+      "university_id": "univ-university-of-missouri",
+      "department_id": "dept:university-of-missouri:college-of-engineering"
+    },
+    {
+      "id": "fac-university-of-missouri-daniel-dey",
+      "name": "Daniel Dey",
+      "interests": [],
+      "university_id": "univ-university-of-missouri",
+      "department_id": "dept:university-of-missouri:college-of-engineering"
+    },
+    {
+      "id": "fac-university-of-missouri-hatef-dastour",
+      "name": "Hatef Dastour",
+      "interests": [],
+      "university_id": "univ-university-of-missouri",
+      "department_id": "dept:university-of-missouri:college-of-engineering"
+    },
+    {
+      "id": "fac-university-of-missouri-grant-elliott",
+      "name": "Grant Elliott",
+      "interests": [],
+      "university_id": "univ-university-of-missouri",
+      "department_id": "dept:university-of-missouri:college-of-engineering"
+    },
+    {
+      "id": "fac-university-of-missouri-hong-he",
+      "name": "Hong He",
+      "interests": [],
+      "university_id": "univ-university-of-missouri",
+      "department_id": "dept:university-of-missouri:college-of-engineering"
+    },
+    {
+      "id": "fac-university-of-missouri-jeffrey-wood",
+      "name": "Jeffrey Wood",
+      "interests": [],
+      "university_id": "univ-university-of-missouri",
+      "department_id": "dept:university-of-missouri:college-of-engineering"
+    },
+    {
+      "id": "fac-university-of-missouri-benjamin-knapp",
+      "name": "Benjamin Knapp",
+      "interests": [],
+      "university_id": "univ-university-of-missouri",
+      "department_id": "dept:university-of-missouri:college-of-engineering"
+    },
+    {
+      "id": "fac-university-of-missouri-michael-stambaugh",
+      "name": "Michael Stambaugh",
+      "interests": [],
+      "university_id": "univ-university-of-missouri",
+      "department_id": "dept:university-of-missouri:college-of-engineering"
+    },
+    {
+      "id": "fac-university-of-missouri-anthony-lupo",
+      "name": "Anthony Lupo",
+      "interests": [],
+      "university_id": "univ-university-of-missouri",
+      "department_id": "dept:university-of-missouri:college-of-engineering"
+    },
+    {
+      "id": "fac-university-of-missouri-alba-argerich",
+      "name": "Alba Argerich",
+      "interests": [],
+      "university_id": "univ-university-of-missouri",
+      "department_id": "dept:university-of-missouri:college-of-engineering"
+    },
+    {
+      "id": "fac-purdue-university-margaret-gitau",
+      "name": "Margaret Gitau",
+      "interests": [],
+      "university_id": "univ-purdue-university",
+      "department_id": "dept:purdue-university:college-of-agriculture"
+    },
+    {
+      "id": "fac-purdue-university-jamie-mohler",
+      "name": "Jamie Mohler",
+      "interests": [],
+      "university_id": "univ-purdue-university",
+      "department_id": "dept:purdue-university:college-of-agriculture"
+    },
+    {
+      "id": "fac-purdue-university-jingjing-liang",
+      "name": "Jingjing Liang",
+      "interests": [],
+      "university_id": "univ-purdue-university",
+      "department_id": "dept:purdue-university:college-of-agriculture"
+    },
+    {
+      "id": "fac-purdue-university-brady-hardiman",
+      "name": "Brady Hardiman",
+      "interests": [],
+      "university_id": "univ-purdue-university",
+      "department_id": "dept:purdue-university:college-of-agriculture"
+    },
+    {
+      "id": "fac-purdue-university-michael-saunders",
+      "name": "Michael Saunders",
+      "interests": [],
+      "university_id": "univ-purdue-university",
+      "department_id": "dept:purdue-university:college-of-agriculture"
+    },
+    {
+      "id": "fac-purdue-university-bryan-pijanowski",
+      "name": "Bryan Pijanowski",
+      "interests": [],
+      "university_id": "univ-purdue-university",
+      "department_id": "dept:purdue-university:college-of-agriculture"
+    },
+    {
+      "id": "fac-purdue-university-michael-jenkins",
+      "name": "Michael Jenkins",
+      "interests": [],
+      "university_id": "univ-purdue-university",
+      "department_id": "dept:purdue-university:college-of-agriculture"
+    },
+    {
+      "id": "fac-purdue-university-reuben-r-goforth",
+      "name": "Reuben R. Goforth",
+      "interests": [],
+      "university_id": "univ-purdue-university",
+      "department_id": "dept:purdue-university:college-of-agriculture"
+    },
+    {
+      "id": "fac-purdue-university-ilias-bilionis",
+      "name": "Ilias Bilionis",
+      "interests": [],
+      "university_id": "univ-purdue-university",
+      "department_id": "dept:purdue-university:college-of-agriculture"
+    },
+    {
+      "id": "fac-purdue-university-songlin-fei-awarded-forest-science-prize",
+      "name": "Songlin Fei Awarded Forest Science Prize",
+      "interests": [],
+      "university_id": "univ-purdue-university",
+      "department_id": "dept:purdue-university:college-of-agriculture"
+    },
+    {
+      "id": "fac-purdue-university-guofan-shao",
+      "name": "Guofan Shao",
+      "interests": [],
+      "university_id": "univ-purdue-university",
+      "department_id": "dept:purdue-university:college-of-agriculture"
+    },
+    {
+      "id": "fac-purdue-university-zhao-ma",
+      "name": "Zhao Ma",
+      "interests": [],
+      "university_id": "univ-purdue-university",
+      "department_id": "dept:purdue-university:college-of-agriculture"
+    },
+    {
+      "id": "fac-purdue-university-bryan-c-pijanowski",
+      "name": "Bryan C. Pijanowski",
+      "interests": [],
+      "university_id": "univ-purdue-university",
+      "department_id": "dept:purdue-university:college-of-agriculture"
+    },
+    {
+      "id": "fac-purdue-university-songlin-fei",
+      "name": "Songlin Fei",
+      "interests": [],
+      "university_id": "univ-purdue-university",
+      "department_id": "dept:purdue-university:college-of-agriculture"
+    },
+    {
+      "id": "fac-virginia-tech-leah-johnson",
+      "name": "Leah Johnson",
+      "interests": [],
+      "university_id": "univ-virginia-tech",
+      "department_id": "dept:virginia-tech:department-of-forestry"
+    },
+    {
+      "id": "fac-university-of-minnesota-meggan-craft",
+      "name": "Meggan Craft",
+      "interests": [],
+      "university_id": "univ-university-of-minnesota",
+      "department_id": "dept:university-of-minnesota:college-of-liberal-arts"
+    },
+    {
+      "id": "fac-university-of-minnesota-peter-k-kang",
+      "name": "Peter K. Kang",
+      "interests": [],
+      "university_id": "univ-university-of-minnesota",
+      "department_id": "dept:university-of-minnesota:college-of-liberal-arts"
+    },
+    {
+      "id": "fac-university-of-minnesota-ce-yang",
+      "name": "Ce Yang",
+      "interests": [],
+      "university_id": "univ-university-of-minnesota",
+      "department_id": "dept:university-of-minnesota:college-of-liberal-arts"
+    },
+    {
+      "id": "fac-university-of-minnesota-ruth-shaw",
+      "name": "Ruth Shaw",
+      "interests": [],
+      "university_id": "univ-university-of-minnesota",
+      "department_id": "dept:university-of-minnesota:college-of-liberal-arts"
+    },
+    {
+      "id": "fac-university-of-minnesota-chad-babcock",
+      "name": "Chad Babcock",
+      "interests": [],
+      "university_id": "univ-university-of-minnesota",
+      "department_id": "dept:university-of-minnesota:college-of-liberal-arts"
+    },
+    {
+      "id": "fac-university-of-minnesota-suzanne-mc",
+      "name": "Suzanne Mc",
+      "interests": [],
+      "university_id": "univ-university-of-minnesota",
+      "department_id": "dept:university-of-minnesota:college-of-liberal-arts"
+    },
+    {
+      "id": "fac-university-of-minnesota-miki-hondzo",
+      "name": "Miki Hondzo",
+      "interests": [],
+      "university_id": "univ-university-of-minnesota",
+      "department_id": "dept:university-of-minnesota:college-of-liberal-arts"
+    },
+    {
+      "id": "fac-university-of-minnesota-forest-isbell",
+      "name": "Forest Isbell",
+      "interests": [],
+      "university_id": "univ-university-of-minnesota",
+      "department_id": "dept:university-of-minnesota:college-of-liberal-arts"
+    },
+    {
+      "id": "fac-university-of-minnesota-xue-feng",
+      "name": "Xue Feng",
+      "interests": [],
+      "university_id": "univ-university-of-minnesota",
+      "department_id": "dept:university-of-minnesota:college-of-liberal-arts"
+    },
+    {
+      "id": "fac-university-of-minnesota-irene-de-pellegrin-llorente",
+      "name": "Irene De Pellegrin Llorente",
+      "interests": [],
+      "university_id": "univ-university-of-minnesota",
+      "department_id": "dept:university-of-minnesota:college-of-liberal-arts"
+    },
+    {
+      "id": "fac-university-of-minnesota-allison-shaw",
+      "name": "Allison Shaw",
+      "interests": [],
+      "university_id": "univ-university-of-minnesota",
+      "department_id": "dept:university-of-minnesota:college-of-liberal-arts"
+    },
+    {
+      "id": "fac-university-of-minnesota-xinyuan-zheng",
+      "name": "Xinyuan Zheng",
+      "interests": [],
+      "university_id": "univ-university-of-minnesota",
+      "department_id": "dept:university-of-minnesota:college-of-liberal-arts"
+    },
+    {
+      "id": "fac-university-of-minnesota-joshua-feinberg",
+      "name": "Joshua Feinberg",
+      "interests": [],
+      "university_id": "univ-university-of-minnesota",
+      "department_id": "dept:university-of-minnesota:college-of-liberal-arts"
+    },
+    {
+      "id": "fac-university-of-minnesota-vaughan-voller",
+      "name": "Vaughan Voller",
+      "interests": [],
+      "university_id": "univ-university-of-minnesota",
+      "department_id": "dept:university-of-minnesota:college-of-liberal-arts"
+    },
+    {
+      "id": "fac-university-of-minnesota-michele-guala",
+      "name": "Michele Guala",
+      "interests": [],
+      "university_id": "univ-university-of-minnesota",
+      "department_id": "dept:university-of-minnesota:college-of-liberal-arts"
+    },
+    {
+      "id": "fac-university-of-minnesota-ardeshir-ebtehaj",
+      "name": "Ardeshir Ebtehaj",
+      "interests": [],
+      "university_id": "univ-university-of-minnesota",
+      "department_id": "dept:university-of-minnesota:college-of-liberal-arts"
+    },
+    {
+      "id": "fac-university-of-minnesota-william-harcombe",
+      "name": "William Harcombe",
+      "interests": [],
+      "university_id": "univ-university-of-minnesota",
+      "department_id": "dept:university-of-minnesota:college-of-liberal-arts"
+    },
+    {
+      "id": "fac-university-of-minnesota-john-zobel",
+      "name": "John Zobel",
+      "interests": [],
+      "university_id": "univ-university-of-minnesota",
+      "department_id": "dept:university-of-minnesota:college-of-liberal-arts"
+    },
+    {
+      "id": "fac-university-of-minnesota-adriana-uscanga",
+      "name": "Adriana Uscanga",
+      "interests": [],
+      "university_id": "univ-university-of-minnesota",
+      "department_id": "dept:university-of-minnesota:college-of-liberal-arts"
+    },
+    {
+      "id": "fac-stephen-f-austin-state-university-yanli-zhang",
+      "name": "Yanli Zhang",
+      "interests": [],
+      "university_id": "univ-stephen-f-austin-state-university",
+      "department_id": "dept:stephen-f-austin-state-university:department-of-forestry"
+    },
+    {
+      "id": "fac-stephen-f-austin-state-university-associate-professor",
+      "name": "Associate Professor",
+      "interests": [],
+      "university_id": "univ-stephen-f-austin-state-university",
+      "department_id": "dept:stephen-f-austin-state-university:department-of-forestry"
+    },
+    {
+      "id": "fac-stephen-f-austin-state-university-hans-williams",
+      "name": "Hans Williams",
+      "interests": [],
+      "university_id": "univ-stephen-f-austin-state-university",
+      "department_id": "dept:stephen-f-austin-state-university:department-of-forestry"
+    },
+    {
+      "id": "fac-stephen-f-austin-state-university-associate-dean",
+      "name": "Associate Dean",
+      "interests": [],
+      "university_id": "univ-stephen-f-austin-state-university",
+      "department_id": "dept:stephen-f-austin-state-university:department-of-forestry"
+    },
+    {
+      "id": "fac-stephen-f-austin-state-university-david-kulhavy",
+      "name": "David Kulhavy",
+      "interests": [],
+      "university_id": "univ-stephen-f-austin-state-university",
+      "department_id": "dept:stephen-f-austin-state-university:department-of-forestry"
+    },
+    {
+      "id": "fac-stephen-f-austin-state-university-yuhui-weng",
+      "name": "Yuhui Weng",
+      "interests": [],
+      "university_id": "univ-stephen-f-austin-state-university",
+      "department_id": "dept:stephen-f-austin-state-university:department-of-forestry"
+    },
+    {
+      "id": "fac-stephen-f-austin-state-university-anusha-shrestha",
+      "name": "Anusha Shrestha",
+      "interests": [],
+      "university_id": "univ-stephen-f-austin-state-university",
+      "department_id": "dept:stephen-f-austin-state-university:department-of-forestry"
+    },
+    {
+      "id": "fac-stephen-f-austin-state-university-jeremy-stovall",
+      "name": "Jeremy Stovall",
+      "interests": [],
+      "university_id": "univ-stephen-f-austin-state-university",
+      "department_id": "dept:stephen-f-austin-state-university:department-of-forestry"
+    },
+    {
+      "id": "fac-stephen-f-austin-state-university-pat-stephens-williams",
+      "name": "Pat Stephens Williams",
+      "interests": [],
+      "university_id": "univ-stephen-f-austin-state-university",
+      "department_id": "dept:stephen-f-austin-state-university:department-of-forestry"
+    },
+    {
+      "id": "fac-stephen-f-austin-state-university-daniel-r-unger",
+      "name": "Daniel R. Unger",
+      "interests": [],
+      "university_id": "univ-stephen-f-austin-state-university",
+      "department_id": "dept:stephen-f-austin-state-university:department-of-forestry"
+    },
+    {
+      "id": "fac-stephen-f-austin-state-university-rebecca-kidd",
+      "name": "Rebecca Kidd",
+      "interests": [],
+      "university_id": "univ-stephen-f-austin-state-university",
+      "department_id": "dept:stephen-f-austin-state-university:department-of-forestry"
+    },
+    {
+      "id": "fac-stephen-f-austin-state-university-matthew-mc",
+      "name": "Matthew Mc",
+      "interests": [],
+      "university_id": "univ-stephen-f-austin-state-university",
+      "department_id": "dept:stephen-f-austin-state-university:department-of-forestry"
+    },
+    {
+      "id": "fac-stephen-f-austin-state-university-brian-oswald",
+      "name": "Brian Oswald",
+      "interests": [],
+      "university_id": "univ-stephen-f-austin-state-university",
+      "department_id": "dept:stephen-f-austin-state-university:department-of-forestry"
+    },
+    {
+      "id": "fac-university-of-arkansas-at-monticello-associate-professor",
+      "name": "Associate Professor",
+      "interests": [],
+      "university_id": "univ-university-of-arkansas-monticello",
+      "department_id": "dept:university-of-arkansas-monticello:department-of-forestry"
+    },
+    {
+      "id": "fac-university-of-arkansas-at-monticello-douglas-c-osborne",
+      "name": "Douglas C. Osborne",
+      "interests": [],
+      "university_id": "univ-university-of-arkansas-monticello",
+      "department_id": "dept:university-of-arkansas-monticello:department-of-forestry"
+    },
+    {
+      "id": "fac-university-of-arkansas-at-monticello-sagar-godar-chhetri",
+      "name": "Sagar Godar Chhetri",
+      "interests": [],
+      "university_id": "univ-university-of-arkansas-monticello",
+      "department_id": "dept:university-of-arkansas-monticello:department-of-forestry"
+    },
+    {
+      "id": "fac-university-of-arkansas-at-monticello-matthew-h-pelkki",
+      "name": "Matthew H. Pelkki",
+      "interests": [],
+      "university_id": "univ-university-of-arkansas-monticello",
+      "department_id": "dept:university-of-arkansas-monticello:department-of-forestry"
+    },
+    {
+      "id": "fac-university-of-arkansas-at-monticello-laura-sims",
+      "name": "Laura Sims",
+      "interests": [],
+      "university_id": "univ-university-of-arkansas-monticello",
+      "department_id": "dept:university-of-arkansas-monticello:department-of-forestry"
+    },
+    {
+      "id": "fac-university-of-arkansas-at-monticello-pradip-saud",
+      "name": "Pradip Saud",
+      "interests": [],
+      "university_id": "univ-university-of-arkansas-monticello",
+      "department_id": "dept:university-of-arkansas-monticello:department-of-forestry"
+    },
+    {
+      "id": "fac-university-of-arkansas-at-monticello-sagar-chhetri",
+      "name": "Sagar Chhetri",
+      "interests": [],
+      "university_id": "univ-university-of-arkansas-monticello",
+      "department_id": "dept:university-of-arkansas-monticello:department-of-forestry"
+    },
+    {
+      "id": "fac-university-of-arkansas-at-monticello-kevin-boston",
+      "name": "Kevin Boston",
+      "interests": [],
+      "university_id": "univ-university-of-arkansas-monticello",
+      "department_id": "dept:university-of-arkansas-monticello:department-of-forestry"
+    },
+    {
+      "id": "fac-university-of-arkansas-at-monticello-forest-policy",
+      "name": "Forest Policy",
+      "interests": [],
+      "university_id": "univ-university-of-arkansas-monticello",
+      "department_id": "dept:university-of-arkansas-monticello:department-of-forestry"
+    },
+    {
+      "id": "fac-university-of-arkansas-at-monticello-kathleen-dick",
+      "name": "Kathleen Dick",
+      "interests": [],
+      "university_id": "univ-university-of-arkansas-monticello",
+      "department_id": "dept:university-of-arkansas-monticello:department-of-forestry"
+    },
+    {
+      "id": "fac-university-of-arkansas-at-monticello-hamdi-zurqani",
+      "name": "Hamdi Zurqani",
+      "interests": [],
+      "university_id": "univ-university-of-arkansas-monticello",
+      "department_id": "dept:university-of-arkansas-monticello:department-of-forestry"
+    },
+    {
+      "id": "fac-university-of-arkansas-at-monticello-marco-yanez",
+      "name": "Marco Yanez",
+      "interests": [],
+      "university_id": "univ-university-of-arkansas-monticello",
+      "department_id": "dept:university-of-arkansas-monticello:department-of-forestry"
+    },
+    {
+      "id": "fac-university-of-arkansas-at-monticello-robert-ficklin",
+      "name": "Robert Ficklin",
+      "interests": [],
+      "university_id": "univ-university-of-arkansas-monticello",
+      "department_id": "dept:university-of-arkansas-monticello:department-of-forestry"
+    },
+    {
+      "id": "fac-university-of-arkansas-at-monticello-robert-l-ficklin",
+      "name": "Robert L. Ficklin",
+      "interests": [],
+      "university_id": "univ-university-of-arkansas-monticello",
+      "department_id": "dept:university-of-arkansas-monticello:department-of-forestry"
+    },
+    {
+      "id": "fac-university-of-arkansas-at-monticello-hamdi-a-zurqani",
+      "name": "Hamdi A. Zurqani",
+      "interests": [],
+      "university_id": "univ-university-of-arkansas-monticello",
+      "department_id": "dept:university-of-arkansas-monticello:department-of-forestry"
+    },
+    {
+      "id": "fac-university-of-arkansas-at-monticello-nana-tian",
+      "name": "Nana Tian",
+      "interests": [],
+      "university_id": "univ-university-of-arkansas-monticello",
+      "department_id": "dept:university-of-arkansas-monticello:department-of-forestry"
+    },
+    {
+      "id": "fac-university-of-arkansas-at-monticello-brian-deaton",
+      "name": "Brian Deaton",
+      "interests": [],
+      "university_id": "univ-university-of-arkansas-monticello",
+      "department_id": "dept:university-of-arkansas-monticello:department-of-forestry"
+    },
+    {
+      "id": "fac-university-of-arkansas-at-monticello-pipiet-larasatie",
+      "name": "Pipiet Larasatie",
+      "interests": [],
+      "university_id": "univ-university-of-arkansas-monticello",
+      "department_id": "dept:university-of-arkansas-monticello:department-of-forestry"
+    },
+    {
+      "id": "fac-university-of-arkansas-at-monticello-benjamin-babst",
+      "name": "Benjamin Babst",
+      "interests": [],
+      "university_id": "univ-university-of-arkansas-monticello",
+      "department_id": "dept:university-of-arkansas-monticello:department-of-forestry"
+    },
+    {
+      "id": "fac-university-of-arkansas-at-monticello-matthew-pelkki",
+      "name": "Matthew Pelkki",
+      "interests": [],
+      "university_id": "univ-university-of-arkansas-monticello",
+      "department_id": "dept:university-of-arkansas-monticello:department-of-forestry"
+    },
+    {
+      "id": "fac-university-of-arkansas-at-monticello-don-white",
+      "name": "Don White",
+      "interests": [],
+      "university_id": "univ-university-of-arkansas-monticello",
+      "department_id": "dept:university-of-arkansas-monticello:department-of-forestry"
+    },
+    {
+      "id": "fac-university-of-arkansas-at-monticello-shaun-tanger",
+      "name": "Shaun Tanger",
+      "interests": [],
+      "university_id": "univ-university-of-arkansas-monticello",
+      "department_id": "dept:university-of-arkansas-monticello:department-of-forestry"
+    },
+    {
+      "id": "fac-university-of-florida-quantitative-forest-science",
+      "name": "Quantitative Forest Science",
+      "interests": [],
+      "university_id": "univ-university-of-florida",
+      "department_id": "dept:university-of-florida:department-of-forestry"
+    },
+    {
+      "id": "fac-washington-state-university-boeing-distinguished-professor",
+      "name": "Boeing Distinguished Professor",
+      "interests": [],
+      "university_id": "univ-washington-state-university",
+      "department_id": "dept:washington-state-university:department-of-forestry"
+    },
+    {
+      "id": "fac-washington-state-university-boeing-centennial-chair",
+      "name": "Boeing Centennial Chair",
+      "interests": [],
+      "university_id": "univ-washington-state-university",
+      "department_id": "dept:washington-state-university:department-of-forestry"
+    },
+    {
+      "id": "fac-washington-state-university-data-analytics",
+      "name": "Data Analytics",
+      "interests": [],
+      "university_id": "univ-washington-state-university",
+      "department_id": "dept:washington-state-university:department-of-forestry"
+    },
+    {
+      "id": "fac-washington-state-university-erin-clancey",
+      "name": "Erin Clancey",
+      "interests": [],
+      "university_id": "univ-washington-state-university",
+      "department_id": "dept:washington-state-university:department-of-forestry"
+    },
+    {
+      "id": "fac:university-of-kentucky:the-university",
+      "label": "Faculty",
+      "name": "The University",
+      "title": null,
+      "webpage": null,
+      "email": null,
+      "university_id": "univ-university-of-kentucky",
+      "primary_department_id": "dept:university-of-kentucky:a-university-level-hubs-center-for-applied-ai-caai-center-fo",
+      "topics": [
+        "topic:ai"
+      ],
+      "ai_ml_keywords": [],
+      "sources": [
+        "file:University of Kentucky.md"
+      ],
+      "department_id": "dept:university-of-kentucky:department-of-forestry"
+    },
+    {
+      "id": "fac:university-of-kentucky:the-dr-bing-zhang",
+      "label": "Faculty",
+      "name": "The Dr. Bing Zhang",
+      "title": null,
+      "webpage": null,
+      "email": null,
+      "university_id": "univ-university-of-kentucky",
+      "primary_department_id": "dept:university-of-kentucky:a-university-level-hubs-center-for-applied-ai-caai-center-fo",
+      "topics": [
+        "topic:ai",
+        "topic:ml"
+      ],
+      "ai_ml_keywords": [],
+      "sources": [
+        "file:University of Kentucky.md"
+      ],
+      "department_id": "dept:university-of-kentucky:department-of-forestry"
+    },
+    {
+      "id": "fac:southern-university-aandm-college:key-research-areas",
+      "label": "Faculty",
+      "name": "Key Research Areas",
+      "title": null,
+      "webpage": null,
+      "email": null,
+      "university_id": "univ-southern-university-a-m-college",
+      "primary_department_id": "dept:southern-university-aandm-college:a-department-of-urban-forestry-environment-and-natural-resou",
+      "topics": [],
+      "ai_ml_keywords": [],
+      "sources": [
+        "file:Southern University A&M College.md"
+      ],
+      "department_id": "dept:southern-university-a-m-college:department-of-forestry"
+    },
+    {
+      "id": "fac:southern-university-aandm-college:urban-forestry",
+      "label": "Faculty",
+      "name": "Urban Forestry",
+      "title": "Director SU ANSWERS",
+      "webpage": null,
+      "email": null,
+      "university_id": "univ-southern-university-a-m-college",
+      "primary_department_id": "dept:southern-university-aandm-college:a-department-of-urban-forestry-environment-and-natural-resou",
+      "topics": [],
+      "ai_ml_keywords": [],
+      "sources": [
+        "file:Southern University A&M College.md"
+      ],
+      "department_id": "dept:southern-university-a-m-college:department-of-forestry"
+    },
+    {
+      "id": "fac:southern-university-aandm-college:computer-science",
+      "label": "Faculty",
+      "name": "Computer Science",
+      "title": null,
+      "webpage": null,
+      "email": null,
+      "university_id": "univ-southern-university-a-m-college",
+      "primary_department_id": "dept:southern-university-aandm-college:a-department-of-urban-forestry-environment-and-natural-resou",
+      "topics": [],
+      "ai_ml_keywords": [],
+      "sources": [
+        "file:Southern University A&M College.md"
+      ],
+      "department_id": "dept:southern-university-a-m-college:department-of-forestry"
+    },
+    {
+      "id": "fac:southern-university-aandm-college:environmental-toxicology",
+      "label": "Faculty",
+      "name": "Environmental Toxicology",
+      "title": null,
+      "webpage": null,
+      "email": null,
+      "university_id": "univ-southern-university-a-m-college",
+      "primary_department_id": "dept:southern-university-aandm-college:a-department-of-urban-forestry-environment-and-natural-resou",
+      "topics": [],
+      "ai_ml_keywords": [],
+      "sources": [
+        "file:Southern University A&M College.md"
+      ],
+      "department_id": "dept:southern-university-a-m-college:department-of-forestry"
+    },
+    {
+      "id": "fac:southern-university-aandm-college:solid-waste-management",
+      "label": "Faculty",
+      "name": "Solid Waste Management",
+      "title": null,
+      "webpage": null,
+      "email": null,
+      "university_id": "univ-southern-university-a-m-college",
+      "primary_department_id": "dept:southern-university-aandm-college:a-department-of-urban-forestry-environment-and-natural-resou",
+      "topics": [],
+      "ai_ml_keywords": [],
+      "sources": [
+        "file:Southern University A&M College.md"
+      ],
+      "department_id": "dept:southern-university-a-m-college:department-of-forestry"
+    },
+    {
+      "id": "fac:university-of-montana:numerical-terradynamic-simulation-group",
+      "label": "Faculty",
+      "name": "Numerical Terradynamic Simulation Group",
+      "title": null,
+      "webpage": null,
+      "email": null,
+      "university_id": "univ-university-of-montana",
+      "primary_department_id": "dept:university-of-montana:college-of-forestry-and-conservation",
+      "topics": [],
+      "ai_ml_keywords": [],
+      "sources": [
+        "file:University of Montana.md"
+      ],
+      "department_id": "dept:university-of-montana:w-a-franke-college-of-forestry-and-conser"
+    },
+    {
+      "id": "fac:calpoly-slo:aakash-ahamed",
+      "label": "Faculty",
+      "name": "Aakash Ahamed",
+      "title": "Assistant Professor of Geospatial Sciences",
+      "email": null,
+      "webpage": "https://nres.calpoly.edu/dr-aakash-ahamed",
+      "university_id": "univ-cal-poly-san-luis-obispo",
+      "primary_department_id": "dept:calpoly-slo:nres",
+      "topics": [
+        "topic:remote-sensing",
+        "topic:uav-drone",
+        "topic:gis"
+      ],
+      "ai_ml_keywords": [
+        "mobile sensing",
+        "drones",
+        "satellite imagery"
+      ],
+      "sources": [
+        "https://nres.calpoly.edu/dr-aakash-ahamed"
+      ],
+      "department_id": "dept:cal-poly-san-luis-obispo:college-of-agriculture-food-and-environm"
+    },
+    {
+      "id": "fac:calpoly-slo:david-yun",
+      "label": "Faculty",
+      "name": "David Yun",
+      "title": "Lecturer (GIS & IT)",
+      "email": null,
+      "webpage": "https://nres.calpoly.edu/mr-david-yun",
+      "university_id": "univ-cal-poly-san-luis-obispo",
+      "primary_department_id": "dept:calpoly-slo:nres",
+      "topics": [
+        "topic:gis"
+      ],
+      "ai_ml_keywords": [
+        "geospatial IT",
+        "GIS instruction"
+      ],
+      "sources": [
+        "https://nres.calpoly.edu/mr-david-yun"
+      ],
+      "department_id": "dept:cal-poly-san-luis-obispo:college-of-agriculture-food-and-environm"
+    },
+    {
+      "id": "fac:clemson:christopher-post",
+      "label": "Faculty",
+      "name": "Christopher Post",
+      "title": "Professor",
+      "email": null,
+      "webpage": "https://www.clemson.edu/cafls/faculty_staff/profiles/cpost",
+      "university_id": "univ-clemson-university",
+      "primary_department_id": "dept:clemson:fec",
+      "topics": [
+        "topic:gis",
+        "topic:remote-sensing",
+        "topic:uav-drone"
+      ],
+      "ai_ml_keywords": [
+        "LiDAR",
+        "UAV mapping"
+      ],
+      "sources": [
+        "https://www.clemson.edu/cafls/faculty_staff/profiles/cpost",
+        "https://www.clemsongis.org/uav-at-clemson"
+      ],
+      "department_id": "dept:clemson-university:environmental-and-natural-resources"
+    },
+    {
+      "id": "fac:clemson:brian-ritter",
+      "label": "Faculty",
+      "name": "Brian Ritter",
+      "title": "Lecturer / Extension",
+      "email": null,
+      "webpage": "https://www.clemson.edu/cafls/faculty_staff/profiles/britter",
+      "university_id": "univ-clemson-university",
+      "primary_department_id": "dept:clemson:fec",
+      "topics": [
+        "topic:gis",
+        "topic:remote-sensing",
+        "topic:uav-drone"
+      ],
+      "ai_ml_keywords": [
+        "UAV data extraction"
+      ],
+      "sources": [
+        "https://www.clemson.edu/cafls/faculty_staff/profiles/britter"
+      ],
+      "department_id": "dept:clemson-university:environmental-and-natural-resources"
+    },
+    {
+      "id": "fac:missouri:hong-he",
+      "label": "Faculty",
+      "name": "Hong S. He",
+      "title": "Professor; Director of Graduate Studies",
+      "email": null,
+      "webpage": "https://cafnrfaculty.missouri.edu/gislab/dr-hong-s-he/",
+      "university_id": "univ-university-of-missouri",
+      "primary_department_id": "dept:missouri:snr",
+      "topics": [
+        "topic:gis",
+        "topic:ml",
+        null
+      ],
+      "ai_ml_keywords": [
+        "landscape ecology",
+        "geospatial modeling"
+      ],
+      "sources": [
+        "https://cafnrfaculty.missouri.edu/gislab/dr-hong-s-he/",
+        "drive:university_profiles"
+      ],
+      "department_id": "dept:university-of-missouri:college-of-engineering"
+    },
+    {
+      "id": "fac:missouri:qian-liu",
+      "label": "Faculty",
+      "name": "Qian Liu",
+      "title": "Assistant Professor",
+      "email": null,
+      "webpage": "https://cafnr.missouri.edu/directory/qian-liu/",
+      "university_id": "univ-university-of-missouri",
+      "primary_department_id": "dept:missouri:snr",
+      "topics": [
+        "topic:remote-sensing",
+        "topic:ml",
+        "topic:rs"
+      ],
+      "ai_ml_keywords": [
+        "climate data records",
+        "extreme events"
+      ],
+      "sources": [
+        "https://cafnr.missouri.edu/directory/qian-liu/",
+        "drive:university_profiles"
+      ],
+      "department_id": "dept:university-of-missouri:college-of-engineering"
+    },
+    {
+      "id": "fac:nau:andrea-thode",
+      "label": "Faculty",
+      "name": "Andrea E. Thode",
+      "title": "Professor of Fire Ecology and Fire Science",
+      "email": null,
+      "webpage": "https://directory.nau.edu/person/at234",
+      "university_id": "univ-northern-arizona-university",
+      "primary_department_id": "dept:nau:forestry",
+      "topics": [
+        "topic:remote-sensing",
+        "topic:gis"
+      ],
+      "ai_ml_keywords": [
+        "post-fire remote sensing"
+      ],
+      "sources": [
+        "https://experts.nau.edu/en/persons/andrea-thode"
+      ],
+      "department_id": "dept:northern-arizona-university:forestry"
+    },
+    {
+      "id": "fac:nau:andrew-sanchez-meador",
+      "label": "Faculty",
+      "name": "Andrew J. Sánchez Meador",
+      "title": "Professor of Forest Biometrics and Quantitative Ecology; ERI Executive Director",
+      "email": null,
+      "webpage": "https://eri.nau.edu/andrew-sanchez-meador/",
+      "university_id": "univ-northern-arizona-university",
+      "primary_department_id": "dept:nau:forestry",
+      "topics": [
+        "topic:remote-sensing",
+        "topic:ml",
+        "topic:gis"
+      ],
+      "ai_ml_keywords": [
+        "quantitative ecology",
+        "applied remote sensing"
+      ],
+      "sources": [
+        "https://eri.nau.edu/about-us/"
+      ],
+      "department_id": "dept:northern-arizona-university:forestry"
+    },
+    {
+      "id": "fac:uga:pete-bettinger",
+      "label": "Faculty",
+      "name": "Pete Bettinger",
+      "title": "Hargreaves Distinguished Professor of Forest Management",
+      "email": null,
+      "webpage": "https://warnell.uga.edu/directory/people/dr-pete-bettinger",
+      "university_id": "univ-university-of-georgia",
+      "primary_department_id": "dept:uga:warnell",
+      "topics": [
+        "topic:gis",
+        "topic:ai"
+      ],
+      "ai_ml_keywords": [
+        "precision forestry",
+        "geospatial technologies",
+        "forest planning"
+      ],
+      "sources": [
+        "https://warnell.uga.edu/directory/people/dr-pete-bettinger",
+        "https://warnell.uga.edu/research/content/forestry"
+      ],
+      "department_id": "dept:university-of-georgia:department-of-forestry"
+    },
+    {
+      "id": "fac:uga:tao-liu",
+      "label": "Faculty",
+      "name": "Tao Liu",
+      "title": "Assistant Professor of Smart Forestry",
+      "email": null,
+      "webpage": "https://warnell.uga.edu/directory/people/tao-liu",
+      "university_id": "univ-university-of-georgia",
+      "primary_department_id": "dept:uga:warnell",
+      "topics": [
+        "topic:remote-sensing",
+        "topic:ml",
+        "topic:gis"
+      ],
+      "ai_ml_keywords": [
+        "geospatial computation",
+        "smart forestry"
+      ],
+      "sources": [
+        "https://warnell.uga.edu/directory/people/tao-liu"
+      ],
+      "department_id": "dept:university-of-georgia:department-of-forestry"
+    },
+    {
+      "id": "fac:calpoly:ahamed",
+      "label": "Faculty",
+      "name": "Aakash Ahamed",
+      "title": "Assistant Professor of Geospatial Sciences",
+      "webpage": null,
+      "email": null,
+      "university_id": "univ-cal-poly-san-luis-obispo",
+      "primary_department_id": "dept:cal-poly-slo:nr",
+      "topics": [
+        "topic:rs",
+        null,
+        null
+      ],
+      "ai_ml_keywords": [
+        "drones",
+        "satellite imagery",
+        "geospatial"
+      ],
+      "sources": [
+        "drive:university_profiles"
+      ],
+      "department_id": "dept:cal-poly-san-luis-obispo:college-of-agriculture-food-and-environm"
+    },
+    {
+      "id": "fac:calpoly:yun",
+      "label": "Faculty",
+      "name": "David Yun",
+      "title": "Lecturer (GIS & IT)",
+      "webpage": null,
+      "email": null,
+      "university_id": "univ-cal-poly-san-luis-obispo",
+      "primary_department_id": "dept:cal-poly-slo:nr",
+      "topics": [
+        null
+      ],
+      "ai_ml_keywords": [
+        "GIS instruction",
+        "geospatial IT"
+      ],
+      "sources": [
+        "drive:university_profiles"
+      ],
+      "department_id": "dept:cal-poly-san-luis-obispo:college-of-agriculture-food-and-environm"
+    },
+    {
+      "id": "fac:nau:thode",
+      "label": "Faculty",
+      "name": "Andrea E. Thode",
+      "title": "Professor of Fire Ecology and Fire Science",
+      "webpage": null,
+      "email": null,
+      "university_id": "univ-northern-arizona-university",
+      "primary_department_id": "dept:nau:for",
+      "topics": [
+        "topic:rs",
+        null
+      ],
+      "ai_ml_keywords": [
+        "post-fire remote sensing"
+      ],
+      "sources": [
+        "drive:university_profiles"
+      ],
+      "department_id": "dept:northern-arizona-university:forestry"
+    },
+    {
+      "id": "fac:nau:sanchez-meador",
+      "label": "Faculty",
+      "name": "Andrew J. Sánchez Meador",
+      "title": "Professor of Forest Biometrics and Quantitative Ecology",
+      "webpage": null,
+      "email": null,
+      "university_id": "univ-northern-arizona-university",
+      "primary_department_id": "dept:nau:for",
+      "topics": [
+        "topic:rs",
+        "topic:ml",
+        null
+      ],
+      "ai_ml_keywords": [
+        "quantitative ecology",
+        "applied RS"
+      ],
+      "sources": [
+        "drive:university_profiles"
+      ],
+      "department_id": "dept:northern-arizona-university:forestry"
+    },
+    {
+      "id": "fac:clemson:post",
+      "label": "Faculty",
+      "name": "Christopher Post",
+      "title": "Professor (GIS & Remote Sensing)",
+      "webpage": null,
+      "email": null,
+      "university_id": "univ-clemson-university",
+      "primary_department_id": "dept:clemson:for",
+      "topics": [
+        null,
+        "topic:rs",
+        null
+      ],
+      "ai_ml_keywords": [
+        "LiDAR",
+        "UAV mapping"
+      ],
+      "sources": [
+        "drive:university_profiles"
+      ],
+      "department_id": "dept:clemson-university:environmental-and-natural-resources"
+    },
+    {
+      "id": "fac:clemson:ritter",
+      "label": "Faculty",
+      "name": "Brian Ritter",
+      "title": "Lecturer / Extension (GIS/RS/UAV)",
+      "webpage": null,
+      "email": null,
+      "university_id": "univ-clemson-university",
+      "primary_department_id": "dept:clemson:for",
+      "topics": [
+        null,
+        "topic:rs",
+        null
+      ],
+      "ai_ml_keywords": [
+        "UAV data extraction"
+      ],
+      "sources": [
+        "drive:university_profiles"
+      ],
+      "department_id": "dept:clemson-university:environmental-and-natural-resources"
+    }
+  ]
+  

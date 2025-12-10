@@ -1,0 +1,14 @@
+source_id,target_id,relationship_type,properties
+fac-yu-wei,dept:colorado-state-university:department-of-forest-and-rangeland-stew,works_in,{"expertise": "['Artificial Intelligence', 'Machine Learning', 'Decision Support']", "interests": "['Forest management', 'Wildfire modeling']"}
+fac-jody-vogeler,dept:colorado-state-university:department-of-forest-and-rangeland-stew,works_in,{"expertise": "['Remote Sensing', 'GIS', 'Data Science']", "interests": "['Forest remote sensing', 'LiDAR', 'SAR']"}
+fac-kyle-horton,dept:colorado-state-university:warner-college-of-natural-resources,works_in,{"expertise": "['Machine Learning', 'Remote Sensing', 'Data Science']", "interests": "['Radar aeroecology', 'Migration forecasting']"}
+fac-zhu-hua-ning,dept:southern-university-a-m-college:department-of-forestry,works_in,{"expertise": "['Remote Sensing', 'Data Science']", "interests": "['Ecophysiology', 'Climate change']"}
+fac-yaw-twumasi,dept:southern-university-a-m-college:department-of-forestry,works_in,{"expertise": "['GIS', 'Remote Sensing']", "interests": "['Urban forestry geospatial analysis']"}
+fac-gillian-galford,dept:university-of-vermont:college-of-engineering-and-mathematical-s,works_in,{"expertise": "['Remote Sensing', 'GIS', 'Data Science']", "interests": "['Ecosystems modeling', 'Land use change']"}
+fac-asim-zia,dept:university-of-vermont:college-of-engineering-and-mathematical-s,works_in,{"expertise": "['AI', 'Data Science', 'Modeling']", "interests": "['Computational social-ecological systems']"}
+fac-timothy-m-young,dept:university-of-tennessee:department-of-forestry,works_in,{"expertise": "['Machine Learning', 'Data Science']", "interests": "['Forest products analytics', 'BART models']"}
+fac-hao-gan,dept:university-of-tennessee:department-of-forestry,works_in,{"expertise": "['AI', 'Computer Vision', 'Data Science']", "interests": "['Smart agriculture', 'Sensors', 'Robotics']"}
+fac-alabama-a-m-university-wubishet-tadesse,dept:alabama-a-m-university:department-of-forestry,works_in,{"interests": "['Remote Sensing', 'GIS']"}
+fac-alabama-a-m-university-ranjani-kulawardhana,dept:alabama-a-m-university:department-of-forestry,works_in,{"interests": "['Remote Sensing', 'GIS']"}
+fac-oregon-state-university-michael-wing,dept:oregon-state-university:college-of-forestry,works_in,{"interests": "['GIS', 'Remote Sensing', 'UAS', 'Spatial Statistics']"}
+fac-oregon-state-university-bogdan-strimbu,dept:oregon-state-university:college-of-forestry,works_in,{"interests": "['Forest Modeling', 'Remote Sensing', 'Algorithms']"}

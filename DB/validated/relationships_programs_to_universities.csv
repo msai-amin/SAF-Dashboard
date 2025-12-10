@@ -1,0 +1,13 @@
+source_id,target_id,relationship_type,properties
+prog:cal-poly-humboldt:--,univ-cal-poly-humboldt,offered_by,"{""degree_level"": ""bachelor"""
+prog:colorado-state-university:--,univ-colorado-state-university,offered_by,"{""degree_level"": ""bachelor"""
+prog:duke-university:--,univ-duke-university,offered_by,"{""degree_level"": ""unknown"""
+prog:state-university-of-new-york--esf:--,univ-state-university-of-new-york-college-of-environmental-science-and-forestry,offered_by,"{""degree_level"": ""bachelor"""
+prog:university-of-montana:--,univ-university-of-montana,offered_by,"{""degree_level"": ""bachelor"""
+prog:university-of-washington:--,univ-university-of-washington,offered_by,"{""degree_level"": ""unknown"""
+prog:university-of-wisconsin-stevens-point:--,univ-university-of-wisconsin-stevens-point,offered_by,"{""degree_level"": ""bachelor"""
+prog:university-of-idaho:--,univ-university-of-idaho,offered_by,"{""degree_level"": ""bachelor"""
+prog:university-of-idaho:--,univ-university-of-idaho,offered_by,"{""degree_level"": ""bachelor"""
+prog:university-of-idaho:--,univ-university-of-idaho,offered_by,"{""degree_level"": ""unknown"""
+prog:university-of-idaho:--,univ-university-of-idaho,offered_by,"{""degree_level"": ""unknown"""
+prog:university-of-missouri:--,univ-university-of-missouri,offered_by,"{""degree_level"": ""unknown"""

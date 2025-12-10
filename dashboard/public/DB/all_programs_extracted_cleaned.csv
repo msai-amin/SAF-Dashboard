@@ -1,0 +1,339 @@
+id,name,university_id,university_name
+prog:cal-poly-san-luis-obispo:--,M.S. Environmental Sciences & Management (MSESM) | M.S. Computer Science | M.S. Statistics | M.S. Business Analytics | M.S. Environmental Sciences & Management (MSESM) | M.S. Computer Science | M.S. Statistics | M.S. Business Analytics,univ-cal-poly-san-luis-obispo,Cal Poly San Luis Obispo
+prog:cal-poly-san-luis-obispo:--,"Forestry (B.S., SAF-accredited) | Data Science (B.S.) | Environmental Data Science (new, CEFNS) | GIS Minor (18 credits) | Computer Science Minor",univ-cal-poly-san-luis-obispo,Cal Poly San Luis Obispo
+prog:northern-arizona-university:--,"Forestry (M.S., M.F., Ph.D.) | GIS Graduate Certificate (16 cr.) | M.S. in GIS with Remote Sensing (30 cr.) | Graduate Certificate in Data Science (18 cr.) | Ph.D. Informatics & Computing (EEI emphasis) | Ph.D. Earth Sciences & Environmental Sustainability (ESES) | Graduate Cert. in Business Analytics | Forestry (M.S., M.F., Ph.D.) | GIS Graduate Certificate (16 cr.) | M.S. in GIS with Remote Sensing (30 cr.)",univ-northern-arizona-university,Northern Arizona University
+prog:northern-arizona-university:--,"B.S. Forest Resource Management (SAF-accredited) | B.S. Environmental & Natural Resources (ENR) | B.S. Wildlife & Fisheries Biology (WFB, TWS-accredited) | B.S. Plant & Environmental Sciences (PES) | New B.S. Data Science (2024)",univ-northern-arizona-university,Northern Arizona University
+prog:clemson-university:--,"M.S./Ph.D. in Forest Resources | MFR (non-thesis professional) | M.S./Ph.D. Wildlife & Fisheries Biology | M.S./Ph.D. Plant & Environmental Sciences | M.S./Ph.D. Computer Science | M.S. Data Science & Analytics (online, joint Math/Management) | Proposed M.S./Ph.D. in Statistics & Data Science (2025) | M.S./Ph.D. in Forest Resources | MFR (non-thesis professional) | M.S./Ph.D. Wildlife & Fisheries Biology",univ-clemson-university,Clemson University
+prog:clemson-university:--,"B.S. Forestry (SAF-accredited, School of Renewable Natural Resources) | B.S. in Natural Resource Ecology & Management (NREM) | Applied Statistics Minor (Experimental Statistics)",univ-clemson-university,Clemson University
+prog:louisiana-state-university:--,M.S. & Ph.D. in Renewable Natural Resources (RNR) | Graduate GIS Certificate | M.S./Ph.D. Experimental Statistics | AI & Data Science Training (cross-college) | M.S. & Ph.D. in Renewable Natural Resources (RNR) | Graduate GIS Certificate | M.S./Ph.D. Experimental Statistics | AI & Data Science Training (cross-college),univ-louisiana-state-university,Louisiana State University
+prog:louisiana-state-university:--,"Ecology, Evolution & Natural Resources (EENR, SAF-accredited) | 11:216:371 – Intro to Remote Sensing Image Analysis | 11:216:474 – Advanced Remote Sensing | 11:216:431 – Fundamentals of Ecological & Evolutionary Modeling | 11:216:369 – Analytical Methods in EENR | 11:216:450 – Landscape Ecology | 11:216:217 – Principles of Natural Resource Mgmt | Environmental Sciences (B.S.) | 11:375:303 – Numerical Methods in Env. Sci. | 11:375:232 – Fundamentals of Geomatics (GIS)",univ-louisiana-state-university,Louisiana State University
+prog:rutgers-university:--,M.S./Ph.D. – Ecology & Evolution | M.S./Ph.D. – Environmental Sciences | 11:375:303 Numerical Methods | 11:375:423 Fate & Transport | M.S. – Data Science (Stats/CS) | Graduate Certificates | Geospatial Information Science (CRSSA) | Computational & Data-Enabled Science & Engineering (CDS\&E) | Ph.D. – Environmental Resources & Policy (ERP) | M.S./Ph.D. – Ecology & Evolution,univ-rutgers-university,Rutgers University
+prog:rutgers-university:--,"BS Forestry (Forest Resources Management, Forest Ecosystem Science & Sustainability) | SAF-accredited | BS Wildlife & Fisheries Resources | TWS & AFS certification | BS Environmental, Soil & Water Sciences | BS Environmental, Energy & Land Management | BS Earth & Environmental Science (Eberly College)",univ-rutgers-university,Rutgers University
+prog:west-virginia-university:--,"MS/PhD Natural Resources (Forestry, Wildlife, Fisheries) | MS GIS & Spatial Analysis (Eberly/Davis joint) | Graduate Certificate in GIS & Spatial Analysis | MS/PhD Natural Resources (Forestry, Wildlife, Fisheries) | MS GIS & Spatial Analysis (Eberly/Davis joint) | Graduate Certificate in GIS & Spatial Analysis",univ-west-virginia-university,West Virginia University
+prog:west-virginia-university:--,B.S. Forestry (SAF-accredited) | B.S. Environmental Science & Sustainability | B.S. Wildlife Biology | GIS Certificate (18 credits),univ-west-virginia-university,West Virginia University
+prog:university-of-montana:--,M.S. Resource Conservation | M.S. Systems Ecology | Ph.D. Forest & Conservation Sciences | M.S. Resource Conservation | M.S. Systems Ecology | Ph.D. Forest & Conservation Sciences,univ-university-of-montana,University of Montana
+prog:university-of-montana:--,"Forestry (B.S., SAF-accredited) | Computer Science (B.S., AI concentration) | Data Science Minors",univ-university-of-montana,University of Montana
+prog:north-carolina-state-university:--,"Master of Forestry (MFor, non-thesis, SAF-accredited) | M.S. Forestry | Ph.D. Forestry & Environmental Resources | MGIST (Master of Geospatial Information Science & Technology) | Ph.D. Geospatial Analytics (via CGA) | Ph.D. Fisheries, Wildlife & Conservation Biology | Master of Forestry (MFor, non-thesis, SAF-accredited) | M.S. Forestry | Ph.D. Forestry & Environmental Resources | MGIST (Master of Geospatial Information Science & Technology)",univ-north-carolina-state-university,North Carolina State University
+prog:north-carolina-state-university:--,AB/BS Environmental Sciences & Policy | BS/AB Earth & Climate Sciences | BS/AB Marine Science & Conservation | Marine Robotics & Remote Sensing (MARSS) Lab,univ-north-carolina-state-university,North Carolina State University
+prog:duke-university:--,Master of Forestry (MF) | Applied Stats Modeling (ENVIRON 710) | Master of Environmental Management (MEM) | Environmental Analytics & Modeling (EAM) | Ph.D. Marine Science & Conservation | Geospatial Analysis Certificate (Graduate) | Master of Forestry (MF) | Applied Stats Modeling (ENVIRON 710) | Master of Environmental Management (MEM) | Environmental Analytics & Modeling (EAM),univ-duke-university,Duke University
+prog:duke-university:--,BS Environmental Science & Terrestrial Resource Management (ESRM) | BS Bioresource Science & Engineering (BSE) | BS Applied & Computational Math Sciences (ACMS) – Data Science/Stats Option | Minors,univ-duke-university,Duke University
+prog:university-of-washington:--,MFR – Forest Management | MS/PhD Environmental & Forest Sciences | MS Data Science | Graduate Certificates | MFR – Forest Management | MS/PhD Environmental & Forest Sciences | MS Data Science | Graduate Certificates,univ-university-of-washington,University of Washington
+prog:university-of-washington:--,"B.S. Forestry (SAF-accredited, concentrations: Forest Management & Wildlife Habitat Management) | GISC 250 Intro GIS | B.S. Geographic Information Science | B.S. Environmental Science | GISC 250 GIS",univ-university-of-washington,University of Washington
+prog:louisiana-tech:--,BS Forest Ecology & Management | SAF-accredited | BS Rangeland Ecology & Management | SRM-accredited | BS Wildlife Ecology & Management | TWS-aligned | BS Conservation & Restoration Ecology | BS Environmental Studies & Environmental Science & Sustainability | BS Geography (GIS Emphasis),univ-louisiana-tech,Louisiana Tech
+prog:utah-state-university:--,"MS/PhD Forestry, Range Science, Wildlife Biology, Ecology | MS/PhD Geography, Environment & Society, Recreation Mgmt | MS/PhD Watershed Sciences | Professional MNR | MS/PhD Forestry, Range Science, Wildlife Biology, Ecology | MS/PhD Geography, Environment & Society, Recreation Mgmt | MS/PhD Watershed Sciences | Professional MNR",univ-utah-state-university,Utah State University
+prog:utah-state-university:--,BS Forestry (BSF) | BS Wildlife & Fisheries Science (BSWFS) | BS Biosystems Engineering (Herbert College of Ag.) | BS Environmental & Soil Sciences,univ-utah-state-university,Utah State University
+prog:university-of-tennessee:--,"MS/PhD Natural Resources (Forestry, Wildlife, Fisheries) | MS Forestry | MS Wildlife & Fisheries Science | PhD Natural Resources | MS/PhD Biosystems Engineering | MS/PhD Environmental & Soil Sciences | EEPS MS/PhD Geology/Environmental Studies | PhD Plant, Soil & Environmental Sciences | PhD Entomology/Plant Pathology/Nematology | PhD Data Science & Engineering (Bredesen Center)",univ-university-of-tennessee,University of Tennessee
+prog:university-of-tennessee:--,B.S. in Urban Forestry (SAF-accredited) | Concentrations | Minor Options,univ-university-of-tennessee,University of Tennessee
+prog:southern-university-aandm-college:--,M.S. in Urban Forestry | Ph.D. in Urban Forestry | Ph.D. in Environmental Toxicology (CSE) | M.S./Ph.D. Computer Science | Graduate Certificate (SU-CoDE) | M.S. in Urban Forestry | Ph.D. in Urban Forestry | Ph.D. in Environmental Toxicology (CSE) | M.S./Ph.D. Computer Science | Graduate Certificate (SU-CoDE),univ-southern-university-aandm-college,Southern University A&M College
+prog:southern-university-aandm-college:--,,univ-southern-university-aandm-college,Southern University A&M College
+prog:state-university-of-new-york--esf:--,,univ-state-university-of-new-york--esf,State University of New York - ESF
+prog:state-university-of-new-york--esf:--,"Forestry (B.S., SAF-accredited) | FOR 308 – Mapping & GIS | FOR 312 – Data Management & Analysis | FOR 351 – Forest Measurements | Specializations: | Geography & Environmental Resources (B.S.) | GIS specialization | remote sensing | Geology (B.S.) | Environmental Sciences (SIUE B.S.)",univ-state-university-of-new-york--esf,State University of New York - ESF
+prog:southern-illinois-university:--,"Forestry (M.S.) | Environmental Resources & Policy (Ph.D.) | Geography & Environmental Resources (M.S.) | Environmental Sciences (SIUE M.S./PSM) | Computer Science (M.S., Ph.D.) | Data Science | AI/ML | Engineering (M.S./Ph.D.) | Forestry (M.S.) | Environmental Resources & Policy (Ph.D.)",univ-southern-illinois-university,Southern Illinois University
+prog:southern-illinois-university:--,BS Forestry | SAF-accredited | BS Natural Resources & Environmental Science (NRES) | Wildlife Biology & Management Minor | Mapping & GIS Minor,univ-southern-illinois-university,Southern Illinois University
+prog:university-of-kentucky:--,MS/PhD Forest & Natural Resource Sciences | Graduate Certificate / Specializations | Forest Health Research and Education Center (FHREC) | MS/PhD Forest & Natural Resource Sciences | Graduate Certificate / Specializations | Forest Health Research and Education Center (FHREC),univ-university-of-kentucky,University of Kentucky
+prog:university-of-kentucky:--,"Warner College of Natural Resources (WCNR) | GIS (NR 319, 322, 323, 450, 505) | RS (NR 503, 504) | biometry, quantitative methods, decision support | Ecosystem Science & Sustainability (ESS) | Fish, Wildlife, & Conservation Biology (FWCB) | Geosciences | Human Dimensions of NR (HDNR) | Computer Science / Statistics / Data Science",univ-university-of-kentucky,University of Kentucky
+prog:colorado-state-university:--,"Forestry (B.S., SAF-accredited) | FO 1101 – Forest Resources Survey | FO 2213 – Forest Measurements | FO 3103 – Computer Applications in Forest Resources | FO 4213 – Forest Biometrics | FO 4313 – Spatial Technologies in NR Mgmt | FOR 128 – Practical Computing & Data Science Tools | FOR 372 – Ecological Monitoring & Data Analysis | FOR 419 – GIS for NR Mgmt | NREC – Natural Resource & Environmental Conservation (B.S.)",univ-colorado-state-university,Colorado State University
+prog:mississippi-state-university:--,Forestry (M.S./Ph.D.) | FO 6213 – Forest Biometrics | FO 6313 – Spatial Technologies | FO 6473 – GIS for NR Mgmt | FO 6453 – Remote Sensing Apps | FO 8233 – Advanced Forest Inventory | FO 6203 – Forest Business Data Analysis & Visualization | Geosciences (M.S.) | Data Science (M.S.) | Geospatial Science,univ-mississippi-state-university,Mississippi State University
+prog:mississippi-state-university:--,BS Forestry | BS Ecology & Environmental Sciences (EES) | BS Wildlife Ecology,univ-mississippi-state-university,Mississippi State University
+prog:university-of-maine:--,MS / MF / PhD in Forest Resources | MS Ecology & Environmental Sciences | Graduate Certificate in Data Science & Engineering | Graduate Certificate in GIS | MS / MF / PhD in Forest Resources | MS Ecology & Environmental Sciences | Graduate Certificate in Data Science & Engineering | Graduate Certificate in GIS,univ-university-of-maine,University of Maine
+prog:university-of-maine:--,"Forest Resources & Conservation (B.S.) | Natural Resource Conservation (B.S.) | Environmental Science (B.A./B.S.) | Geomatics (B.S., ABET-accredited) | AI Fundamentals Certificate (all majors) | Other Minors/Certs",univ-university-of-maine,University of Maine
+prog:university-of-florida:--,Forest Resources & Conservation (M.S./Ph.D.; MFRC professional) | Geomatics (M.S./Ph.D. concentration) | Environmental Science / Interdisciplinary Ecology (M.S./Ph.D.) | Fisheries & Aquatic Sciences (M.S./Ph.D.; MFAS professional) | Graduate Certificates | Forest Resources & Conservation (M.S./Ph.D.; MFRC professional) | Geomatics (M.S./Ph.D. concentration) | Environmental Science / Interdisciplinary Ecology (M.S./Ph.D.) | Fisheries & Aquatic Sciences (M.S./Ph.D.; MFAS professional) | Graduate C,univ-university-of-florida,University of Florida
+prog:university-of-florida:--,"Forestry (AS, BS – Forest Mgmt & Wildland Fire emphases) | Hydrology (AS, BS) | Wildlife & Fisheries (AS, BS) | Life Sciences (BS – Cellular Biology & Environmental Health tracks) | Mathematical Sciences (AS) | ITECS – Computer Science/Programming",univ-university-of-florida,University of Florida
+prog:salish-kootenai-college:--,"M.S. Natural Resources Management (MS-NRM, launched 2021) | M.S. Natural Resources Management (MS-NRM, launched 2021)",univ-salish-kootenai-college,Salish Kootenai College
+prog:salish-kootenai-college:--,,univ-salish-kootenai-college,Salish Kootenai College
+prog:university-of-georgia:--,"Forestry (B.S., SAF-accredited) | FREC 4214 – Forest Photogrammetry & Spatial Data Processing | FIW 4154 – GIS Applications in Natural Resources | FIW 4164 – Remote Sensing of Natural Resources | STAT 3615/3616 – Biological Statistics | FOR 5224 – Forest Biometry | Environmental Data Science (B.S.) | FREC 1044/3044 – Intro/Applied Environmental Data Science | FREC 4114 – IT for Natural Resource Management | BIT 3424 – Business Analytics Modeling",univ-university-of-georgia,University of Georgia
+prog:virginia-tech:--,M.S./Ph.D. – Forest Resources & Environmental Conservation (FREC) | FOR 5224 – Forest Biometry | FOR 5254 – Remote Sensing of Natural Resources | FOR/GEOG 6214 – Forestry LiDAR Applications | NR 6104 – Advanced Topics in Remote Sensing | M.S./Ph.D. – Fish & Wildlife Conservation (FIW) | FIW 5404/5414 – Quantitative Methods | FIW 5514 – Fish Population Dynamics & Modeling | M.S./Ph.D. – Geography | GEOG 5314 – Advanced GIS,univ-virginia-tech,Virginia Tech
+prog:virginia-tech:--,BS Forestry | SAF-accredited | BS Environmental Sciences (Ecosystems Option) | BS Wildlife & Conservation Biology | BS Environmental Engineering | ABET-accredited,univ-virginia-tech,Virginia Tech
+prog:university-of-new-hampshire:--,MS Natural Resources | PhD Natural Resources & Earth Systems Science (NRESS) | MS/PhD Civil & Environmental Engineering | MS Natural Resources | PhD Natural Resources & Earth Systems Science (NRESS) | MS/PhD Civil & Environmental Engineering,univ-university-of-new-hampshire,University of New Hampshire
+prog:university-of-new-hampshire:--,B.S. Environmental Science & Management (ESM) | B.S. Forestry | B.S. Rangeland Resource Science | B.S. Fisheries Biology | B.S. Wildlife | B.S. Data Science (new) | B.S. Environmental Resources Engineering (ERE),univ-university-of-new-hampshire,University of New Hampshire
+prog:cal-poly-humboldt:--,M.S. Natural Resources | M.S. Environmental Systems | M.S. Biological Sciences | M.S. Natural Resources | M.S. Environmental Systems | M.S. Biological Sciences,univ-cal-poly-humboldt,Cal Poly Humboldt
+prog:cal-poly-humboldt:--,"Forestry (B.S., SAF-accredited) | FOR 128 – Practical Computing & Data Science Tools | FOR 372 – Ecological Monitoring & Data Analysis | FOR 419 – GIS for Natural Resource Mgmt | Data Science (B.S.) | Computational Data Science (B.S.) | Minors",univ-cal-poly-humboldt,Cal Poly Humboldt
+prog:michigan-state-university:--,"Forestry (Hybrid M.S., Ph.D.) | Forest Carbon Science, Policy & Mgmt (Grad Cert) | M.S. Data Science | M.S./Ph.D. Computer Science | M.S. Business Data Science & Analytics | Forestry (Hybrid M.S., Ph.D.) | Forest Carbon Science, Policy & Mgmt (Grad Cert) | M.S. Data Science | M.S./Ph.D. Computer Science | M.S. Business Data Science & Analytics",univ-michigan-state-university,Michigan State University
+prog:michigan-state-university:--,B.S. in Forestry (SAF-accredited) | Forestry Concentrations | Geospatial Coursework | Quantitative,univ-michigan-state-university,Michigan State University
+prog:paul-smiths-college-of-arts-and-sciences:--,,univ-paul-smiths-college-of-arts-and-sciences,Paul Smith's College of Arts and Sciences
+prog:paul-smiths-college-of-arts-and-sciences:alone-forestry-phd--research-often-field-based-limited-evidence-of-computational-modeling-or-ds-integration,Alone Forestry Phd  Research Often Field Based Limited Evidence Of Computational Modeling Or Ds Integration,univ-paul-smiths-college-of-arts-and-sciences,Paul Smith's College of Arts and Sciences
+prog:paul-smiths-college-of-arts-and-sciences:--,B.S. Forest Ecology & Management (SAF-accredited) | B.S. Wildlife Ecology & Conservation Sciences | B.S. Environmental & Ecosystem Sciences (EES) | Minor: Geospatial Analysis,univ-paul-smiths-college-of-arts-and-sciences,Paul Smith's College of Arts and Sciences
+prog:washington-state-university:--,M.S./Ph.D. Environmental & Natural Resource Sciences (SoE) | M.S. Environmental Science | Ph.D. Environmental Science/Natural Resources | B.S. / M.S. Data Analytics (CAS) | M.S./Ph.D. Computer Science (EECS) | Graduate-level EconS Courses | M.S./Ph.D. Environmental & Natural Resource Sciences (SoE) | M.S. Environmental Science | Ph.D. Environmental Science/Natural Resources | B.S. / M.S. Data Analytics (CAS),univ-washington-state-university,Washington State University
+prog:washington-state-university:--,"BSc Natural Resources (Majors: Conservation, Forest Management, Forest Operations, Forest Sciences) | BSc Urban Forestry | BSc Environmental Sciences (EOAS)",univ-washington-state-university,Washington State University
+prog:university-of-british-columbia:--,,univ-university-of-british-columbia,University of British Columbia
+prog:cal-poly-san-luis-obispo:ms-environmental-sciences-management,M.S. Environmental Sciences & Management (MSESM),univ-cal-poly-san-luis-obispo,Cal Poly San Luis Obispo
+prog:cal-poly-san-luis-obispo:ms-computer-science,M.S. Computer Science,univ-cal-poly-san-luis-obispo,Cal Poly San Luis Obispo
+prog:cal-poly-san-luis-obispo:ms-statistics,M.S. Statistics,univ-cal-poly-san-luis-obispo,Cal Poly San Luis Obispo
+prog:cal-poly-san-luis-obispo:ms-business-analytics,M.S. Business Analytics,univ-cal-poly-san-luis-obispo,Cal Poly San Luis Obispo
+prog:cal-poly-san-luis-obispo:forestry,"Forestry (B.S., SAF-accredited)",univ-cal-poly-san-luis-obispo,Cal Poly San Luis Obispo
+prog:cal-poly-san-luis-obispo:data-science,Data Science (B.S.),univ-cal-poly-san-luis-obispo,Cal Poly San Luis Obispo
+prog:cal-poly-san-luis-obispo:environmental-data-science,"Environmental Data Science (new, CEFNS)",univ-cal-poly-san-luis-obispo,Cal Poly San Luis Obispo
+prog:cal-poly-san-luis-obispo:gis-minor,GIS Minor (18 credits),univ-cal-poly-san-luis-obispo,Cal Poly San Luis Obispo
+prog:cal-poly-san-luis-obispo:computer-science-minor,Computer Science Minor,univ-cal-poly-san-luis-obispo,Cal Poly San Luis Obispo
+prog:northern-arizona-university:forestry,"Forestry (M.S., M.F., Ph.D.)",univ-northern-arizona-university,Northern Arizona University
+prog:northern-arizona-university:gis-graduate-certificate,GIS Graduate Certificate (16 cr.),univ-northern-arizona-university,Northern Arizona University
+prog:northern-arizona-university:ms-in-gis-with-remote-sensing,M.S. in GIS with Remote Sensing (30 cr.),univ-northern-arizona-university,Northern Arizona University
+prog:northern-arizona-university:graduate-certificate-in-data-science,Graduate Certificate in Data Science (18 cr.),univ-northern-arizona-university,Northern Arizona University
+prog:northern-arizona-university:phd-informatics-computing,Ph.D. Informatics & Computing (EEI emphasis),univ-northern-arizona-university,Northern Arizona University
+prog:northern-arizona-university:phd-earth-sciences-environmental-sustainability,Ph.D. Earth Sciences & Environmental Sustainability (ESES),univ-northern-arizona-university,Northern Arizona University
+prog:northern-arizona-university:graduate-cert-in-business-analytics,Graduate Cert. in Business Analytics,univ-northern-arizona-university,Northern Arizona University
+prog:northern-arizona-university:bs-forest-resource-management,B.S. Forest Resource Management (SAF-accredited),univ-northern-arizona-university,Northern Arizona University
+prog:northern-arizona-university:bs-environmental-natural-resources,B.S. Environmental & Natural Resources (ENR),univ-northern-arizona-university,Northern Arizona University
+prog:northern-arizona-university:bs-wildlife-fisheries-biology,"B.S. Wildlife & Fisheries Biology (WFB, TWS-accredited)",univ-northern-arizona-university,Northern Arizona University
+prog:northern-arizona-university:bs-plant-environmental-sciences,B.S. Plant & Environmental Sciences (PES),univ-northern-arizona-university,Northern Arizona University
+prog:northern-arizona-university:new-bs-data-science,New B.S. Data Science (2024),univ-northern-arizona-university,Northern Arizona University
+prog:clemson-university:msphd-in-forest-resources,M.S./Ph.D. in Forest Resources,univ-clemson-university,Clemson University
+prog:clemson-university:mfr,MFR (non-thesis professional),univ-clemson-university,Clemson University
+prog:clemson-university:msphd-wildlife-fisheries-biology,M.S./Ph.D. Wildlife & Fisheries Biology,univ-clemson-university,Clemson University
+prog:clemson-university:msphd-plant-environmental-sciences,M.S./Ph.D. Plant & Environmental Sciences,univ-clemson-university,Clemson University
+prog:clemson-university:msphd-computer-science,M.S./Ph.D. Computer Science,univ-clemson-university,Clemson University
+prog:clemson-university:ms-data-science-analytics,"M.S. Data Science & Analytics (online, joint Math/Management)",univ-clemson-university,Clemson University
+prog:clemson-university:proposed-msphd-in-statistics-data-science,Proposed M.S./Ph.D. in Statistics & Data Science (2025),univ-clemson-university,Clemson University
+prog:clemson-university:bs-forestry,"B.S. Forestry (SAF-accredited, School of Renewable Natural Resources)",univ-clemson-university,Clemson University
+prog:clemson-university:bs-in-natural-resource-ecology-management,B.S. in Natural Resource Ecology & Management (NREM),univ-clemson-university,Clemson University
+prog:clemson-university:applied-statistics-minor,Applied Statistics Minor (Experimental Statistics),univ-clemson-university,Clemson University
+prog:louisiana-state-university:ms-phd-in-renewable-natural-resources,M.S. & Ph.D. in Renewable Natural Resources (RNR),univ-louisiana-state-university,Louisiana State University
+prog:louisiana-state-university:graduate-gis-certificate,Graduate GIS Certificate,univ-louisiana-state-university,Louisiana State University
+prog:louisiana-state-university:msphd-experimental-statistics,M.S./Ph.D. Experimental Statistics,univ-louisiana-state-university,Louisiana State University
+prog:louisiana-state-university:ai-data-science-training,AI & Data Science Training (cross-college),univ-louisiana-state-university,Louisiana State University
+prog:louisiana-state-university:ecology-evolution-natural-resources,"Ecology, Evolution & Natural Resources (EENR, SAF-accredited)",univ-louisiana-state-university,Louisiana State University
+prog:louisiana-state-university:11216371-intro-to-remote-sensing-image-analysis,11:216:371 – Intro to Remote Sensing Image Analysis,univ-louisiana-state-university,Louisiana State University
+prog:louisiana-state-university:11216474-advanced-remote-sensing,11:216:474 – Advanced Remote Sensing,univ-louisiana-state-university,Louisiana State University
+prog:louisiana-state-university:11216431-fundamentals-of-ecological-evolutionary-modeling,11:216:431 – Fundamentals of Ecological & Evolutionary Modeling,univ-louisiana-state-university,Louisiana State University
+prog:louisiana-state-university:11216369-analytical-methods-in-eenr,11:216:369 – Analytical Methods in EENR,univ-louisiana-state-university,Louisiana State University
+prog:louisiana-state-university:11216450-landscape-ecology,11:216:450 – Landscape Ecology,univ-louisiana-state-university,Louisiana State University
+prog:louisiana-state-university:11216217-principles-of-natural-resource-mgmt,11:216:217 – Principles of Natural Resource Mgmt,univ-louisiana-state-university,Louisiana State University
+prog:louisiana-state-university:environmental-sciences,Environmental Sciences (B.S.),univ-louisiana-state-university,Louisiana State University
+prog:louisiana-state-university:11375303-numerical-methods-in-env-sci,11:375:303 – Numerical Methods in Env. Sci.,univ-louisiana-state-university,Louisiana State University
+prog:louisiana-state-university:11375232-fundamentals-of-geomatics,11:375:232 – Fundamentals of Geomatics (GIS),univ-louisiana-state-university,Louisiana State University
+prog:rutgers-university:msphd-ecology-evolution,M.S./Ph.D. – Ecology & Evolution,univ-rutgers-university,Rutgers University
+prog:rutgers-university:msphd-environmental-sciences,M.S./Ph.D. – Environmental Sciences,univ-rutgers-university,Rutgers University
+prog:rutgers-university:11375303-numerical-methods,11:375:303 Numerical Methods,univ-rutgers-university,Rutgers University
+prog:rutgers-university:11375423-fate-transport,11:375:423 Fate & Transport,univ-rutgers-university,Rutgers University
+prog:rutgers-university:ms-data-science,M.S. – Data Science (Stats/CS),univ-rutgers-university,Rutgers University
+prog:rutgers-university:graduate-certificates,Graduate Certificates,univ-rutgers-university,Rutgers University
+prog:rutgers-university:geospatial-information-science,Geospatial Information Science (CRSSA),univ-rutgers-university,Rutgers University
+prog:rutgers-university:computational-data-enabled-science-engineering,Computational & Data-Enabled Science & Engineering (CDS\&E),univ-rutgers-university,Rutgers University
+prog:rutgers-university:phd-environmental-resources-policy,Ph.D. – Environmental Resources & Policy (ERP),univ-rutgers-university,Rutgers University
+prog:rutgers-university:bs-forestry,"BS Forestry (Forest Resources Management, Forest Ecosystem Science & Sustainability)",univ-rutgers-university,Rutgers University
+prog:rutgers-university:bs-wildlife-fisheries-resources,BS Wildlife & Fisheries Resources,univ-rutgers-university,Rutgers University
+prog:rutgers-university:tws-afs-certification,TWS & AFS certification,univ-rutgers-university,Rutgers University
+prog:rutgers-university:bs-environmental-soil-water-sciences,"BS Environmental, Soil & Water Sciences",univ-rutgers-university,Rutgers University
+prog:rutgers-university:bs-environmental-energy-land-management,"BS Environmental, Energy & Land Management",univ-rutgers-university,Rutgers University
+prog:rutgers-university:bs-earth-environmental-science,BS Earth & Environmental Science (Eberly College),univ-rutgers-university,Rutgers University
+prog:west-virginia-university:msphd-natural-resources,"MS/PhD Natural Resources (Forestry, Wildlife, Fisheries)",univ-west-virginia-university,West Virginia University
+prog:west-virginia-university:ms-gis-spatial-analysis,MS GIS & Spatial Analysis (Eberly/Davis joint),univ-west-virginia-university,West Virginia University
+prog:west-virginia-university:graduate-certificate-in-gis-spatial-analysis,Graduate Certificate in GIS & Spatial Analysis,univ-west-virginia-university,West Virginia University
+prog:west-virginia-university:bs-forestry,B.S. Forestry (SAF-accredited),univ-west-virginia-university,West Virginia University
+prog:west-virginia-university:bs-environmental-science-sustainability,B.S. Environmental Science & Sustainability,univ-west-virginia-university,West Virginia University
+prog:west-virginia-university:bs-wildlife-biology,B.S. Wildlife Biology,univ-west-virginia-university,West Virginia University
+prog:west-virginia-university:gis-certificate,GIS Certificate (18 credits),univ-west-virginia-university,West Virginia University
+prog:university-of-montana:ms-resource-conservation,M.S. Resource Conservation,univ-university-of-montana,University of Montana
+prog:university-of-montana:ms-systems-ecology,M.S. Systems Ecology,univ-university-of-montana,University of Montana
+prog:university-of-montana:phd-forest-conservation-sciences,Ph.D. Forest & Conservation Sciences,univ-university-of-montana,University of Montana
+prog:university-of-montana:forestry,"Forestry (B.S., SAF-accredited)",univ-university-of-montana,University of Montana
+prog:university-of-montana:computer-science,"Computer Science (B.S., AI concentration)",univ-university-of-montana,University of Montana
+prog:university-of-montana:data-science-minors,Data Science Minors,univ-university-of-montana,University of Montana
+prog:north-carolina-state-university:master-of-forestry,"Master of Forestry (MFor, non-thesis, SAF-accredited)",univ-north-carolina-state-university,North Carolina State University
+prog:north-carolina-state-university:ms-forestry,M.S. Forestry,univ-north-carolina-state-university,North Carolina State University
+prog:north-carolina-state-university:phd-forestry-environmental-resources,Ph.D. Forestry & Environmental Resources,univ-north-carolina-state-university,North Carolina State University
+prog:north-carolina-state-university:mgist,MGIST (Master of Geospatial Information Science & Technology),univ-north-carolina-state-university,North Carolina State University
+prog:north-carolina-state-university:phd-geospatial-analytics,Ph.D. Geospatial Analytics (via CGA),univ-north-carolina-state-university,North Carolina State University
+prog:north-carolina-state-university:phd-fisheries-wildlife-conservation-biology,"Ph.D. Fisheries, Wildlife & Conservation Biology",univ-north-carolina-state-university,North Carolina State University
+prog:north-carolina-state-university:abbs-environmental-sciences-policy,AB/BS Environmental Sciences & Policy,univ-north-carolina-state-university,North Carolina State University
+prog:north-carolina-state-university:bsab-earth-climate-sciences,BS/AB Earth & Climate Sciences,univ-north-carolina-state-university,North Carolina State University
+prog:north-carolina-state-university:bsab-marine-science-conservation,BS/AB Marine Science & Conservation,univ-north-carolina-state-university,North Carolina State University
+prog:north-carolina-state-university:marine-robotics-remote-sensing-lab,Marine Robotics & Remote Sensing (MARSS) Lab,univ-north-carolina-state-university,North Carolina State University
+prog:duke-university:master-of-forestry,Master of Forestry (MF),univ-duke-university,Duke University
+prog:duke-university:applied-stats-modeling,Applied Stats Modeling (ENVIRON 710),univ-duke-university,Duke University
+prog:duke-university:master-of-environmental-management,Master of Environmental Management (MEM),univ-duke-university,Duke University
+prog:duke-university:environmental-analytics-modeling,Environmental Analytics & Modeling (EAM),univ-duke-university,Duke University
+prog:duke-university:phd-marine-science-conservation,Ph.D. Marine Science & Conservation,univ-duke-university,Duke University
+prog:duke-university:geospatial-analysis-certificate,Geospatial Analysis Certificate (Graduate),univ-duke-university,Duke University
+prog:duke-university:bs-environmental-science-terrestrial-resource-management,BS Environmental Science & Terrestrial Resource Management (ESRM),univ-duke-university,Duke University
+prog:duke-university:bs-bioresource-science-engineering,BS Bioresource Science & Engineering (BSE),univ-duke-university,Duke University
+prog:duke-university:bs-applied-computational-math-sciences-data-sciencestats-option,BS Applied & Computational Math Sciences (ACMS) – Data Science/Stats Option,univ-duke-university,Duke University
+prog:duke-university:minors,Minors,univ-duke-university,Duke University
+prog:university-of-washington:mfr-forest-management,MFR – Forest Management,univ-university-of-washington,University of Washington
+prog:university-of-washington:msphd-environmental-forest-sciences,MS/PhD Environmental & Forest Sciences,univ-university-of-washington,University of Washington
+prog:university-of-washington:ms-data-science,MS Data Science,univ-university-of-washington,University of Washington
+prog:university-of-washington:graduate-certificates,Graduate Certificates,univ-university-of-washington,University of Washington
+prog:university-of-washington:bs-forestry,"B.S. Forestry (SAF-accredited, concentrations: Forest Management & Wildlife Habitat Management)",univ-university-of-washington,University of Washington
+prog:university-of-washington:gisc-250-intro-gis,GISC 250 Intro GIS,univ-university-of-washington,University of Washington
+prog:university-of-washington:bs-geographic-information-science,B.S. Geographic Information Science,univ-university-of-washington,University of Washington
+prog:university-of-washington:bs-environmental-science,B.S. Environmental Science,univ-university-of-washington,University of Washington
+prog:university-of-washington:gisc-250-gis,GISC 250 GIS,univ-university-of-washington,University of Washington
+prog:louisiana-tech:bs-forest-ecology-management,BS Forest Ecology & Management,univ-louisiana-tech,Louisiana Tech
+prog:louisiana-tech:bs-rangeland-ecology-management,BS Rangeland Ecology & Management,univ-louisiana-tech,Louisiana Tech
+prog:louisiana-tech:srm-accredited,SRM-accredited,univ-louisiana-tech,Louisiana Tech
+prog:louisiana-tech:bs-wildlife-ecology-management,BS Wildlife Ecology & Management,univ-louisiana-tech,Louisiana Tech
+prog:louisiana-tech:tws-aligned,TWS-aligned,univ-louisiana-tech,Louisiana Tech
+prog:louisiana-tech:bs-conservation-restoration-ecology,BS Conservation & Restoration Ecology,univ-louisiana-tech,Louisiana Tech
+prog:louisiana-tech:bs-environmental-studies-environmental-science-sustainability,BS Environmental Studies & Environmental Science & Sustainability,univ-louisiana-tech,Louisiana Tech
+prog:louisiana-tech:bs-geography,BS Geography (GIS Emphasis),univ-louisiana-tech,Louisiana Tech
+prog:utah-state-university:msphd-forestry-range-science-wildlife-biology-ecology,"MS/PhD Forestry, Range Science, Wildlife Biology, Ecology",univ-utah-state-university,Utah State University
+prog:utah-state-university:msphd-geography-environment-society-recreation-mgmt,"MS/PhD Geography, Environment & Society, Recreation Mgmt",univ-utah-state-university,Utah State University
+prog:utah-state-university:msphd-watershed-sciences,MS/PhD Watershed Sciences,univ-utah-state-university,Utah State University
+prog:utah-state-university:professional-mnr,Professional MNR,univ-utah-state-university,Utah State University
+prog:utah-state-university:bs-forestry,BS Forestry (BSF),univ-utah-state-university,Utah State University
+prog:utah-state-university:bs-wildlife-fisheries-science,BS Wildlife & Fisheries Science (BSWFS),univ-utah-state-university,Utah State University
+prog:utah-state-university:bs-biosystems-engineering,BS Biosystems Engineering (Herbert College of Ag.),univ-utah-state-university,Utah State University
+prog:utah-state-university:bs-environmental-soil-sciences,BS Environmental & Soil Sciences,univ-utah-state-university,Utah State University
+prog:university-of-tennessee:msphd-natural-resources,"MS/PhD Natural Resources (Forestry, Wildlife, Fisheries)",univ-university-of-tennessee,University of Tennessee
+prog:university-of-tennessee:ms-forestry,MS Forestry,univ-university-of-tennessee,University of Tennessee
+prog:university-of-tennessee:ms-wildlife-fisheries-science,MS Wildlife & Fisheries Science,univ-university-of-tennessee,University of Tennessee
+prog:university-of-tennessee:phd-natural-resources,PhD Natural Resources,univ-university-of-tennessee,University of Tennessee
+prog:university-of-tennessee:msphd-biosystems-engineering,MS/PhD Biosystems Engineering,univ-university-of-tennessee,University of Tennessee
+prog:university-of-tennessee:msphd-environmental-soil-sciences,MS/PhD Environmental & Soil Sciences,univ-university-of-tennessee,University of Tennessee
+prog:university-of-tennessee:eeps-msphd-geologyenvironmental-studies,EEPS MS/PhD Geology/Environmental Studies,univ-university-of-tennessee,University of Tennessee
+prog:university-of-tennessee:phd-plant-soil-environmental-sciences,"PhD Plant, Soil & Environmental Sciences",univ-university-of-tennessee,University of Tennessee
+prog:university-of-tennessee:phd-entomologyplant-pathologynematology,PhD Entomology/Plant Pathology/Nematology,univ-university-of-tennessee,University of Tennessee
+prog:university-of-tennessee:phd-data-science-engineering,PhD Data Science & Engineering (Bredesen Center),univ-university-of-tennessee,University of Tennessee
+prog:university-of-tennessee:bs-in-urban-forestry,B.S. in Urban Forestry (SAF-accredited),univ-university-of-tennessee,University of Tennessee
+prog:university-of-tennessee:concentrations,Concentrations,univ-university-of-tennessee,University of Tennessee
+prog:university-of-tennessee:minor-options,Minor Options,univ-university-of-tennessee,University of Tennessee
+prog:southern-university-aandm-college:ms-in-urban-forestry,M.S. in Urban Forestry,univ-southern-university-aandm-college,Southern University A&M College
+prog:southern-university-aandm-college:phd-in-urban-forestry,Ph.D. in Urban Forestry,univ-southern-university-aandm-college,Southern University A&M College
+prog:southern-university-aandm-college:phd-in-environmental-toxicology,Ph.D. in Environmental Toxicology (CSE),univ-southern-university-aandm-college,Southern University A&M College
+prog:southern-university-aandm-college:msphd-computer-science,M.S./Ph.D. Computer Science,univ-southern-university-aandm-college,Southern University A&M College
+prog:southern-university-aandm-college:graduate-certificate,Graduate Certificate (SU-CoDE),univ-southern-university-aandm-college,Southern University A&M College
+prog:state-university-of-new-york--esf:forestry,"Forestry (B.S., SAF-accredited)",univ-state-university-of-new-york--esf,State University of New York - ESF
+prog:state-university-of-new-york--esf:for-308-mapping-gis,FOR 308 – Mapping & GIS,univ-state-university-of-new-york--esf,State University of New York - ESF
+prog:state-university-of-new-york--esf:for-312-data-management-analysis,FOR 312 – Data Management & Analysis,univ-state-university-of-new-york--esf,State University of New York - ESF
+prog:state-university-of-new-york--esf:for-351-forest-measurements,FOR 351 – Forest Measurements,univ-state-university-of-new-york--esf,State University of New York - ESF
+prog:state-university-of-new-york--esf:specializations,Specializations:,univ-state-university-of-new-york--esf,State University of New York - ESF
+prog:state-university-of-new-york--esf:geography-environmental-resources,Geography & Environmental Resources (B.S.),univ-state-university-of-new-york--esf,State University of New York - ESF
+prog:state-university-of-new-york--esf:gis-specialization,GIS specialization,univ-state-university-of-new-york--esf,State University of New York - ESF
+prog:state-university-of-new-york--esf:remote-sensing,remote sensing,univ-state-university-of-new-york--esf,State University of New York - ESF
+prog:state-university-of-new-york--esf:geology,Geology (B.S.),univ-state-university-of-new-york--esf,State University of New York - ESF
+prog:state-university-of-new-york--esf:environmental-sciences,Environmental Sciences (SIUE B.S.),univ-state-university-of-new-york--esf,State University of New York - ESF
+prog:southern-illinois-university:forestry,Forestry (M.S.),univ-southern-illinois-university,Southern Illinois University
+prog:southern-illinois-university:environmental-resources-policy,Environmental Resources & Policy (Ph.D.),univ-southern-illinois-university,Southern Illinois University
+prog:southern-illinois-university:geography-environmental-resources,Geography & Environmental Resources (M.S.),univ-southern-illinois-university,Southern Illinois University
+prog:southern-illinois-university:environmental-sciences,Environmental Sciences (SIUE M.S./PSM),univ-southern-illinois-university,Southern Illinois University
+prog:southern-illinois-university:computer-science,"Computer Science (M.S., Ph.D.)",univ-southern-illinois-university,Southern Illinois University
+prog:southern-illinois-university:data-science,Data Science,univ-southern-illinois-university,Southern Illinois University
+prog:southern-illinois-university:engineering,Engineering (M.S./Ph.D.),univ-southern-illinois-university,Southern Illinois University
+prog:southern-illinois-university:bs-forestry,BS Forestry,univ-southern-illinois-university,Southern Illinois University
+prog:southern-illinois-university:bs-natural-resources-environmental-science,BS Natural Resources & Environmental Science (NRES),univ-southern-illinois-university,Southern Illinois University
+prog:southern-illinois-university:wildlife-biology-management-minor,Wildlife Biology & Management Minor,univ-southern-illinois-university,Southern Illinois University
+prog:southern-illinois-university:mapping-gis-minor,Mapping & GIS Minor,univ-southern-illinois-university,Southern Illinois University
+prog:university-of-kentucky:msphd-forest-natural-resource-sciences,MS/PhD Forest & Natural Resource Sciences,univ-university-of-kentucky,University of Kentucky
+prog:university-of-kentucky:graduate-certificate-specializations,Graduate Certificate / Specializations,univ-university-of-kentucky,University of Kentucky
+prog:university-of-kentucky:forest-health-research-and-education-center,Forest Health Research and Education Center (FHREC),univ-university-of-kentucky,University of Kentucky
+prog:university-of-kentucky:warner-college-of-natural-resources,Warner College of Natural Resources (WCNR),univ-university-of-kentucky,University of Kentucky
+prog:university-of-kentucky:gis,"GIS (NR 319, 322, 323, 450, 505)",univ-university-of-kentucky,University of Kentucky
+prog:university-of-kentucky:rs,"RS (NR 503, 504)",univ-university-of-kentucky,University of Kentucky
+prog:university-of-kentucky:biometry-quantitative-methods-decision-support,"biometry, quantitative methods, decision support",univ-university-of-kentucky,University of Kentucky
+prog:university-of-kentucky:ecosystem-science-sustainability,Ecosystem Science & Sustainability (ESS),univ-university-of-kentucky,University of Kentucky
+prog:university-of-kentucky:fish-wildlife-conservation-biology,"Fish, Wildlife, & Conservation Biology (FWCB)",univ-university-of-kentucky,University of Kentucky
+prog:university-of-kentucky:geosciences,Geosciences,univ-university-of-kentucky,University of Kentucky
+prog:university-of-kentucky:human-dimensions-of-nr,Human Dimensions of NR (HDNR),univ-university-of-kentucky,University of Kentucky
+prog:university-of-kentucky:computer-science-statistics-data-science,Computer Science / Statistics / Data Science,univ-university-of-kentucky,University of Kentucky
+prog:colorado-state-university:forestry,"Forestry (B.S., SAF-accredited)",univ-colorado-state-university,Colorado State University
+prog:colorado-state-university:fo-1101-forest-resources-survey,FO 1101 – Forest Resources Survey,univ-colorado-state-university,Colorado State University
+prog:colorado-state-university:fo-2213-forest-measurements,FO 2213 – Forest Measurements,univ-colorado-state-university,Colorado State University
+prog:colorado-state-university:fo-3103-computer-applications-in-forest-resources,FO 3103 – Computer Applications in Forest Resources,univ-colorado-state-university,Colorado State University
+prog:colorado-state-university:fo-4213-forest-biometrics,FO 4213 – Forest Biometrics,univ-colorado-state-university,Colorado State University
+prog:colorado-state-university:fo-4313-spatial-technologies-in-nr-mgmt,FO 4313 – Spatial Technologies in NR Mgmt,univ-colorado-state-university,Colorado State University
+prog:colorado-state-university:for-128-practical-computing-data-science-tools,FOR 128 – Practical Computing & Data Science Tools,univ-colorado-state-university,Colorado State University
+prog:colorado-state-university:for-372-ecological-monitoring-data-analysis,FOR 372 – Ecological Monitoring & Data Analysis,univ-colorado-state-university,Colorado State University
+prog:colorado-state-university:for-419-gis-for-nr-mgmt,FOR 419 – GIS for NR Mgmt,univ-colorado-state-university,Colorado State University
+prog:colorado-state-university:nrec-natural-resource-environmental-conservation,NREC – Natural Resource & Environmental Conservation (B.S.),univ-colorado-state-university,Colorado State University
+prog:mississippi-state-university:forestry,Forestry (M.S./Ph.D.),univ-mississippi-state-university,Mississippi State University
+prog:mississippi-state-university:fo-6213-forest-biometrics,FO 6213 – Forest Biometrics,univ-mississippi-state-university,Mississippi State University
+prog:mississippi-state-university:fo-6313-spatial-technologies,FO 6313 – Spatial Technologies,univ-mississippi-state-university,Mississippi State University
+prog:mississippi-state-university:fo-6473-gis-for-nr-mgmt,FO 6473 – GIS for NR Mgmt,univ-mississippi-state-university,Mississippi State University
+prog:mississippi-state-university:fo-6453-remote-sensing-apps,FO 6453 – Remote Sensing Apps,univ-mississippi-state-university,Mississippi State University
+prog:mississippi-state-university:fo-8233-advanced-forest-inventory,FO 8233 – Advanced Forest Inventory,univ-mississippi-state-university,Mississippi State University
+prog:mississippi-state-university:fo-6203-forest-business-data-analysis-visualization,FO 6203 – Forest Business Data Analysis & Visualization,univ-mississippi-state-university,Mississippi State University
+prog:mississippi-state-university:geosciences,Geosciences (M.S.),univ-mississippi-state-university,Mississippi State University
+prog:mississippi-state-university:data-science,Data Science (M.S.),univ-mississippi-state-university,Mississippi State University
+prog:mississippi-state-university:geospatial-science,Geospatial Science,univ-mississippi-state-university,Mississippi State University
+prog:mississippi-state-university:bs-forestry,BS Forestry,univ-mississippi-state-university,Mississippi State University
+prog:mississippi-state-university:bs-ecology-environmental-sciences,BS Ecology & Environmental Sciences (EES),univ-mississippi-state-university,Mississippi State University
+prog:mississippi-state-university:bs-wildlife-ecology,BS Wildlife Ecology,univ-mississippi-state-university,Mississippi State University
+prog:university-of-maine:ms-mf-phd-in-forest-resources,MS / MF / PhD in Forest Resources,univ-university-of-maine,University of Maine
+prog:university-of-maine:ms-ecology-environmental-sciences,MS Ecology & Environmental Sciences,univ-university-of-maine,University of Maine
+prog:university-of-maine:graduate-certificate-in-data-science-engineering,Graduate Certificate in Data Science & Engineering,univ-university-of-maine,University of Maine
+prog:university-of-maine:graduate-certificate-in-gis,Graduate Certificate in GIS,univ-university-of-maine,University of Maine
+prog:university-of-maine:forest-resources-conservation,Forest Resources & Conservation (B.S.),univ-university-of-maine,University of Maine
+prog:university-of-maine:natural-resource-conservation,Natural Resource Conservation (B.S.),univ-university-of-maine,University of Maine
+prog:university-of-maine:environmental-science,Environmental Science (B.A./B.S.),univ-university-of-maine,University of Maine
+prog:university-of-maine:geomatics,"Geomatics (B.S., ABET-accredited)",univ-university-of-maine,University of Maine
+prog:university-of-maine:ai-fundamentals-certificate,AI Fundamentals Certificate (all majors),univ-university-of-maine,University of Maine
+prog:university-of-maine:other-minorscerts,Other Minors/Certs,univ-university-of-maine,University of Maine
+prog:university-of-florida:forest-resources-conservation,Forest Resources & Conservation (M.S./Ph.D.; MFRC professional),univ-university-of-florida,University of Florida
+prog:university-of-florida:geomatics,Geomatics (M.S./Ph.D. concentration),univ-university-of-florida,University of Florida
+prog:university-of-florida:environmental-science-interdisciplinary-ecology,Environmental Science / Interdisciplinary Ecology (M.S./Ph.D.),univ-university-of-florida,University of Florida
+prog:university-of-florida:fisheries-aquatic-sciences,Fisheries & Aquatic Sciences (M.S./Ph.D.; MFAS professional),univ-university-of-florida,University of Florida
+prog:university-of-florida:graduate-certificates,Graduate Certificates,univ-university-of-florida,University of Florida
+prog:university-of-florida:graduate-c,Graduate C,univ-university-of-florida,University of Florida
+prog:university-of-florida:forestry,"Forestry (AS, BS – Forest Mgmt & Wildland Fire emphases)",univ-university-of-florida,University of Florida
+prog:university-of-florida:hydrology,"Hydrology (AS, BS)",univ-university-of-florida,University of Florida
+prog:university-of-florida:wildlife-fisheries,"Wildlife & Fisheries (AS, BS)",univ-university-of-florida,University of Florida
+prog:university-of-florida:life-sciences,Life Sciences (BS – Cellular Biology & Environmental Health tracks),univ-university-of-florida,University of Florida
+prog:university-of-florida:mathematical-sciences,Mathematical Sciences (AS),univ-university-of-florida,University of Florida
+prog:university-of-florida:itecs-computer-scienceprogramming,ITECS – Computer Science/Programming,univ-university-of-florida,University of Florida
+prog:salish-kootenai-college:ms-natural-resources-management,"M.S. Natural Resources Management (MS-NRM, launched 2021)",univ-salish-kootenai-college,Salish Kootenai College
+prog:university-of-georgia:forestry,"Forestry (B.S., SAF-accredited)",univ-university-of-georgia,University of Georgia
+prog:university-of-georgia:frec-4214-forest-photogrammetry-spatial-data-processing,FREC 4214 – Forest Photogrammetry & Spatial Data Processing,univ-university-of-georgia,University of Georgia
+prog:university-of-georgia:fiw-4154-gis-applications-in-natural-resources,FIW 4154 – GIS Applications in Natural Resources,univ-university-of-georgia,University of Georgia
+prog:university-of-georgia:fiw-4164-remote-sensing-of-natural-resources,FIW 4164 – Remote Sensing of Natural Resources,univ-university-of-georgia,University of Georgia
+prog:university-of-georgia:stat-36153616-biological-statistics,STAT 3615/3616 – Biological Statistics,univ-university-of-georgia,University of Georgia
+prog:university-of-georgia:for-5224-forest-biometry,FOR 5224 – Forest Biometry,univ-university-of-georgia,University of Georgia
+prog:university-of-georgia:environmental-data-science,Environmental Data Science (B.S.),univ-university-of-georgia,University of Georgia
+prog:university-of-georgia:frec-10443044-introapplied-environmental-data-science,FREC 1044/3044 – Intro/Applied Environmental Data Science,univ-university-of-georgia,University of Georgia
+prog:university-of-georgia:frec-4114-it-for-natural-resource-management,FREC 4114 – IT for Natural Resource Management,univ-university-of-georgia,University of Georgia
+prog:university-of-georgia:bit-3424-business-analytics-modeling,BIT 3424 – Business Analytics Modeling,univ-university-of-georgia,University of Georgia
+prog:virginia-tech:msphd-forest-resources-environmental-conservation,M.S./Ph.D. – Forest Resources & Environmental Conservation (FREC),univ-virginia-tech,Virginia Tech
+prog:virginia-tech:for-5224-forest-biometry,FOR 5224 – Forest Biometry,univ-virginia-tech,Virginia Tech
+prog:virginia-tech:for-5254-remote-sensing-of-natural-resources,FOR 5254 – Remote Sensing of Natural Resources,univ-virginia-tech,Virginia Tech
+prog:virginia-tech:forgeog-6214-forestry-lidar-applications,FOR/GEOG 6214 – Forestry LiDAR Applications,univ-virginia-tech,Virginia Tech
+prog:virginia-tech:nr-6104-advanced-topics-in-remote-sensing,NR 6104 – Advanced Topics in Remote Sensing,univ-virginia-tech,Virginia Tech
+prog:virginia-tech:msphd-fish-wildlife-conservation,M.S./Ph.D. – Fish & Wildlife Conservation (FIW),univ-virginia-tech,Virginia Tech
+prog:virginia-tech:fiw-54045414-quantitative-methods,FIW 5404/5414 – Quantitative Methods,univ-virginia-tech,Virginia Tech
+prog:virginia-tech:fiw-5514-fish-population-dynamics-modeling,FIW 5514 – Fish Population Dynamics & Modeling,univ-virginia-tech,Virginia Tech
+prog:virginia-tech:msphd-geography,M.S./Ph.D. – Geography,univ-virginia-tech,Virginia Tech
+prog:virginia-tech:geog-5314-advanced-gis,GEOG 5314 – Advanced GIS,univ-virginia-tech,Virginia Tech
+prog:virginia-tech:bs-forestry,BS Forestry,univ-virginia-tech,Virginia Tech
+prog:virginia-tech:bs-environmental-sciences,BS Environmental Sciences (Ecosystems Option),univ-virginia-tech,Virginia Tech
+prog:virginia-tech:bs-wildlife-conservation-biology,BS Wildlife & Conservation Biology,univ-virginia-tech,Virginia Tech
+prog:virginia-tech:bs-environmental-engineering,BS Environmental Engineering,univ-virginia-tech,Virginia Tech
+prog:university-of-new-hampshire:ms-natural-resources,MS Natural Resources,univ-university-of-new-hampshire,University of New Hampshire
+prog:university-of-new-hampshire:phd-natural-resources-earth-systems-science,PhD Natural Resources & Earth Systems Science (NRESS),univ-university-of-new-hampshire,University of New Hampshire
+prog:university-of-new-hampshire:msphd-civil-environmental-engineering,MS/PhD Civil & Environmental Engineering,univ-university-of-new-hampshire,University of New Hampshire
+prog:university-of-new-hampshire:bs-environmental-science-management,B.S. Environmental Science & Management (ESM),univ-university-of-new-hampshire,University of New Hampshire
+prog:university-of-new-hampshire:bs-forestry,B.S. Forestry,univ-university-of-new-hampshire,University of New Hampshire
+prog:university-of-new-hampshire:bs-rangeland-resource-science,B.S. Rangeland Resource Science,univ-university-of-new-hampshire,University of New Hampshire
+prog:university-of-new-hampshire:bs-fisheries-biology,B.S. Fisheries Biology,univ-university-of-new-hampshire,University of New Hampshire
+prog:university-of-new-hampshire:bs-wildlife,B.S. Wildlife,univ-university-of-new-hampshire,University of New Hampshire
+prog:university-of-new-hampshire:bs-data-science,B.S. Data Science (new),univ-university-of-new-hampshire,University of New Hampshire
+prog:university-of-new-hampshire:bs-environmental-resources-engineering,B.S. Environmental Resources Engineering (ERE),univ-university-of-new-hampshire,University of New Hampshire
+prog:cal-poly-humboldt:ms-natural-resources,M.S. Natural Resources,univ-cal-poly-humboldt,Cal Poly Humboldt
+prog:cal-poly-humboldt:ms-environmental-systems,M.S. Environmental Systems,univ-cal-poly-humboldt,Cal Poly Humboldt
+prog:cal-poly-humboldt:ms-biological-sciences,M.S. Biological Sciences,univ-cal-poly-humboldt,Cal Poly Humboldt
+prog:cal-poly-humboldt:forestry,"Forestry (B.S., SAF-accredited)",univ-cal-poly-humboldt,Cal Poly Humboldt
+prog:cal-poly-humboldt:for-128-practical-computing-data-science-tools,FOR 128 – Practical Computing & Data Science Tools,univ-cal-poly-humboldt,Cal Poly Humboldt
+prog:cal-poly-humboldt:for-372-ecological-monitoring-data-analysis,FOR 372 – Ecological Monitoring & Data Analysis,univ-cal-poly-humboldt,Cal Poly Humboldt
+prog:cal-poly-humboldt:for-419-gis-for-natural-resource-mgmt,FOR 419 – GIS for Natural Resource Mgmt,univ-cal-poly-humboldt,Cal Poly Humboldt
+prog:cal-poly-humboldt:data-science,Data Science (B.S.),univ-cal-poly-humboldt,Cal Poly Humboldt
+prog:cal-poly-humboldt:computational-data-science,Computational Data Science (B.S.),univ-cal-poly-humboldt,Cal Poly Humboldt
+prog:cal-poly-humboldt:minors,Minors,univ-cal-poly-humboldt,Cal Poly Humboldt
+prog:michigan-state-university:forestry,"Forestry (Hybrid M.S., Ph.D.)",univ-michigan-state-university,Michigan State University
+prog:michigan-state-university:forest-carbon-science-policy-mgmt,"Forest Carbon Science, Policy & Mgmt (Grad Cert)",univ-michigan-state-university,Michigan State University
+prog:michigan-state-university:ms-data-science,M.S. Data Science,univ-michigan-state-university,Michigan State University
+prog:michigan-state-university:msphd-computer-science,M.S./Ph.D. Computer Science,univ-michigan-state-university,Michigan State University
+prog:michigan-state-university:ms-business-data-science-analytics,M.S. Business Data Science & Analytics,univ-michigan-state-university,Michigan State University
+prog:michigan-state-university:bs-in-forestry,B.S. in Forestry (SAF-accredited),univ-michigan-state-university,Michigan State University
+prog:michigan-state-university:forestry-concentrations,Forestry Concentrations,univ-michigan-state-university,Michigan State University
+prog:michigan-state-university:geospatial-coursework,Geospatial Coursework,univ-michigan-state-university,Michigan State University
+prog:michigan-state-university:quantitative,Quantitative,univ-michigan-state-university,Michigan State University
+prog:paul-smiths-college-of-arts-and-sciences:bs-forest-ecology-management,B.S. Forest Ecology & Management (SAF-accredited),univ-paul-smiths-college-of-arts-and-sciences,Paul Smith's College of Arts and Sciences
+prog:paul-smiths-college-of-arts-and-sciences:bs-wildlife-ecology-conservation-sciences,B.S. Wildlife Ecology & Conservation Sciences,univ-paul-smiths-college-of-arts-and-sciences,Paul Smith's College of Arts and Sciences
+prog:paul-smiths-college-of-arts-and-sciences:bs-environmental-ecosystem-sciences,B.S. Environmental & Ecosystem Sciences (EES),univ-paul-smiths-college-of-arts-and-sciences,Paul Smith's College of Arts and Sciences
+prog:paul-smiths-college-of-arts-and-sciences:minor-geospatial-analysis,Minor: Geospatial Analysis,univ-paul-smiths-college-of-arts-and-sciences,Paul Smith's College of Arts and Sciences
+prog:washington-state-university:msphd-environmental-natural-resource-sciences,M.S./Ph.D. Environmental & Natural Resource Sciences (SoE),univ-washington-state-university,Washington State University
+prog:washington-state-university:ms-environmental-science,M.S. Environmental Science,univ-washington-state-university,Washington State University
+prog:washington-state-university:phd-environmental-sciencenatural-resources,Ph.D. Environmental Science/Natural Resources,univ-washington-state-university,Washington State University
+prog:washington-state-university:bs-ms-data-analytics,B.S. / M.S. Data Analytics (CAS),univ-washington-state-university,Washington State University
+prog:washington-state-university:msphd-computer-science,M.S./Ph.D. Computer Science (EECS),univ-washington-state-university,Washington State University
+prog:washington-state-university:graduate-level-econs-courses,Graduate-level EconS Courses,univ-washington-state-university,Washington State University
+prog:washington-state-university:bsc-natural-resources,"BSc Natural Resources (Majors: Conservation, Forest Management, Forest Operations, Forest Sciences)",univ-washington-state-university,Washington State University
+prog:washington-state-university:bsc-urban-forestry,BSc Urban Forestry,univ-washington-state-university,Washington State University
+prog:washington-state-university:bsc-environmental-sciences,BSc Environmental Sciences (EOAS),univ-washington-state-university,Washington State University

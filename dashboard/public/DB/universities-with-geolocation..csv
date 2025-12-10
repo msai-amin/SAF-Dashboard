@@ -1,0 +1,52 @@
+id,name,region,control,land_grant,location,state,is_public,is_land_grant,is_saf_accredited,Latitude,Longitude
+univ-abraham-baldwin-agricultural-college,Abraham Baldwin Agricultural College,Southeast (Region 4),Public,FALSE,Tifton,GA,TRUE,FALSE,TRUE,31.479593,-83.525503
+univ-alabama-a-m-university,Alabama A&M University,Southeast (Region 4),Public,TRUE,Normal,AL,TRUE,TRUE,TRUE,34.783394,-86.568283
+univ-auburn-university,Auburn University,Southeast (Region 4),Public,TRUE,Auburn,AL,TRUE,TRUE,TRUE,32.602202,-85.488226
+univ-cal-poly-humboldt,Cal Poly Humboldt,Pacific Northwest (Region 10),Public,FALSE,Arcata,CA,TRUE,FALSE,TRUE,40.876171,-124.07844
+univ-cal-poly-san-luis-obispo,Cal Poly San Luis Obispo,Pacific Southwest (Region 9),Public,FALSE,San Luis Obispo,CA,TRUE,FALSE,TRUE,35.305001,-120.662503
+univ-clemson-university,Clemson University,Southeast (Region 4),Public,TRUE,Clemson,SC,TRUE,TRUE,TRUE,34.678423,-82.839014
+univ-colorado-state-university,Colorado State University,Rocky Mountain (Region 8),Public,TRUE,Fort Collins,CO,TRUE,TRUE,TRUE,40.573111,-105.085816
+univ-duke-university,Duke University,Southeast (Region 4),Private,FALSE,Durham,NC,FALSE,FALSE,TRUE,36.00105,-78.939269
+univ-iowa-state,Iowa State,Midwest (Region 7),Public,TRUE,Ames,IA,TRUE,TRUE,TRUE,42.02661,-93.646465
+univ-louisiana-state-university,Louisiana State University,Southeast (Region 4),Public,TRUE,Baton Rouge,LA,TRUE,TRUE,TRUE,30.413293,-91.180015
+univ-louisiana-tech,Louisiana Tech,Southeast (Region 4),Public,FALSE,Ruston,LA,TRUE,FALSE,TRUE,32.527393,-92.645737
+univ-michigan-state-university,Michigan State University,Midwest (Region 7),Public,TRUE,East Lansing,MI,TRUE,TRUE,TRUE,42.733931,-84.484117
+univ-michigan-technological-university,Michigan Technological University,Midwest (Region 7),Public,FALSE,Houghton,MI,TRUE,FALSE,TRUE,47.11933,-88.549236
+univ-mississippi-state-university,Mississippi State University,Southeast (Region 4),Public,TRUE,Starkville,MS,TRUE,TRUE,TRUE,33.455193,-88.794236
+univ-north-carolina-state-university,North Carolina State University,Southeast (Region 4),Public,TRUE,Raleigh,NC,TRUE,TRUE,TRUE,35.787635,-78.670357
+univ-northern-arizona-university,Northern Arizona University,Southwest (Region 9),Public,FALSE,Flagstaff,AZ,TRUE,FALSE,TRUE,35.188849,-111.654341
+univ-ohio-state-university,Ohio State University,Midwest (Region 7),Public,TRUE,Columbus,OH,TRUE,TRUE,TRUE,39.99951,-83.01353
+univ-oklahoma-state-university,Oklahoma State University,Southwest (Region 9),Public,TRUE,Stillwater,OK,TRUE,TRUE,TRUE,36.124581,-97.069771
+univ-oregon-state-university,Oregon State University,Pacific Northwest (Region 10),Public,TRUE,Corvallis,OR,TRUE,TRUE,TRUE,44.564566,-123.279493
+univ-paul-smiths-college-of-arts-and-sciences,Paul Smith's College of Arts and Sciences,Northeast (Region 2),Private,FALSE,Paul Smiths,NY,FALSE,FALSE,TRUE,44.43505,-74.256285
+univ-pennsylvania-state-university,Pennsylvania State University,Northeast (Region 2),Public,TRUE,University Park,PA,TRUE,TRUE,TRUE,40.796538,-77.862839
+univ-purdue-university,Purdue University,Midwest (Region 7),Public,TRUE,West Lafayette,IN,TRUE,TRUE,TRUE,40.424169,-86.915838
+univ-rutgers-university,Rutgers University,Northeast (Region 2),Public,TRUE,New Brunswick,NJ,TRUE,TRUE,TRUE,40.499878,-74.447159
+univ-salish-kootenai-college,Salish Kootenai College,Rocky Mountain (Region 8),Tribal,TRUE,Pablo,MT,FALSE,TRUE,TRUE,47.604653,-114.161226
+univ-southern-illinois-university,Southern Illinois University,Midwest (Region 7),Public,FALSE,Carbondale,IL,TRUE,FALSE,TRUE,37.714771,-89.221237
+univ-southern-university-and-a-m-college,Southern University and A&M College,Southeast (Region 4),Public,TRUE,Baton Rouge,LA,TRUE,TRUE,TRUE,30.525793,-91.191515
+univ-state-university-of-new-york-college-of-environmental-science-and-forestry,State University of New York College of Environmental Science and Forestry,Northeast (Region 2),Public,FALSE,Syracuse,NY,TRUE,FALSE,TRUE,43.037281,-76.134954
+univ-stephen-f-austin-state-university,Stephen F. Austin State University,Southwest (Region 9),Public,FALSE,Nacogdoches,TX,TRUE,FALSE,TRUE,31.621303,-94.648267
+univ-texas-a-m-university,Texas A&M University,Southwest (Region 9),Public,TRUE,College Station,TX,TRUE,TRUE,TRUE,30.618333,-96.336389
+univ-university-of-arkansas-at-monticello,University of Arkansas at Monticello,Southeast (Region 4),Public,TRUE,Monticello,AR,TRUE,TRUE,TRUE,33.630656,-91.791517
+univ-university-of-british-columbia,University of British Columbia,Pacific Northwest (Region 10),Public,FALSE,Vancouver,BC-CANADA,TRUE,FALSE,TRUE,49.260605,-123.245994
+univ-university-of-california-berkeley,"University of California, Berkeley",Pacific Southwest (Region 9),Public,TRUE,Berkeley,CA,TRUE,TRUE,TRUE,37.871903,-122.258539
+univ-university-of-florida,University of Florida,Southeast (Region 4),Public,TRUE,Gainesville,FL,TRUE,TRUE,TRUE,29.648266,-82.349912
+univ-university-of-georgia,University of Georgia,Southeast (Region 4),Public,TRUE,Athens,GA,TRUE,TRUE,TRUE,33.95543,-83.374493
+univ-university-of-idaho,University of Idaho,Pacific Northwest (Region 10),Public,TRUE,Moscow,ID,TRUE,TRUE,TRUE,46.729112,-117.013583
+univ-university-of-kentucky,University of Kentucky,Southeast (Region 4),Public,TRUE,Lexington,KY,TRUE,TRUE,TRUE,38.039626,-84.503619
+univ-university-of-maine,University of Maine,Northeast (Region 2),Public,TRUE,Orono,ME,TRUE,TRUE,TRUE,44.89801,-68.670014
+univ-university-of-minnesota,University of Minnesota,Midwest (Region 7),Public,TRUE,Minneapolis,MN,TRUE,TRUE,TRUE,44.97399,-93.227727
+univ-university-of-missouri,University of Missouri,Midwest (Region 7),Public,TRUE,Columbia,MO,TRUE,TRUE,TRUE,38.940381,-92.327739
+univ-university-of-montana,University of Montana,Rocky Mountain (Region 8),Public,TRUE,Missoula,MT,TRUE,TRUE,TRUE,46.861944,-113.983889
+univ-university-of-new-hampshire,University of New Hampshire,Northeast (Region 2),Public,TRUE,Durham,NH,TRUE,TRUE,TRUE,43.13847,-70.933333
+univ-university-of-tennessee-knoxville,"University of Tennessee, Knoxville",Southeast (Region 4),Public,TRUE,Knoxville,TN,TRUE,TRUE,TRUE,35.954406,-83.929496
+univ-university-of-vermont,University of Vermont,Northeast (Region 2),Public,TRUE,Burlington,VT,TRUE,TRUE,TRUE,44.477273,-73.19616
+univ-university-of-washington,University of Washington,Pacific Northwest (Region 10),Public,FALSE,Seattle,WA,TRUE,FALSE,TRUE,47.655338,-122.30352
+univ-university-of-wisconsin-madison,University of Wisconsin-Madison,Midwest (Region 7),Public,TRUE,Madison,WI,TRUE,TRUE,TRUE,43.076592,-89.412489
+univ-university-of-wisconsin-stevens-point,University of Wisconsin-Stevens Point,Midwest (Region 7),Public,FALSE,Stevens Point,WI,TRUE,FALSE,TRUE,44.526362,-89.574844
+univ-utah-state-university,Utah State University,Rocky Mountain (Region 8),Public,TRUE,Logan,UT,TRUE,TRUE,TRUE,41.745278,-111.809915
+univ-virginia-tech,Virginia Tech,Southeast (Region 4),Public,TRUE,Blacksburg,VA,TRUE,TRUE,TRUE,37.228373,-80.423053
+univ-washington-state-university,Washington State University,Pacific Northwest (Region 10),Public,TRUE,Pullman,WA,TRUE,TRUE,TRUE,46.731277,-117.170535
+univ-west-virginia-university,West Virginia University,Southeast (Region 4),Public,TRUE,Morgantown,WV,TRUE,TRUE,TRUE,39.6361,-79.954602
+univ-yale-university,Yale University,Northeast (Region 2),Private,FALSE,New Haven,CT,FALSE,FALSE,TRUE,41.31631,-72.922343

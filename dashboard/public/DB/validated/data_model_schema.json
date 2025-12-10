@@ -1,0 +1,132 @@
+{
+  "data_model": {
+    "entities": {
+      "University": {
+        "file": "universities-with-geolocation..csv",
+        "count": 51,
+        "id_format": "univ-{name}",
+        "key_fields": [
+          "id",
+          "name",
+          "region",
+          "state",
+          "latitude",
+          "longitude",
+          "is_saf_accredited"
+        ],
+        "relationships": [
+          "HAS_DEPARTMENT",
+          "HAS_PROGRAM",
+          "HAS_FACULTY",
+          "HAS_COURSE",
+          "HAS_RESEARCH_CENTER"
+        ]
+      },
+      "Department": {
+        "file": "departments_cleaned_aligned.json",
+        "count": 558,
+        "id_format": "dept:{university-id}:{name}",
+        "key_fields": [
+          "id",
+          "name",
+          "university_id",
+          "code"
+        ],
+        "relationships": [
+          "BELONGS_TO_UNIVERSITY",
+          "OFFERS_PROGRAM",
+          "HAS_FACULTY",
+          "OFFERS_COURSE"
+        ]
+      },
+      "Program": {
+        "file": "all_programs_extracted_cleaned.csv",
+        "count": 31,
+        "id_format": "prog:{university-id}:{name}",
+        "key_fields": [
+          "id",
+          "name",
+          "university_id",
+          "university_name"
+        ],
+        "relationships": [
+          "OFFERED_BY_UNIVERSITY",
+          "OFFERED_BY_DEPARTMENT"
+        ]
+      },
+      "Course": {
+        "file": "courses.json",
+        "count": 1190,
+        "id_format": "course:{university-id}:{dept}:{code}",
+        "key_fields": [
+          "id",
+          "title",
+          "full_code",
+          "university_id",
+          "department_id",
+          "ai_related",
+          "ai_tags"
+        ],
+        "relationships": [
+          "OFFERED_BY_UNIVERSITY",
+          "OFFERED_BY_DEPARTMENT",
+          "TAUGHT_BY_FACULTY"
+        ]
+      },
+      "Faculty": {
+        "file": "faculty_complete_cleaned.json",
+        "count": 143,
+        "id_format": "fac-{name} or fac:{university-id}:{name}",
+        "key_fields": [
+          "id",
+          "name",
+          "university_id",
+          "department_id",
+          "expertise",
+          "interests",
+          "ai_ml_keywords"
+        ],
+        "relationships": [
+          "MEMBER_OF_DEPARTMENT",
+          "AFFILIATED_WITH_UNIVERSITY",
+          "TEACHES_COURSE"
+        ]
+      },
+      "ResearchCenter": {
+        "file": "research_centers_complete.json",
+        "count": 74,
+        "id_format": "center-{university-id}-{name}",
+        "key_fields": [
+          "id",
+          "name",
+          "focus",
+          "tags",
+          "university_id"
+        ],
+        "relationships": [
+          "AFFILIATED_WITH_UNIVERSITY",
+          "HAS_FACULTY"
+        ]
+      }
+    },
+    "relationships": {
+      "HAS_DEPARTMENT": "University -> Department",
+      "HAS_PROGRAM": "University -> Program",
+      "OFFERS_PROGRAM": "Department -> Program",
+      "MEMBER_OF": "Faculty -> Department",
+      "TEACHES": "Faculty -> Course",
+      "AFFILIATED_WITH": "Faculty/ResearchCenter -> University",
+      "HAS_COURSE": "University/Department -> Course",
+      "OFFERS_COURSE": "Department -> Course"
+    }
+  },
+  "file_structure": {
+    "universities": "CSV format with geolocation data",
+    "departments": "JSON array of department objects",
+    "programs": "CSV format (cleaned)",
+    "courses": "JSON array of course objects",
+    "faculty": "JSON array of faculty objects (cleaned)",
+    "research_centers": "JSON array of research center objects",
+    "relationships": "JSON array of relationship edges (validated)"
+  }
+}

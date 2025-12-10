@@ -1,0 +1,21 @@
+source_id,target_id,relationship_type,properties
+dept:cal-poly-humboldt:department-of-forestry-fire-and-rangeland,univ-cal-poly-humboldt,belongs_to,{"code": "", "name": "Department of Forestry, Fire & Rangeland Management"}
+dept:cal-poly-san-luis-obispo:college-of-agriculture-food-and-environm,univ-cal-poly-san-luis-obispo,belongs_to,{"code": "", "name": "College of Agriculture, Food & Environmental Sciences"}
+dept:cal-poly-san-luis-obispo:college-of-engineering,univ-cal-poly-san-luis-obispo,belongs_to,{"code": "", "name": "College of Engineering"}
+dept:clemson-university:environmental-and-natural-resources,univ-clemson-university,belongs_to,{"code": "ENR", "name": "Environmental & Natural Resources (ENR)"}
+dept:clemson-university:forestry,univ-clemson-university,belongs_to,{"code": "FOR", "name": "Forestry (FOR)"}
+dept:clemson-university:geography,univ-clemson-university,belongs_to,{"code": "GEOG", "name": "Geography (GEOG)"}
+dept:colorado-state-university:department-of-computer-science,univ-colorado-state-university,belongs_to,{"code": "CS", "name": "Department of Computer Science (CS)"}
+dept:colorado-state-university:department-of-forest-and-rangeland-stew,univ-colorado-state-university,belongs_to,{"code": "", "name": "Department of Forest and Rangeland Stewardship"}
+dept:colorado-state-university:warner-college-of-natural-resources,univ-colorado-state-university,belongs_to,{"code": "NR", "name": "Warner College of Natural Resources (NR)"}
+dept:duke-university:nicholas-school-of-the-environment,univ-duke-university,belongs_to,{"code": "", "name": "Nicholas School of the Environment"}
+dept:iowa-state-university:department-of-natural-resource-ecology-an,univ-iowa-state-university,belongs_to,{"code": "", "name": "Department of Natural Resource Ecology and Management"}
+dept:louisiana-tech-university:department-of-forestry,univ-louisiana-tech-university,belongs_to,{"code": "FOR", "name": "Department of Forestry (FOR)"}
+dept:michigan-state-university:college-of-agriculture-and-natural-resou,univ-michigan-state-university,belongs_to,{"code": "", "name": "College of Agriculture and Natural Resources"}
+dept:michigan-technological-university:department-of-computer-science,univ-michigan-technological-university,belongs_to,{"code": "CS", "name": "Department of Computer Science (CS)"}
+dept:mississippi-state-university:college-of-forest-resources,univ-mississippi-state-university,belongs_to,{"code": "", "name": "College of Forest Resources"}
+dept:north-carolina-state-university:department-of-forestry-and-environm,univ-north-carolina-state-university,belongs_to,{"code": "", "name": "Department of Forestry and Environmental Resources"}
+dept:northern-arizona-university:forestry,univ-northern-arizona-university,belongs_to,{"code": "FOR", "name": "School of Forestry (FOR)"}
+dept:northern-arizona-university:geospatial-science-and-planning,univ-northern-arizona-university,belongs_to,{"code": "GSP", "name": "School of Geospatial Sciences and Planning (GSP)"}
+dept:oregon-state-university:college-of-forestry,univ-oregon-state-university,belongs_to,{"code": "", "name": "College of Forestry"}
+dept:pennsylvania-state-university:department-of-ecosystem-science-and-m,univ-pennsylvania-state-university,belongs_to,{"code": "", "name": "Department of Ecosystem Science and Management"}

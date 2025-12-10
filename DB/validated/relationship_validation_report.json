@@ -1,0 +1,2284 @@
+{
+  "summary": {
+    "total_relationships": 2142,
+    "valid_relationships": 5,
+    "invalid_relationships": 2137,
+    "invalid_start_id_count": 1993,
+    "invalid_end_id_count": 1862,
+    "duplicate_relationships": 0,
+    "orphaned_entities": 2133,
+    "total_entities": 2141,
+    "entities_with_relationships": 8
+  },
+  "relationship_types": {
+    "HAS_DEPARTMENT": 35,
+    "OFFERS_PROGRAM": 29,
+    "HAS_PROGRAM": 45,
+    "MEMBER_OF": 50,
+    "HAS_CENTER": 8,
+    "PART_OF": 397,
+    "OFFERED_BY": 1551,
+    "APPOINTED_IN": 2,
+    "ELECTIVE_IN": 8,
+    "REQUIRED_IN": 17
+  },
+  "invalid_start_ids": [
+    {
+      "start_id": "univ-dept-university-of-wisconsin-stevens-point-college-of-natural-resources",
+      "type": "OFFERS_PROGRAM",
+      "relationship": {
+        "start_id": "univ-dept-university-of-wisconsin-stevens-point-college-of-natural-resources",
+        "end_id": "univ-prog-university-of-wisconsin-stevens-point-b-s-forestry",
+        "type": "OFFERS_PROGRAM",
+        "properties": {}
+      }
+    },
+    {
+      "start_id": "dept:cal:poly:humboldt:department:of:forestry:fire:rangeland:management",
+      "type": "OFFERS_PROGRAM",
+      "relationship": {
+        "start_id": "dept:cal:poly:humboldt:department:of:forestry:fire:rangeland:management",
+        "end_id": "prog:cal:poly:humboldt:b:s:forestry",
+        "type": "OFFERS_PROGRAM",
+        "properties": {}
+      }
+    },
+    {
+      "start_id": "univ-dept-abraham-baldwin-agricultural-college-department-of-forest-resources",
+      "type": "OFFERS_PROGRAM",
+      "relationship": {
+        "start_id": "univ-dept-abraham-baldwin-agricultural-college-department-of-forest-resources",
+        "end_id": "univ-prog-abraham-baldwin-agricultural-college-b-s-natural-resource-management-forestry-track",
+        "type": "OFFERS_PROGRAM",
+        "properties": {}
+      }
+    },
+    {
+      "start_id": "univ-dept-university-of-tennessee-knoxville-school-of-natural-resources",
+      "type": "OFFERS_PROGRAM",
+      "relationship": {
+        "start_id": "univ-dept-university-of-tennessee-knoxville-school-of-natural-resources",
+        "end_id": "univ-prog-university-of-tennessee-knoxville-b-s-forestry",
+        "type": "OFFERS_PROGRAM",
+        "properties": {}
+      }
+    },
+    {
+      "start_id": "univ-dept-university-of-maine-school-of-forest-resources",
+      "type": "OFFERS_PROGRAM",
+      "relationship": {
+        "start_id": "univ-dept-university-of-maine-school-of-forest-resources",
+        "end_id": "univ-prog-university-of-maine-b-s-in-forestry",
+        "type": "OFFERS_PROGRAM",
+        "properties": {}
+      }
+    },
+    {
+      "start_id": "univ-dept-salish-kootenai-college-division-of-natural-resources-sciences",
+      "type": "OFFERS_PROGRAM",
+      "relationship": {
+        "start_id": "univ-dept-salish-kootenai-college-division-of-natural-resources-sciences",
+        "end_id": "univ-prog-salish-kootenai-college-b-s-forestry-forest-management-emphasis",
+        "type": "OFFERS_PROGRAM",
+        "properties": {}
+      }
+    },
+    {
+      "start_id": "univ-dept-clemson-university-department-of-forestry-environmental-conservation",
+      "type": "OFFERS_PROGRAM",
+      "relationship": {
+        "start_id": "univ-dept-clemson-university-department-of-forestry-environmental-conservation",
+        "end_id": "univ-prog-clemson-university-b-s-forest-resource-management-frm",
+        "type": "OFFERS_PROGRAM",
+        "properties": {}
+      }
+    },
+    {
+      "start_id": "univ-dept-oregon-state-university-forest-engineering-resources-management-ferm",
+      "type": "OFFERS_PROGRAM",
+      "relationship": {
+        "start_id": "univ-dept-oregon-state-university-forest-engineering-resources-management-ferm",
+        "end_id": "univ-prog-oregon-state-university-b-s-forestry",
+        "type": "OFFERS_PROGRAM",
+        "properties": {}
+      }
+    },
+    {
+      "start_id": "univ-dept-oregon-state-university-forest-engineering-resources-management-ferm",
+      "type": "OFFERS_PROGRAM",
+      "relationship": {
+        "start_id": "univ-dept-oregon-state-university-forest-engineering-resources-management-ferm",
+        "end_id": "univ-prog-oregon-state-university-b-s-forest-engineering",
+        "type": "OFFERS_PROGRAM",
+        "properties": {}
+      }
+    },
+    {
+      "start_id": "univ-dept-auburn-university-school-of-forestry-cfwe",
+      "type": "OFFERS_PROGRAM",
+      "relationship": {
+        "start_id": "univ-dept-auburn-university-school-of-forestry-cfwe",
+        "end_id": "univ-prog-auburn-university-b-s-forestry",
+        "type": "OFFERS_PROGRAM",
+        "properties": {}
+      }
+    },
+    {
+      "start_id": "univ-dept-auburn-university-geospatial-environmental-informatics-cfwe",
+      "type": "OFFERS_PROGRAM",
+      "relationship": {
+        "start_id": "univ-dept-auburn-university-geospatial-environmental-informatics-cfwe",
+        "end_id": "univ-prog-auburn-university-b-s-biosystems-engineering-forest-engineering-option-forest-resources-minor",
+        "type": "OFFERS_PROGRAM",
+        "properties": {}
+      }
+    },
+    {
+      "start_id": "univ-dept-auburn-university-school-of-forestry-cfwe",
+      "type": "OFFERS_PROGRAM",
+      "relationship": {
+        "start_id": "univ-dept-auburn-university-school-of-forestry-cfwe",
+        "end_id": "univ-prog-auburn-university-master-of-natural-resources-mnr-professional-forester-option",
+        "type": "OFFERS_PROGRAM",
+        "properties": {}
+      }
+    },
+    {
+      "start_id": "univ-dept-university-of-missouri-college-of-agriculture",
+      "type": "OFFERS_PROGRAM",
+      "relationship": {
+        "start_id": "univ-dept-university-of-missouri-college-of-agriculture",
+        "end_id": "univ-prog-university-of-missouri-bs-in-environmental",
+        "type": "OFFERS_PROGRAM",
+        "properties": {}
+      }
+    },
+    {
+      "start_id": "univ-dept-university-of-missouri-college-of-agriculture",
+      "type": "OFFERS_PROGRAM",
+      "relationship": {
+        "start_id": "univ-dept-university-of-missouri-college-of-agriculture",
+        "end_id": "univ-prog-university-of-missouri-bs-cafnrschool-of-natural-resources",
+        "type": "OFFERS_PROGRAM",
+        "properties": {}
+      }
+    },
+    {
+      "start_id": "univ-dept-university-of-missouri-college-of-agriculture",
+      "type": "OFFERS_PROGRAM",
+      "relationship": {
+        "start_id": "univ-dept-university-of-missouri-college-of-agriculture",
+        "end_id": "univ-prog-university-of-missouri-bs-cafnr-environmental",
+        "type": "OFFERS_PROGRAM",
+        "properties": {}
+      }
+    },
+    {
+      "start_id": "fac-university-of-missouri-mizzou-engineers",
+      "type": "MEMBER_OF",
+      "relationship": {
+        "start_id": "fac-university-of-missouri-mizzou-engineers",
+        "end_id": "univ-dept-university-of-missouri-college-of-agriculture",
+        "type": "MEMBER_OF",
+        "properties": {}
+      }
+    },
+    {
+      "start_id": "univ-dept-ohio-state-university-college-of-food",
+      "type": "OFFERS_PROGRAM",
+      "relationship": {
+        "start_id": "univ-dept-ohio-state-university-college-of-food",
+        "end_id": "univ-prog-ohio-state-university-phd-in-forestry",
+        "type": "OFFERS_PROGRAM",
+        "properties": {}
+      }
+    },
+    {
+      "start_id": "univ-dept-purdue-university-college-of-agriculture-strategic-priorities",
+      "type": "OFFERS_PROGRAM",
+      "relationship": {
+        "start_id": "univ-dept-purdue-university-college-of-agriculture-strategic-priorities",
+        "end_id": "univ-prog-purdue-university-bs-in-forestry",
+        "type": "OFFERS_PROGRAM",
+        "properties": {}
+      }
+    },
+    {
+      "start_id": "univ-dept-purdue-university-college-of-agriculture-strategic-priorities",
+      "type": "OFFERS_PROGRAM",
+      "relationship": {
+        "start_id": "univ-dept-purdue-university-college-of-agriculture-strategic-priorities",
+        "end_id": "univ-prog-purdue-university-msphd-in-forestry",
+        "type": "OFFERS_PROGRAM",
+        "properties": {}
+      }
+    },
+    {
+      "start_id": "univ-dept-purdue-university-college-of-agriculture-strategic-priorities",
+      "type": "OFFERS_PROGRAM",
+      "relationship": {
+        "start_id": "univ-dept-purdue-university-college-of-agriculture-strategic-priorities",
+        "end_id": "univ-prog-purdue-university-phd-in-forestry",
+        "type": "OFFERS_PROGRAM",
+        "properties": {}
+      }
+    },
+    {
+      "start_id": "univ-dept-purdue-university-college-of-agriculture-strategic-priorities",
+      "type": "OFFERS_PROGRAM",
+      "relationship": {
+        "start_id": "univ-dept-purdue-university-college-of-agriculture-strategic-priorities",
+        "end_id": "univ-prog-purdue-university-phd-4135873974httpswwwcjbnetworkcomprogrampurdue-university-forestry",
+        "type": "OFFERS_PROGRAM",
+        "properties": {}
+      }
+    },
+    {
+      "start_id": "fac-purdue-university-songlin-fei-awarded-forest-science-prize",
+      "type": "MEMBER_OF",
+      "relationship": {
+        "start_id": "fac-purdue-university-songlin-fei-awarded-forest-science-prize",
+        "end_id": "univ-dept-purdue-university-college-of-agriculture-strategic-priorities",
+        "type": "MEMBER_OF",
+        "properties": {}
+      }
+    },
+    {
+      "start_id": "univ-dept-university-of-arkansas-at-monticello-college-of-forestry",
+      "type": "OFFERS_PROGRAM",
+      "relationship": {
+        "start_id": "univ-dept-university-of-arkansas-at-monticello-college-of-forestry",
+        "end_id": "univ-prog-university-of-arkansas-at-monticello-bs-in-natural-resources",
+        "type": "OFFERS_PROGRAM",
+        "properties": {}
+      }
+    },
+    {
+      "start_id": "univ-dept-university-of-arkansas-at-monticello-college-of-forestry",
+      "type": "OFFERS_PROGRAM",
+      "relationship": {
+        "start_id": "univ-dept-university-of-arkansas-at-monticello-college-of-forestry",
+        "end_id": "univ-prog-university-of-arkansas-at-monticello-bs-natural-resources",
+        "type": "OFFERS_PROGRAM",
+        "properties": {}
+      }
+    },
+    {
+      "start_id": "univ-dept-university-of-arkansas-at-monticello-college-of-forestry",
+      "type": "OFFERS_PROGRAM",
+      "relationship": {
+        "start_id": "univ-dept-university-of-arkansas-at-monticello-college-of-forestry",
+        "end_id": "univ-prog-university-of-arkansas-at-monticello-bs-university-of-arkansas-at-monticello-monticello-college-of-forestry",
+        "type": "OFFERS_PROGRAM",
+        "properties": {}
+      }
+    },
+    {
+      "start_id": "univ-dept-university-of-arkansas-at-monticello-college-of-forestry",
+      "type": "OFFERS_PROGRAM",
+      "relationship": {
+        "start_id": "univ-dept-university-of-arkansas-at-monticello-college-of-forestry",
+        "end_id": "univ-prog-university-of-arkansas-at-monticello-ms-forest-resources-core-emphases-forest-science-geospatial-science-wildlife",
+        "type": "OFFERS_PROGRAM",
+        "properties": {}
+      }
+    },
+    {
+      "start_id": "univ-dept-university-of-arkansas-at-monticello-college-of-forestry",
+      "type": "OFFERS_PROGRAM",
+      "relationship": {
+        "start_id": "univ-dept-university-of-arkansas-at-monticello-college-of-forestry",
+        "end_id": "univ-prog-university-of-arkansas-at-monticello-ms-wildlife",
+        "type": "OFFERS_PROGRAM",
+        "properties": {}
+      }
+    },
+    {
+      "start_id": "univ-dept-university-of-arkansas-at-monticello-college-of-forestry",
+      "type": "OFFERS_PROGRAM",
+      "relationship": {
+        "start_id": "univ-dept-university-of-arkansas-at-monticello-college-of-forestry",
+        "end_id": "univ-prog-university-of-arkansas-at-monticello-phd-arkansas-environmental",
+        "type": "OFFERS_PROGRAM",
+        "properties": {}
+      }
+    },
+    {
+      "start_id": "univ-dept-university-of-arkansas-at-monticello-college-of-forestry",
+      "type": "OFFERS_PROGRAM",
+      "relationship": {
+        "start_id": "univ-dept-university-of-arkansas-at-monticello-college-of-forestry",
+        "end_id": "univ-prog-university-of-arkansas-at-monticello-phd-university-of-arkansas-at-monticello-monticello-college-of-forestry",
+        "type": "OFFERS_PROGRAM",
+        "properties": {}
+      }
+    },
+    {
+      "start_id": "univ-dept-university-of-arkansas-at-monticello-college-of-forestry",
+      "type": "OFFERS_PROGRAM",
+      "relationship": {
+        "start_id": "univ-dept-university-of-arkansas-at-monticello-college-of-forestry",
+        "end_id": "univ-prog-university-of-arkansas-at-monticello-phd-forestry",
+        "type": "OFFERS_PROGRAM",
+        "properties": {}
+      }
+    },
+    {
+      "start_id": "univ-dept-university-of-arkansas-at-monticello-college-of-forestry",
+      "type": "OFFERS_PROGRAM",
+      "relationship": {
+        "start_id": "univ-dept-university-of-arkansas-at-monticello-college-of-forestry",
+        "end_id": "univ-prog-university-of-arkansas-at-monticello-phd-economicsforestry",
+        "type": "OFFERS_PROGRAM",
+        "properties": {}
+      }
+    },
+    {
+      "start_id": "dept:yale-university:department-of-agriculture",
+      "type": "PART_OF",
+      "relationship": {
+        "start_id": "dept:yale-university:department-of-agriculture",
+        "end_id": "univ-univ:yale-university",
+        "type": "PART_OF",
+        "properties": {}
+      }
+    },
+    {
+      "start_id": "dept:yale-university:department-of-agriculture-announces-key-natural-resources-an",
+      "type": "PART_OF",
+      "relationship": {
+        "start_id": "dept:yale-university:department-of-agriculture-announces-key-natural-resources-an",
+        "end_id": "univ-univ:yale-university",
+        "type": "PART_OF",
+        "properties": {}
+      }
+    },
+    {
+      "start_id": "dept:yale-university:department-of-computer-science",
+      "type": "PART_OF",
+      "relationship": {
+        "start_id": "dept:yale-university:department-of-computer-science",
+        "end_id": "univ-univ:yale-university",
+        "type": "PART_OF",
+        "properties": {}
+      }
+    },
+    {
+      "start_id": "dept:yale-university:department-of-computer-science-department-of-genetics-progra",
+      "type": "PART_OF",
+      "relationship": {
+        "start_id": "dept:yale-university:department-of-computer-science-department-of-genetics-progra",
+        "end_id": "univ-univ:yale-university",
+        "type": "PART_OF",
+        "properties": {}
+      }
+    },
+    {
+      "start_id": "dept:yale-university:department-of-genetics",
+      "type": "PART_OF",
+      "relationship": {
+        "start_id": "dept:yale-university:department-of-genetics",
+        "end_id": "univ-univ:yale-university",
+        "type": "PART_OF",
+        "properties": {}
+      }
+    },
+    {
+      "start_id": "dept:yale-university:institute-of-health",
+      "type": "PART_OF",
+      "relationship": {
+        "start_id": "dept:yale-university:institute-of-health",
+        "end_id": "univ-univ:yale-university",
+        "type": "PART_OF",
+        "properties": {}
+      }
+    },
+    {
+      "start_id": "prog:yale-university:master-of-forestry-program",
+      "type": "OFFERED_BY",
+      "relationship": {
+        "start_id": "prog:yale-university:master-of-forestry-program",
+        "end_id": "dept:yale-university:department-of-agriculture",
+        "type": "OFFERED_BY",
+        "properties": {}
+      }
+    },
+    {
+      "start_id": "prog:yale-university:master-of-forestry-mf",
+      "type": "OFFERED_BY",
+      "relationship": {
+        "start_id": "prog:yale-university:master-of-forestry-mf",
+        "end_id": "dept:yale-university:department-of-agriculture",
+        "type": "OFFERED_BY",
+        "properties": {}
+      }
+    },
+    {
+      "start_id": "prog:yale-university:phd-forestry-env-sci---cutting-edge-ai-applied-to-ecological",
+      "type": "OFFERED_BY",
+      "relationship": {
+        "start_id": "prog:yale-university:phd-forestry-env-sci---cutting-edge-ai-applied-to-ecological",
+        "end_id": "dept:yale-university:department-of-agriculture",
+        "type": "OFFERED_BY",
+        "properties": {}
+      }
+    },
+    {
+      "start_id": "dept:university-of-kentucky:college-of-agriculture",
+      "type": "PART_OF",
+      "relationship": {
+        "start_id": "dept:university-of-kentucky:college-of-agriculture",
+        "end_id": "univ-univ:university-of-kentucky",
+        "type": "PART_OF",
+        "properties": {}
+      }
+    },
+    {
+      "start_id": "dept:university-of-kentucky:college-of-engineering",
+      "type": "PART_OF",
+      "relationship": {
+        "start_id": "dept:university-of-kentucky:college-of-engineering",
+        "end_id": "univ-univ:university-of-kentucky",
+        "type": "PART_OF",
+        "properties": {}
+      }
+    },
+    {
+      "start_id": "dept:university-of-kentucky:college-of-engineering-2-establishing-research-hubs-such-as-",
+      "type": "PART_OF",
+      "relationship": {
+        "start_id": "dept:university-of-kentucky:college-of-engineering-2-establishing-research-hubs-such-as-",
+        "end_id": "univ-univ:university-of-kentucky",
+        "type": "PART_OF",
+        "properties": {}
+      }
+    },
+    {
+      "start_id": "dept:university-of-kentucky:college-of-engineering-to-promote-ai-literacy-broadly-across",
+      "type": "PART_OF",
+      "relationship": {
+        "start_id": "dept:university-of-kentucky:college-of-engineering-to-promote-ai-literacy-broadly-across",
+        "end_id": "univ-univ:university-of-kentucky",
+        "type": "PART_OF",
+        "properties": {}
+      }
+    },
+    {
+      "start_id": "dept:university-of-kentucky:college-of-engineering-through-its-department-of-computer-sc",
+      "type": "PART_OF",
+      "relationship": {
+        "start_id": "dept:university-of-kentucky:college-of-engineering-through-its-department-of-computer-sc",
+        "end_id": "univ-univ:university-of-kentucky",
+        "type": "PART_OF",
+        "properties": {}
+      }
+    },
+    {
+      "start_id": "dept:university-of-kentucky:department-of-computer-science",
+      "type": "PART_OF",
+      "relationship": {
+        "start_id": "dept:university-of-kentucky:department-of-computer-science",
+        "end_id": "univ-univ:university-of-kentucky",
+        "type": "PART_OF",
+        "properties": {}
+      }
+    },
+    {
+      "start_id": "dept:university-of-kentucky:department-of-computer-science-focuses-on-cyber-physical-hum",
+      "type": "PART_OF",
+      "relationship": {
+        "start_id": "dept:university-of-kentucky:department-of-computer-science-focuses-on-cyber-physical-hum",
+        "end_id": "univ-univ:university-of-kentucky",
+        "type": "PART_OF",
+        "properties": {}
+      }
+    },
+    {
+      "start_id": "dept:university-of-kentucky:department-of-computer-science-offers-cs-509",
+      "type": "PART_OF",
+      "relationship": {
+        "start_id": "dept:university-of-kentucky:department-of-computer-science-offers-cs-509",
+        "end_id": "univ-univ:university-of-kentucky",
+        "type": "PART_OF",
+        "properties": {}
+      }
+    },
+    {
+      "start_id": "dept:university-of-kentucky:department-of-statistics-including-dr",
+      "type": "PART_OF",
+      "relationship": {
+        "start_id": "dept:university-of-kentucky:department-of-statistics-including-dr",
+        "end_id": "univ-univ:university-of-kentucky",
+        "type": "PART_OF",
+        "properties": {}
+      }
+    },
+    {
+      "start_id": "dept:university-of-kentucky:institute-of-environmental-health-sciences",
+      "type": "PART_OF",
+      "relationship": {
+        "start_id": "dept:university-of-kentucky:institute-of-environmental-health-sciences",
+        "end_id": "univ-univ:university-of-kentucky",
+        "type": "PART_OF",
+        "properties": {}
+      }
+    },
+    {
+      "start_id": "dept:mississippi-state-university:college-of-engineering",
+      "type": "PART_OF",
+      "relationship": {
+        "start_id": "dept:mississippi-state-university:college-of-engineering",
+        "end_id": "univ-univ:mississippi-state-university",
+        "type": "PART_OF",
+        "properties": {}
+      }
+    },
+    {
+      "start_id": "dept:mississippi-state-university:college-of-forest-resources-mississippi-state-university-acc",
+      "type": "PART_OF",
+      "relationship": {
+        "start_id": "dept:mississippi-state-university:college-of-forest-resources-mississippi-state-university-acc",
+        "end_id": "univ-univ:mississippi-state-university",
+        "type": "PART_OF",
+        "properties": {}
+      }
+    },
+    {
+      "start_id": "dept:mississippi-state-university:department-of-forestry-mississippi-state-university",
+      "type": "PART_OF",
+      "relationship": {
+        "start_id": "dept:mississippi-state-university:department-of-forestry-mississippi-state-university",
+        "end_id": "univ-univ:mississippi-state-university",
+        "type": "PART_OF",
+        "properties": {}
+      }
+    },
+    {
+      "start_id": "dept:mississippi-state-university:department-of-geosciences",
+      "type": "PART_OF",
+      "relationship": {
+        "start_id": "dept:mississippi-state-university:department-of-geosciences",
+        "end_id": "univ-univ:mississippi-state-university",
+        "type": "PART_OF",
+        "properties": {}
+      }
+    },
+    {
+      "start_id": "dept:mississippi-state-university:department-of-sustainable-bioproducts",
+      "type": "PART_OF",
+      "relationship": {
+        "start_id": "dept:mississippi-state-university:department-of-sustainable-bioproducts",
+        "end_id": "univ-univ:mississippi-state-university",
+        "type": "PART_OF",
+        "properties": {}
+      }
+    },
+    {
+      "start_id": "dept:university-of-wisconsin-madison:department-of-agriculture",
+      "type": "PART_OF",
+      "relationship": {
+        "start_id": "dept:university-of-wisconsin-madison:department-of-agriculture",
+        "end_id": "univ-univ:university-of-wisconsin-madison",
+        "type": "PART_OF",
+        "properties": {}
+      }
+    },
+    {
+      "start_id": "dept:university-of-wisconsin-madison:department-of-biological-systems-engineering",
+      "type": "PART_OF",
+      "relationship": {
+        "start_id": "dept:university-of-wisconsin-madison:department-of-biological-systems-engineering",
+        "end_id": "univ-univ:university-of-wisconsin-madison",
+        "type": "PART_OF",
+        "properties": {}
+      }
+    },
+    {
+      "start_id": "dept:university-of-wisconsin-madison:department-of-energy",
+      "type": "PART_OF",
+      "relationship": {
+        "start_id": "dept:university-of-wisconsin-madison:department-of-energy",
+        "end_id": "univ-univ:university-of-wisconsin-madison",
+        "type": "PART_OF",
+        "properties": {}
+      }
+    },
+    {
+      "start_id": "dept:university-of-tennessee:college-of-ag",
+      "type": "PART_OF",
+      "relationship": {
+        "start_id": "dept:university-of-tennessee:college-of-ag",
+        "end_id": "univ-univ:university-of-tennessee",
+        "type": "PART_OF",
+        "properties": {}
+      }
+    },
+    {
+      "start_id": "dept:university-of-tennessee:college-of-agriculture",
+      "type": "PART_OF",
+      "relationship": {
+        "start_id": "dept:university-of-tennessee:college-of-agriculture",
+        "end_id": "univ-univ:university-of-tennessee",
+        "type": "PART_OF",
+        "properties": {}
+      }
+    },
+    {
+      "start_id": "dept:university-of-tennessee:college-of-engineering",
+      "type": "PART_OF",
+      "relationship": {
+        "start_id": "dept:university-of-tennessee:college-of-engineering",
+        "end_id": "univ-univ:university-of-tennessee",
+        "type": "PART_OF",
+        "properties": {}
+      }
+    },
+    {
+      "start_id": "dept:university-of-tennessee:college-of-engineering-offers-specialized-ai-concentrations-",
+      "type": "PART_OF",
+      "relationship": {
+        "start_id": "dept:university-of-tennessee:college-of-engineering-offers-specialized-ai-concentrations-",
+        "end_id": "univ-univ:university-of-tennessee",
+        "type": "PART_OF",
+        "properties": {}
+      }
+    },
+    {
+      "start_id": "dept:university-of-tennessee:institute-of-agriculture",
+      "type": "PART_OF",
+      "relationship": {
+        "start_id": "dept:university-of-tennessee:institute-of-agriculture",
+        "end_id": "univ-univ:university-of-tennessee",
+        "type": "PART_OF",
+        "properties": {}
+      }
+    },
+    {
+      "start_id": "dept:university-of-tennessee:institute-of-technology",
+      "type": "PART_OF",
+      "relationship": {
+        "start_id": "dept:university-of-tennessee:institute-of-technology",
+        "end_id": "univ-univ:university-of-tennessee",
+        "type": "PART_OF",
+        "properties": {}
+      }
+    },
+    {
+      "start_id": "dept:university-of-tennessee:school-of-natural-resources",
+      "type": "PART_OF",
+      "relationship": {
+        "start_id": "dept:university-of-tennessee:school-of-natural-resources",
+        "end_id": "univ-univ:university-of-tennessee",
+        "type": "PART_OF",
+        "properties": {}
+      }
+    },
+    {
+      "start_id": "dept:university-of-tennessee:school-of-natural-resources-exemplifies-utk",
+      "type": "PART_OF",
+      "relationship": {
+        "start_id": "dept:university-of-tennessee:school-of-natural-resources-exemplifies-utk",
+        "end_id": "univ-univ:university-of-tennessee",
+        "type": "PART_OF",
+        "properties": {}
+      }
+    },
+    {
+      "start_id": "prog:university-of-tennessee:bs-in-forestry-bsf-includes-concentrations-such-as-forest-re",
+      "type": "OFFERED_BY",
+      "relationship": {
+        "start_id": "prog:university-of-tennessee:bs-in-forestry-bsf-includes-concentrations-such-as-forest-re",
+        "end_id": "dept:university-of-tennessee:college-of-ag",
+        "type": "OFFERED_BY",
+        "properties": {}
+      }
+    },
+    {
+      "start_id": "prog:university-of-tennessee:phd-in-natural-resources-emphasizes-interdisciplinary-resear",
+      "type": "OFFERED_BY",
+      "relationship": {
+        "start_id": "prog:university-of-tennessee:phd-in-natural-resources-emphasizes-interdisciplinary-resear",
+        "end_id": "dept:university-of-tennessee:college-of-ag",
+        "type": "OFFERED_BY",
+        "properties": {}
+      }
+    },
+    {
+      "start_id": "prog:university-of-tennessee:ms-in-forestry-ms-quantitative-methods",
+      "type": "OFFERED_BY",
+      "relationship": {
+        "start_id": "prog:university-of-tennessee:ms-in-forestry-ms-quantitative-methods",
+        "end_id": "dept:university-of-tennessee:college-of-ag",
+        "type": "OFFERED_BY",
+        "properties": {}
+      }
+    },
+    {
+      "start_id": "prog:university-of-tennessee:phd-in-natural-resources-phd-natural-resource-economics",
+      "type": "OFFERED_BY",
+      "relationship": {
+        "start_id": "prog:university-of-tennessee:phd-in-natural-resources-phd-natural-resource-economics",
+        "end_id": "dept:university-of-tennessee:college-of-ag",
+        "type": "OFFERED_BY",
+        "properties": {}
+      }
+    },
+    {
+      "start_id": "prog:university-of-tennessee:ms-phd-natural-resources-forestry",
+      "type": "OFFERED_BY",
+      "relationship": {
+        "start_id": "prog:university-of-tennessee:ms-phd-natural-resources-forestry",
+        "end_id": "dept:university-of-tennessee:college-of-ag",
+        "type": "OFFERED_BY",
+        "properties": {}
+      }
+    },
+    {
+      "start_id": "prog:university-of-tennessee:phd-natural-resources-concentrations-natural-resource-econ",
+      "type": "OFFERED_BY",
+      "relationship": {
+        "start_id": "prog:university-of-tennessee:phd-natural-resources-concentrations-natural-resource-econ",
+        "end_id": "dept:university-of-tennessee:college-of-ag",
+        "type": "OFFERED_BY",
+        "properties": {}
+      }
+    },
+    {
+      "start_id": "univ-fac:university-of-tennessee:smart-ag-lab",
+      "type": "APPOINTED_IN",
+      "relationship": {
+        "start_id": "univ-fac:university-of-tennessee:smart-ag-lab",
+        "end_id": "dept:university-of-tennessee:college-of-ag",
+        "type": "APPOINTED_IN",
+        "properties": {
+          "role": null
+        }
+      }
+    },
+    {
+      "start_id": "dept:university-of-vermont:school-of-environment",
+      "type": "PART_OF",
+      "relationship": {
+        "start_id": "dept:university-of-vermont:school-of-environment",
+        "end_id": "univ-university-of-vermont",
+        "type": "PART_OF",
+        "properties": {}
+      }
+    },
+    {
+      "start_id": "dept:university-of-vermont:school-of-environment-and",
+      "type": "PART_OF",
+      "relationship": {
+        "start_id": "dept:university-of-vermont:school-of-environment-and",
+        "end_id": "univ-university-of-vermont",
+        "type": "PART_OF",
+        "properties": {}
+      }
+    },
+    {
+      "start_id": "dept:university-of-wisconsin-stevens-point:college-of-natural-resources---university-of-wisconsin",
+      "type": "PART_OF",
+      "relationship": {
+        "start_id": "dept:university-of-wisconsin-stevens-point:college-of-natural-resources---university-of-wisconsin",
+        "end_id": "univ-univ:university-of-wisconsin-stevens-point",
+        "type": "PART_OF",
+        "properties": {}
+      }
+    },
+    {
+      "start_id": "dept:university-of-wisconsin-stevens-point:college-of-natural-resources-graduate-program-application-fo",
+      "type": "PART_OF",
+      "relationship": {
+        "start_id": "dept:university-of-wisconsin-stevens-point:college-of-natural-resources-graduate-program-application-fo",
+        "end_id": "univ-univ:university-of-wisconsin-stevens-point",
+        "type": "PART_OF",
+        "properties": {}
+      }
+    },
+    {
+      "start_id": "dept:cal-poly-humboldt:college-of-professional-studies",
+      "type": "PART_OF",
+      "relationship": {
+        "start_id": "dept:cal-poly-humboldt:college-of-professional-studies",
+        "end_id": "univ-cal-poly-humboldt",
+        "type": "PART_OF",
+        "properties": {}
+      }
+    },
+    {
+      "start_id": "dept:cal-poly-humboldt:college-of-professional-studies-by-laws",
+      "type": "PART_OF",
+      "relationship": {
+        "start_id": "dept:cal-poly-humboldt:college-of-professional-studies-by-laws",
+        "end_id": "univ-cal-poly-humboldt",
+        "type": "PART_OF",
+        "properties": {}
+      }
+    },
+    {
+      "start_id": "dept:cal-poly-humboldt:college-of-professional-studies-emphasizes-shared-governance",
+      "type": "PART_OF",
+      "relationship": {
+        "start_id": "dept:cal-poly-humboldt:college-of-professional-studies-emphasizes-shared-governance",
+        "end_id": "univ-cal-poly-humboldt",
+        "type": "PART_OF",
+        "properties": {}
+      }
+    },
+    {
+      "start_id": "dept:cal-poly-humboldt:department-of-agriculture",
+      "type": "PART_OF",
+      "relationship": {
+        "start_id": "dept:cal-poly-humboldt:department-of-agriculture",
+        "end_id": "univ-cal-poly-humboldt",
+        "type": "PART_OF",
+        "properties": {}
+      }
+    },
+    {
+      "start_id": "dept:cal-poly-humboldt:department-of-computer-science-offers-introductory-courses-s",
+      "type": "PART_OF",
+      "relationship": {
+        "start_id": "dept:cal-poly-humboldt:department-of-computer-science-offers-introductory-courses-s",
+        "end_id": "univ-cal-poly-humboldt",
+        "type": "PART_OF",
+        "properties": {}
+      }
+    },
+    {
+      "start_id": "dept:cal-poly-humboldt:department-of-geology",
+      "type": "PART_OF",
+      "relationship": {
+        "start_id": "dept:cal-poly-humboldt:department-of-geology",
+        "end_id": "univ-cal-poly-humboldt",
+        "type": "PART_OF",
+        "properties": {}
+      }
+    },
+    {
+      "start_id": "dept:cal-poly-humboldt:department-of-mathematics",
+      "type": "PART_OF",
+      "relationship": {
+        "start_id": "dept:cal-poly-humboldt:department-of-mathematics",
+        "end_id": "univ-cal-poly-humboldt",
+        "type": "PART_OF",
+        "properties": {}
+      }
+    },
+    {
+      "start_id": "dept:cal-poly-humboldt:department-of-oceanography",
+      "type": "PART_OF",
+      "relationship": {
+        "start_id": "dept:cal-poly-humboldt:department-of-oceanography",
+        "end_id": "univ-cal-poly-humboldt",
+        "type": "PART_OF",
+        "properties": {}
+      }
+    },
+    {
+      "start_id": "dept:university-of-montana:department-of-geography",
+      "type": "PART_OF",
+      "relationship": {
+        "start_id": "dept:university-of-montana:department-of-geography",
+        "end_id": "univ-university-of-montana",
+        "type": "PART_OF",
+        "properties": {}
+      }
+    },
+    {
+      "start_id": "dept:university-of-montana:department-of-geosciences-dr",
+      "type": "PART_OF",
+      "relationship": {
+        "start_id": "dept:university-of-montana:department-of-geosciences-dr",
+        "end_id": "univ-university-of-montana",
+        "type": "PART_OF",
+        "properties": {}
+      }
+    },
+    {
+      "start_id": "dept:university-of-montana:department-of-mathematical-sciences",
+      "type": "PART_OF",
+      "relationship": {
+        "start_id": "dept:university-of-montana:department-of-mathematical-sciences",
+        "end_id": "univ-university-of-montana",
+        "type": "PART_OF",
+        "properties": {}
+      }
+    },
+    {
+      "start_id": "dept:abraham-baldwin-agricultural-college:abraham-baldwin-agricultural-college",
+      "type": "PART_OF",
+      "relationship": {
+        "start_id": "dept:abraham-baldwin-agricultural-college:abraham-baldwin-agricultural-college",
+        "end_id": "univ-abraham-baldwin-agricultural-college",
+        "type": "PART_OF",
+        "properties": {}
+      }
+    },
+    {
+      "start_id": "dept:colorado-state-university:31-warner-college-of-natural-resources-wcnr-overview",
+      "type": "PART_OF",
+      "relationship": {
+        "start_id": "dept:colorado-state-university:31-warner-college-of-natural-resources-wcnr-overview",
+        "end_id": "univ-colorado-state-university",
+        "type": "PART_OF",
+        "properties": {}
+      }
+    },
+    {
+      "start_id": "dept:colorado-state-university:51-computer-science-department",
+      "type": "PART_OF",
+      "relationship": {
+        "start_id": "dept:colorado-state-university:51-computer-science-department",
+        "end_id": "univ-colorado-state-university",
+        "type": "PART_OF",
+        "properties": {}
+      }
+    },
+    {
+      "start_id": "dept:colorado-state-university:52-statistics-department",
+      "type": "PART_OF",
+      "relationship": {
+        "start_id": "dept:colorado-state-university:52-statistics-department",
+        "end_id": "univ-colorado-state-university",
+        "type": "PART_OF",
+        "properties": {}
+      }
+    },
+    {
+      "start_id": "dept:colorado-state-university:54-college-of-engineering",
+      "type": "PART_OF",
+      "relationship": {
+        "start_id": "dept:colorado-state-university:54-college-of-engineering",
+        "end_id": "univ-colorado-state-university",
+        "type": "PART_OF",
+        "properties": {}
+      }
+    },
+    {
+      "start_id": "dept:colorado-state-university:82-college-strategic-plans",
+      "type": "PART_OF",
+      "relationship": {
+        "start_id": "dept:colorado-state-university:82-college-strategic-plans",
+        "end_id": "univ-colorado-state-university",
+        "type": "PART_OF",
+        "properties": {}
+      }
+    },
+    {
+      "start_id": "dept:colorado-state-university:college-of-engineering",
+      "type": "PART_OF",
+      "relationship": {
+        "start_id": "dept:colorado-state-university:college-of-engineering",
+        "end_id": "univ-colorado-state-university",
+        "type": "PART_OF",
+        "properties": {}
+      }
+    },
+    {
+      "start_id": "dept:colorado-state-university:college-of-engineering-integrates-computational-approaches-a",
+      "type": "PART_OF",
+      "relationship": {
+        "start_id": "dept:colorado-state-university:college-of-engineering-integrates-computational-approaches-a",
+        "end_id": "univ-colorado-state-university",
+        "type": "PART_OF",
+        "properties": {}
+      }
+    },
+    {
+      "start_id": "dept:colorado-state-university:college-of-engineering-provide-alternative-pathways",
+      "type": "PART_OF",
+      "relationship": {
+        "start_id": "dept:colorado-state-university:college-of-engineering-provide-alternative-pathways",
+        "end_id": "univ-colorado-state-university",
+        "type": "PART_OF",
+        "properties": {}
+      }
+    },
+    {
+      "start_id": "dept:colorado-state-university:college-of-liberal-arts",
+      "type": "PART_OF",
+      "relationship": {
+        "start_id": "dept:colorado-state-university:college-of-liberal-arts",
+        "end_id": "univ-colorado-state-university",
+        "type": "PART_OF",
+        "properties": {}
+      }
+    },
+    {
+      "start_id": "dept:colorado-state-university:college-of-natural",
+      "type": "PART_OF",
+      "relationship": {
+        "start_id": "dept:colorado-state-university:college-of-natural",
+        "end_id": "univ-colorado-state-university",
+        "type": "PART_OF",
+        "properties": {}
+      }
+    },
+    {
+      "start_id": "dept:colorado-state-university:college-of-natural-resources",
+      "type": "PART_OF",
+      "relationship": {
+        "start_id": "dept:colorado-state-university:college-of-natural-resources",
+        "end_id": "univ-colorado-state-university",
+        "type": "PART_OF",
+        "properties": {}
+      }
+    }
+  ],
+  "invalid_end_ids": [
+    {
+      "end_id": "univ-dept-colorado-state-university-warner-college-of-natural-resources",
+      "type": "HAS_DEPARTMENT",
+      "relationship": {
+        "start_id": "univ-colorado-state-university",
+        "end_id": "univ-dept-colorado-state-university-warner-college-of-natural-resources",
+        "type": "HAS_DEPARTMENT",
+        "properties": {}
+      }
+    },
+    {
+      "end_id": "univ-dept-university-of-wisconsin-stevens-point-college-of-natural-resources",
+      "type": "HAS_DEPARTMENT",
+      "relationship": {
+        "start_id": "univ-university-of-wisconsin-stevens-point",
+        "end_id": "univ-dept-university-of-wisconsin-stevens-point-college-of-natural-resources",
+        "type": "HAS_DEPARTMENT",
+        "properties": {}
+      }
+    },
+    {
+      "end_id": "dept:cal:poly:humboldt:department:of:forestry:fire:rangeland:management",
+      "type": "HAS_DEPARTMENT",
+      "relationship": {
+        "start_id": "univ-cal-poly-humboldt",
+        "end_id": "dept:cal:poly:humboldt:department:of:forestry:fire:rangeland:management",
+        "type": "HAS_DEPARTMENT",
+        "properties": {}
+      }
+    },
+    {
+      "end_id": "univ-dept-abraham-baldwin-agricultural-college-department-of-forest-resources",
+      "type": "HAS_DEPARTMENT",
+      "relationship": {
+        "start_id": "univ-abraham-baldwin-agricultural-college",
+        "end_id": "univ-dept-abraham-baldwin-agricultural-college-department-of-forest-resources",
+        "type": "HAS_DEPARTMENT",
+        "properties": {}
+      }
+    },
+    {
+      "end_id": "univ-dept-university-of-tennessee-knoxville-school-of-natural-resources",
+      "type": "HAS_DEPARTMENT",
+      "relationship": {
+        "start_id": "univ-university-of-tennessee-knoxville",
+        "end_id": "univ-dept-university-of-tennessee-knoxville-school-of-natural-resources",
+        "type": "HAS_DEPARTMENT",
+        "properties": {}
+      }
+    },
+    {
+      "end_id": "univ-prog-university-of-wisconsin-stevens-point-b-s-forestry",
+      "type": "OFFERS_PROGRAM",
+      "relationship": {
+        "start_id": "univ-dept-university-of-wisconsin-stevens-point-college-of-natural-resources",
+        "end_id": "univ-prog-university-of-wisconsin-stevens-point-b-s-forestry",
+        "type": "OFFERS_PROGRAM",
+        "properties": {}
+      }
+    },
+    {
+      "end_id": "univ-prog-university-of-wisconsin-stevens-point-b-s-forestry",
+      "type": "HAS_PROGRAM",
+      "relationship": {
+        "start_id": "univ-university-of-wisconsin-stevens-point",
+        "end_id": "univ-prog-university-of-wisconsin-stevens-point-b-s-forestry",
+        "type": "HAS_PROGRAM",
+        "properties": {}
+      }
+    },
+    {
+      "end_id": "prog:cal:poly:humboldt:b:s:forestry",
+      "type": "OFFERS_PROGRAM",
+      "relationship": {
+        "start_id": "dept:cal:poly:humboldt:department:of:forestry:fire:rangeland:management",
+        "end_id": "prog:cal:poly:humboldt:b:s:forestry",
+        "type": "OFFERS_PROGRAM",
+        "properties": {}
+      }
+    },
+    {
+      "end_id": "prog:cal:poly:humboldt:b:s:forestry",
+      "type": "HAS_PROGRAM",
+      "relationship": {
+        "start_id": "univ-cal-poly-humboldt",
+        "end_id": "prog:cal:poly:humboldt:b:s:forestry",
+        "type": "HAS_PROGRAM",
+        "properties": {}
+      }
+    },
+    {
+      "end_id": "univ-prog-abraham-baldwin-agricultural-college-b-s-natural-resource-management-forestry-track",
+      "type": "OFFERS_PROGRAM",
+      "relationship": {
+        "start_id": "univ-dept-abraham-baldwin-agricultural-college-department-of-forest-resources",
+        "end_id": "univ-prog-abraham-baldwin-agricultural-college-b-s-natural-resource-management-forestry-track",
+        "type": "OFFERS_PROGRAM",
+        "properties": {}
+      }
+    },
+    {
+      "end_id": "univ-prog-abraham-baldwin-agricultural-college-b-s-natural-resource-management-forestry-track",
+      "type": "HAS_PROGRAM",
+      "relationship": {
+        "start_id": "univ-abraham-baldwin-agricultural-college",
+        "end_id": "univ-prog-abraham-baldwin-agricultural-college-b-s-natural-resource-management-forestry-track",
+        "type": "HAS_PROGRAM",
+        "properties": {}
+      }
+    },
+    {
+      "end_id": "univ-prog-university-of-vermont-b-s-forestry",
+      "type": "HAS_PROGRAM",
+      "relationship": {
+        "start_id": "univ-university-of-vermont",
+        "end_id": "univ-prog-university-of-vermont-b-s-forestry",
+        "type": "HAS_PROGRAM",
+        "properties": {}
+      }
+    },
+    {
+      "end_id": "univ-prog-university-of-tennessee-knoxville-b-s-forestry",
+      "type": "OFFERS_PROGRAM",
+      "relationship": {
+        "start_id": "univ-dept-university-of-tennessee-knoxville-school-of-natural-resources",
+        "end_id": "univ-prog-university-of-tennessee-knoxville-b-s-forestry",
+        "type": "OFFERS_PROGRAM",
+        "properties": {}
+      }
+    },
+    {
+      "end_id": "univ-prog-university-of-tennessee-knoxville-b-s-forestry",
+      "type": "HAS_PROGRAM",
+      "relationship": {
+        "start_id": "univ-university-of-tennessee-knoxville",
+        "end_id": "univ-prog-university-of-tennessee-knoxville-b-s-forestry",
+        "type": "HAS_PROGRAM",
+        "properties": {}
+      }
+    },
+    {
+      "end_id": "univ-dept-colorado-state-university-warner-college-of-natural-resources",
+      "type": "MEMBER_OF",
+      "relationship": {
+        "start_id": "fac-kyle-horton",
+        "end_id": "univ-dept-colorado-state-university-warner-college-of-natural-resources",
+        "type": "MEMBER_OF",
+        "properties": {}
+      }
+    },
+    {
+      "end_id": "univ-dept-university-of-tennessee-knoxville-school-of-natural-resources",
+      "type": "MEMBER_OF",
+      "relationship": {
+        "start_id": "fac-timothy-m-young",
+        "end_id": "univ-dept-university-of-tennessee-knoxville-school-of-natural-resources",
+        "type": "MEMBER_OF",
+        "properties": {}
+      }
+    },
+    {
+      "end_id": "univ-dept-utah-state-university-s-j-jessie-e-quinney-college-of-natural-resources",
+      "type": "HAS_DEPARTMENT",
+      "relationship": {
+        "start_id": "univ-utah-state-university",
+        "end_id": "univ-dept-utah-state-university-s-j-jessie-e-quinney-college-of-natural-resources",
+        "type": "HAS_DEPARTMENT",
+        "properties": {}
+      }
+    },
+    {
+      "end_id": "univ-dept-university-of-maine-school-of-forest-resources",
+      "type": "HAS_DEPARTMENT",
+      "relationship": {
+        "start_id": "univ-university-of-maine",
+        "end_id": "univ-dept-university-of-maine-school-of-forest-resources",
+        "type": "HAS_DEPARTMENT",
+        "properties": {}
+      }
+    },
+    {
+      "end_id": "univ-prog-duke-university-master-of-forestry-mf",
+      "type": "HAS_PROGRAM",
+      "relationship": {
+        "start_id": "univ-duke-university",
+        "end_id": "univ-prog-duke-university-master-of-forestry-mf",
+        "type": "HAS_PROGRAM",
+        "properties": {}
+      }
+    },
+    {
+      "end_id": "univ-prog-duke-university-master-of-environmental-management-mem",
+      "type": "HAS_PROGRAM",
+      "relationship": {
+        "start_id": "univ-duke-university",
+        "end_id": "univ-prog-duke-university-master-of-environmental-management-mem",
+        "type": "HAS_PROGRAM",
+        "properties": {}
+      }
+    },
+    {
+      "end_id": "univ-prog-university-of-new-hampshire-b-s-in-forestry-b-s-f",
+      "type": "HAS_PROGRAM",
+      "relationship": {
+        "start_id": "univ-university-of-new-hampshire",
+        "end_id": "univ-prog-university-of-new-hampshire-b-s-in-forestry-b-s-f",
+        "type": "HAS_PROGRAM",
+        "properties": {}
+      }
+    },
+    {
+      "end_id": "univ-prog-university-of-washington-master-of-forest-resources-forest-management",
+      "type": "HAS_PROGRAM",
+      "relationship": {
+        "start_id": "univ-university-of-washington",
+        "end_id": "univ-prog-university-of-washington-master-of-forest-resources-forest-management",
+        "type": "HAS_PROGRAM",
+        "properties": {}
+      }
+    },
+    {
+      "end_id": "univ-prog-university-of-maine-b-s-in-forestry",
+      "type": "OFFERS_PROGRAM",
+      "relationship": {
+        "start_id": "univ-dept-university-of-maine-school-of-forest-resources",
+        "end_id": "univ-prog-university-of-maine-b-s-in-forestry",
+        "type": "OFFERS_PROGRAM",
+        "properties": {}
+      }
+    },
+    {
+      "end_id": "univ-prog-university-of-maine-b-s-in-forestry",
+      "type": "HAS_PROGRAM",
+      "relationship": {
+        "start_id": "univ-university-of-maine",
+        "end_id": "univ-prog-university-of-maine-b-s-in-forestry",
+        "type": "HAS_PROGRAM",
+        "properties": {}
+      }
+    },
+    {
+      "end_id": "univ-center-university-of-new-hampshire-earth-systems-research-center-esrc",
+      "type": "HAS_CENTER",
+      "relationship": {
+        "start_id": "univ-university-of-new-hampshire",
+        "end_id": "univ-center-university-of-new-hampshire-earth-systems-research-center-esrc",
+        "type": "HAS_CENTER",
+        "properties": {}
+      }
+    },
+    {
+      "end_id": "univ-center-university-of-washington-escience-institute",
+      "type": "HAS_CENTER",
+      "relationship": {
+        "start_id": "univ-university-of-washington",
+        "end_id": "univ-center-university-of-washington-escience-institute",
+        "type": "HAS_CENTER",
+        "properties": {}
+      }
+    },
+    {
+      "end_id": "univ-center-university-of-maine-umaine-ai-initiative",
+      "type": "HAS_CENTER",
+      "relationship": {
+        "start_id": "univ-university-of-maine",
+        "end_id": "univ-center-university-of-maine-umaine-ai-initiative",
+        "type": "HAS_CENTER",
+        "properties": {}
+      }
+    },
+    {
+      "end_id": "univ-center-university-of-maine-arcsim-advanced-research-computing",
+      "type": "HAS_CENTER",
+      "relationship": {
+        "start_id": "univ-university-of-maine",
+        "end_id": "univ-center-university-of-maine-arcsim-advanced-research-computing",
+        "type": "HAS_CENTER",
+        "properties": {}
+      }
+    },
+    {
+      "end_id": "univ-dept-salish-kootenai-college-division-of-natural-resources-sciences",
+      "type": "HAS_DEPARTMENT",
+      "relationship": {
+        "start_id": "univ-salish-kootenai-college",
+        "end_id": "univ-dept-salish-kootenai-college-division-of-natural-resources-sciences",
+        "type": "HAS_DEPARTMENT",
+        "properties": {}
+      }
+    },
+    {
+      "end_id": "univ-dept-clemson-university-department-of-forestry-environmental-conservation",
+      "type": "HAS_DEPARTMENT",
+      "relationship": {
+        "start_id": "univ-clemson-university",
+        "end_id": "univ-dept-clemson-university-department-of-forestry-environmental-conservation",
+        "type": "HAS_DEPARTMENT",
+        "properties": {}
+      }
+    },
+    {
+      "end_id": "univ-dept-oregon-state-university-forest-engineering-resources-management-ferm",
+      "type": "HAS_DEPARTMENT",
+      "relationship": {
+        "start_id": "univ-oregon-state-university",
+        "end_id": "univ-dept-oregon-state-university-forest-engineering-resources-management-ferm",
+        "type": "HAS_DEPARTMENT",
+        "properties": {}
+      }
+    },
+    {
+      "end_id": "univ-dept-oregon-state-university-forest-ecosystems-society-fes",
+      "type": "HAS_DEPARTMENT",
+      "relationship": {
+        "start_id": "univ-oregon-state-university",
+        "end_id": "univ-dept-oregon-state-university-forest-ecosystems-society-fes",
+        "type": "HAS_DEPARTMENT",
+        "properties": {}
+      }
+    },
+    {
+      "end_id": "univ-dept-oregon-state-university-wood-science-engineering-wse",
+      "type": "HAS_DEPARTMENT",
+      "relationship": {
+        "start_id": "univ-oregon-state-university",
+        "end_id": "univ-dept-oregon-state-university-wood-science-engineering-wse",
+        "type": "HAS_DEPARTMENT",
+        "properties": {}
+      }
+    },
+    {
+      "end_id": "univ-dept-auburn-university-school-of-forestry-cfwe",
+      "type": "HAS_DEPARTMENT",
+      "relationship": {
+        "start_id": "univ-auburn-university",
+        "end_id": "univ-dept-auburn-university-school-of-forestry-cfwe",
+        "type": "HAS_DEPARTMENT",
+        "properties": {}
+      }
+    },
+    {
+      "end_id": "univ-dept-auburn-university-geospatial-environmental-informatics-cfwe",
+      "type": "HAS_DEPARTMENT",
+      "relationship": {
+        "start_id": "univ-auburn-university",
+        "end_id": "univ-dept-auburn-university-geospatial-environmental-informatics-cfwe",
+        "type": "HAS_DEPARTMENT",
+        "properties": {}
+      }
+    },
+    {
+      "end_id": "univ-prog-salish-kootenai-college-b-s-forestry-forest-management-emphasis",
+      "type": "OFFERS_PROGRAM",
+      "relationship": {
+        "start_id": "univ-dept-salish-kootenai-college-division-of-natural-resources-sciences",
+        "end_id": "univ-prog-salish-kootenai-college-b-s-forestry-forest-management-emphasis",
+        "type": "OFFERS_PROGRAM",
+        "properties": {}
+      }
+    },
+    {
+      "end_id": "univ-prog-salish-kootenai-college-b-s-forestry-forest-management-emphasis",
+      "type": "HAS_PROGRAM",
+      "relationship": {
+        "start_id": "univ-salish-kootenai-college",
+        "end_id": "univ-prog-salish-kootenai-college-b-s-forestry-forest-management-emphasis",
+        "type": "HAS_PROGRAM",
+        "properties": {}
+      }
+    },
+    {
+      "end_id": "univ-prog-clemson-university-b-s-forest-resource-management-frm",
+      "type": "OFFERS_PROGRAM",
+      "relationship": {
+        "start_id": "univ-dept-clemson-university-department-of-forestry-environmental-conservation",
+        "end_id": "univ-prog-clemson-university-b-s-forest-resource-management-frm",
+        "type": "OFFERS_PROGRAM",
+        "properties": {}
+      }
+    },
+    {
+      "end_id": "univ-prog-clemson-university-b-s-forest-resource-management-frm",
+      "type": "HAS_PROGRAM",
+      "relationship": {
+        "start_id": "univ-clemson-university",
+        "end_id": "univ-prog-clemson-university-b-s-forest-resource-management-frm",
+        "type": "HAS_PROGRAM",
+        "properties": {}
+      }
+    },
+    {
+      "end_id": "univ-prog-oregon-state-university-b-s-forestry",
+      "type": "OFFERS_PROGRAM",
+      "relationship": {
+        "start_id": "univ-dept-oregon-state-university-forest-engineering-resources-management-ferm",
+        "end_id": "univ-prog-oregon-state-university-b-s-forestry",
+        "type": "OFFERS_PROGRAM",
+        "properties": {}
+      }
+    },
+    {
+      "end_id": "univ-prog-oregon-state-university-b-s-forestry",
+      "type": "HAS_PROGRAM",
+      "relationship": {
+        "start_id": "univ-oregon-state-university",
+        "end_id": "univ-prog-oregon-state-university-b-s-forestry",
+        "type": "HAS_PROGRAM",
+        "properties": {}
+      }
+    },
+    {
+      "end_id": "univ-prog-oregon-state-university-b-s-forest-engineering",
+      "type": "OFFERS_PROGRAM",
+      "relationship": {
+        "start_id": "univ-dept-oregon-state-university-forest-engineering-resources-management-ferm",
+        "end_id": "univ-prog-oregon-state-university-b-s-forest-engineering",
+        "type": "OFFERS_PROGRAM",
+        "properties": {}
+      }
+    },
+    {
+      "end_id": "univ-prog-oregon-state-university-b-s-forest-engineering",
+      "type": "HAS_PROGRAM",
+      "relationship": {
+        "start_id": "univ-oregon-state-university",
+        "end_id": "univ-prog-oregon-state-university-b-s-forest-engineering",
+        "type": "HAS_PROGRAM",
+        "properties": {}
+      }
+    },
+    {
+      "end_id": "univ-prog-auburn-university-b-s-forestry",
+      "type": "OFFERS_PROGRAM",
+      "relationship": {
+        "start_id": "univ-dept-auburn-university-school-of-forestry-cfwe",
+        "end_id": "univ-prog-auburn-university-b-s-forestry",
+        "type": "OFFERS_PROGRAM",
+        "properties": {}
+      }
+    },
+    {
+      "end_id": "univ-prog-auburn-university-b-s-forestry",
+      "type": "HAS_PROGRAM",
+      "relationship": {
+        "start_id": "univ-auburn-university",
+        "end_id": "univ-prog-auburn-university-b-s-forestry",
+        "type": "HAS_PROGRAM",
+        "properties": {}
+      }
+    },
+    {
+      "end_id": "univ-prog-auburn-university-b-s-biosystems-engineering-forest-engineering-option-forest-resources-minor",
+      "type": "OFFERS_PROGRAM",
+      "relationship": {
+        "start_id": "univ-dept-auburn-university-geospatial-environmental-informatics-cfwe",
+        "end_id": "univ-prog-auburn-university-b-s-biosystems-engineering-forest-engineering-option-forest-resources-minor",
+        "type": "OFFERS_PROGRAM",
+        "properties": {}
+      }
+    },
+    {
+      "end_id": "univ-prog-auburn-university-b-s-biosystems-engineering-forest-engineering-option-forest-resources-minor",
+      "type": "HAS_PROGRAM",
+      "relationship": {
+        "start_id": "univ-auburn-university",
+        "end_id": "univ-prog-auburn-university-b-s-biosystems-engineering-forest-engineering-option-forest-resources-minor",
+        "type": "HAS_PROGRAM",
+        "properties": {}
+      }
+    },
+    {
+      "end_id": "univ-prog-auburn-university-master-of-natural-resources-mnr-professional-forester-option",
+      "type": "OFFERS_PROGRAM",
+      "relationship": {
+        "start_id": "univ-dept-auburn-university-school-of-forestry-cfwe",
+        "end_id": "univ-prog-auburn-university-master-of-natural-resources-mnr-professional-forester-option",
+        "type": "OFFERS_PROGRAM",
+        "properties": {}
+      }
+    },
+    {
+      "end_id": "univ-prog-auburn-university-master-of-natural-resources-mnr-professional-forester-option",
+      "type": "HAS_PROGRAM",
+      "relationship": {
+        "start_id": "univ-auburn-university",
+        "end_id": "univ-prog-auburn-university-master-of-natural-resources-mnr-professional-forester-option",
+        "type": "HAS_PROGRAM",
+        "properties": {}
+      }
+    },
+    {
+      "end_id": "univ-center-salish-kootenai-college-indigenous-research-center-irc",
+      "type": "HAS_CENTER",
+      "relationship": {
+        "start_id": "univ-salish-kootenai-college",
+        "end_id": "univ-center-salish-kootenai-college-indigenous-research-center-irc",
+        "type": "HAS_CENTER",
+        "properties": {}
+      }
+    },
+    {
+      "end_id": "univ-center-oregon-state-university-aerial-information-systems-laboratory-aisl",
+      "type": "HAS_CENTER",
+      "relationship": {
+        "start_id": "univ-oregon-state-university",
+        "end_id": "univ-center-oregon-state-university-aerial-information-systems-laboratory-aisl",
+        "type": "HAS_CENTER",
+        "properties": {}
+      }
+    },
+    {
+      "end_id": "univ-center-oregon-state-university-environmental-remote-sensing-applications-lab-ersal",
+      "type": "HAS_CENTER",
+      "relationship": {
+        "start_id": "univ-oregon-state-university",
+        "end_id": "univ-center-oregon-state-university-environmental-remote-sensing-applications-lab-ersal",
+        "type": "HAS_CENTER",
+        "properties": {}
+      }
+    },
+    {
+      "end_id": "univ-center-auburn-university-geospatial-environmental-informatics-gei-group",
+      "type": "HAS_CENTER",
+      "relationship": {
+        "start_id": "univ-auburn-university",
+        "end_id": "univ-center-auburn-university-geospatial-environmental-informatics-gei-group",
+        "type": "HAS_CENTER",
+        "properties": {}
+      }
+    },
+    {
+      "end_id": "univ-dept-oregon-state-university-forest-engineering-resources-management-ferm",
+      "type": "MEMBER_OF",
+      "relationship": {
+        "start_id": "fac-oregon-state-university-michael-wing",
+        "end_id": "univ-dept-oregon-state-university-forest-engineering-resources-management-ferm",
+        "type": "MEMBER_OF",
+        "properties": {}
+      }
+    },
+    {
+      "end_id": "univ-dept-auburn-university-school-of-forestry-cfwe",
+      "type": "MEMBER_OF",
+      "relationship": {
+        "start_id": "fac-auburn-university-latif-kalin",
+        "end_id": "univ-dept-auburn-university-school-of-forestry-cfwe",
+        "type": "MEMBER_OF",
+        "properties": {}
+      }
+    },
+    {
+      "end_id": "univ-dept-auburn-university-school-of-forestry-cfwe",
+      "type": "MEMBER_OF",
+      "relationship": {
+        "start_id": "fac-auburn-university-sanjiv-kumar",
+        "end_id": "univ-dept-auburn-university-school-of-forestry-cfwe",
+        "type": "MEMBER_OF",
+        "properties": {}
+      }
+    },
+    {
+      "end_id": "univ-dept-auburn-university-school-of-forestry-cfwe",
+      "type": "MEMBER_OF",
+      "relationship": {
+        "start_id": "fac-auburn-university-zhaofei-joseph-fan",
+        "end_id": "univ-dept-auburn-university-school-of-forestry-cfwe",
+        "type": "MEMBER_OF",
+        "properties": {}
+      }
+    },
+    {
+      "end_id": "univ-dept-auburn-university-school-of-forestry-cfwe",
+      "type": "MEMBER_OF",
+      "relationship": {
+        "start_id": "fac-auburn-university-li-an",
+        "end_id": "univ-dept-auburn-university-school-of-forestry-cfwe",
+        "type": "MEMBER_OF",
+        "properties": {}
+      }
+    },
+    {
+      "end_id": "univ-dept-auburn-university-school-of-forestry-cfwe",
+      "type": "MEMBER_OF",
+      "relationship": {
+        "start_id": "fac-auburn-university-timothy-m-shearman",
+        "end_id": "univ-dept-auburn-university-school-of-forestry-cfwe",
+        "type": "MEMBER_OF",
+        "properties": {}
+      }
+    },
+    {
+      "end_id": "univ-prog-university-of-missouri-bs-in-environmental",
+      "type": "OFFERS_PROGRAM",
+      "relationship": {
+        "start_id": "univ-dept-university-of-missouri-college-of-agriculture",
+        "end_id": "univ-prog-university-of-missouri-bs-in-environmental",
+        "type": "OFFERS_PROGRAM",
+        "properties": {}
+      }
+    },
+    {
+      "end_id": "univ-prog-university-of-missouri-bs-cafnrschool-of-natural-resources",
+      "type": "OFFERS_PROGRAM",
+      "relationship": {
+        "start_id": "univ-dept-university-of-missouri-college-of-agriculture",
+        "end_id": "univ-prog-university-of-missouri-bs-cafnrschool-of-natural-resources",
+        "type": "OFFERS_PROGRAM",
+        "properties": {}
+      }
+    },
+    {
+      "end_id": "univ-prog-university-of-missouri-bs-cafnr-environmental",
+      "type": "OFFERS_PROGRAM",
+      "relationship": {
+        "start_id": "univ-dept-university-of-missouri-college-of-agriculture",
+        "end_id": "univ-prog-university-of-missouri-bs-cafnr-environmental",
+        "type": "OFFERS_PROGRAM",
+        "properties": {}
+      }
+    },
+    {
+      "end_id": "univ-dept-university-of-missouri-college-of-agriculture",
+      "type": "MEMBER_OF",
+      "relationship": {
+        "start_id": "fac-university-of-missouri-neil-fox",
+        "end_id": "univ-dept-university-of-missouri-college-of-agriculture",
+        "type": "MEMBER_OF",
+        "properties": {}
+      }
+    },
+    {
+      "end_id": "univ-dept-university-of-missouri-college-of-agriculture",
+      "type": "MEMBER_OF",
+      "relationship": {
+        "start_id": "fac-university-of-missouri-baolin-deng",
+        "end_id": "univ-dept-university-of-missouri-college-of-agriculture",
+        "type": "MEMBER_OF",
+        "properties": {}
+      }
+    },
+    {
+      "end_id": "univ-dept-university-of-missouri-college-of-agriculture",
+      "type": "MEMBER_OF",
+      "relationship": {
+        "start_id": "fac-university-of-missouri-yaw-adu",
+        "end_id": "univ-dept-university-of-missouri-college-of-agriculture",
+        "type": "MEMBER_OF",
+        "properties": {}
+      }
+    },
+    {
+      "end_id": "univ-dept-university-of-missouri-college-of-agriculture",
+      "type": "MEMBER_OF",
+      "relationship": {
+        "start_id": "fac-university-of-missouri-timothy-matisziw",
+        "end_id": "univ-dept-university-of-missouri-college-of-agriculture",
+        "type": "MEMBER_OF",
+        "properties": {}
+      }
+    },
+    {
+      "end_id": "univ-dept-university-of-missouri-college-of-agriculture",
+      "type": "MEMBER_OF",
+      "relationship": {
+        "start_id": "fac-university-of-missouri-daniel-dey",
+        "end_id": "univ-dept-university-of-missouri-college-of-agriculture",
+        "type": "MEMBER_OF",
+        "properties": {}
+      }
+    },
+    {
+      "end_id": "univ-dept-university-of-missouri-college-of-agriculture",
+      "type": "MEMBER_OF",
+      "relationship": {
+        "start_id": "fac-university-of-missouri-mizzou-engineers",
+        "end_id": "univ-dept-university-of-missouri-college-of-agriculture",
+        "type": "MEMBER_OF",
+        "properties": {}
+      }
+    },
+    {
+      "end_id": "univ-dept-university-of-missouri-college-of-agriculture",
+      "type": "MEMBER_OF",
+      "relationship": {
+        "start_id": "fac-university-of-missouri-hatef-dastour",
+        "end_id": "univ-dept-university-of-missouri-college-of-agriculture",
+        "type": "MEMBER_OF",
+        "properties": {}
+      }
+    },
+    {
+      "end_id": "univ-dept-university-of-missouri-college-of-agriculture",
+      "type": "MEMBER_OF",
+      "relationship": {
+        "start_id": "fac-university-of-missouri-grant-elliott",
+        "end_id": "univ-dept-university-of-missouri-college-of-agriculture",
+        "type": "MEMBER_OF",
+        "properties": {}
+      }
+    },
+    {
+      "end_id": "univ-dept-university-of-missouri-college-of-agriculture",
+      "type": "MEMBER_OF",
+      "relationship": {
+        "start_id": "fac-university-of-missouri-hong-he",
+        "end_id": "univ-dept-university-of-missouri-college-of-agriculture",
+        "type": "MEMBER_OF",
+        "properties": {}
+      }
+    },
+    {
+      "end_id": "univ-dept-university-of-missouri-college-of-agriculture",
+      "type": "MEMBER_OF",
+      "relationship": {
+        "start_id": "fac-university-of-missouri-jeffrey-wood",
+        "end_id": "univ-dept-university-of-missouri-college-of-agriculture",
+        "type": "MEMBER_OF",
+        "properties": {}
+      }
+    },
+    {
+      "end_id": "univ-dept-university-of-missouri-college-of-agriculture",
+      "type": "MEMBER_OF",
+      "relationship": {
+        "start_id": "fac-university-of-missouri-benjamin-knapp",
+        "end_id": "univ-dept-university-of-missouri-college-of-agriculture",
+        "type": "MEMBER_OF",
+        "properties": {}
+      }
+    },
+    {
+      "end_id": "univ-dept-university-of-missouri-college-of-agriculture",
+      "type": "MEMBER_OF",
+      "relationship": {
+        "start_id": "fac-university-of-missouri-michael-stambaugh",
+        "end_id": "univ-dept-university-of-missouri-college-of-agriculture",
+        "type": "MEMBER_OF",
+        "properties": {}
+      }
+    },
+    {
+      "end_id": "univ-dept-university-of-missouri-college-of-agriculture",
+      "type": "MEMBER_OF",
+      "relationship": {
+        "start_id": "fac-university-of-missouri-anthony-lupo",
+        "end_id": "univ-dept-university-of-missouri-college-of-agriculture",
+        "type": "MEMBER_OF",
+        "properties": {}
+      }
+    },
+    {
+      "end_id": "univ-dept-ohio-state-university-college-of-food",
+      "type": "HAS_DEPARTMENT",
+      "relationship": {
+        "start_id": "univ-ohio-state-university",
+        "end_id": "univ-dept-ohio-state-university-college-of-food",
+        "type": "HAS_DEPARTMENT",
+        "properties": {}
+      }
+    },
+    {
+      "end_id": "univ-dept-ohio-state-university-college-of-engineering",
+      "type": "HAS_DEPARTMENT",
+      "relationship": {
+        "start_id": "univ-ohio-state-university",
+        "end_id": "univ-dept-ohio-state-university-college-of-engineering",
+        "type": "HAS_DEPARTMENT",
+        "properties": {}
+      }
+    },
+    {
+      "end_id": "univ-dept-ohio-state-university-college-of-business",
+      "type": "HAS_DEPARTMENT",
+      "relationship": {
+        "start_id": "univ-ohio-state-university",
+        "end_id": "univ-dept-ohio-state-university-college-of-business",
+        "type": "HAS_DEPARTMENT",
+        "properties": {}
+      }
+    },
+    {
+      "end_id": "univ-dept-ohio-state-university-college-of-law",
+      "type": "HAS_DEPARTMENT",
+      "relationship": {
+        "start_id": "univ-ohio-state-university",
+        "end_id": "univ-dept-ohio-state-university-college-of-law",
+        "type": "HAS_DEPARTMENT",
+        "properties": {}
+      }
+    },
+    {
+      "end_id": "univ-prog-ohio-state-university-phd-in-forestry",
+      "type": "HAS_PROGRAM",
+      "relationship": {
+        "start_id": "univ-ohio-state-university",
+        "end_id": "univ-prog-ohio-state-university-phd-in-forestry",
+        "type": "HAS_PROGRAM",
+        "properties": {}
+      }
+    },
+    {
+      "end_id": "univ-prog-ohio-state-university-phd-in-forestry",
+      "type": "OFFERS_PROGRAM",
+      "relationship": {
+        "start_id": "univ-dept-ohio-state-university-college-of-food",
+        "end_id": "univ-prog-ohio-state-university-phd-in-forestry",
+        "type": "OFFERS_PROGRAM",
+        "properties": {}
+      }
+    },
+    {
+      "end_id": "univ-dept-purdue-university-college-of-agriculture-strategic-priorities",
+      "type": "HAS_DEPARTMENT",
+      "relationship": {
+        "start_id": "univ-purdue-university",
+        "end_id": "univ-dept-purdue-university-college-of-agriculture-strategic-priorities",
+        "type": "HAS_DEPARTMENT",
+        "properties": {}
+      }
+    },
+    {
+      "end_id": "univ-dept-purdue-university-college-of-agriculture",
+      "type": "HAS_DEPARTMENT",
+      "relationship": {
+        "start_id": "univ-purdue-university",
+        "end_id": "univ-dept-purdue-university-college-of-agriculture",
+        "type": "HAS_DEPARTMENT",
+        "properties": {}
+      }
+    },
+    {
+      "end_id": "univ-dept-purdue-university-college-of-agriculture-goals",
+      "type": "HAS_DEPARTMENT",
+      "relationship": {
+        "start_id": "univ-purdue-university",
+        "end_id": "univ-dept-purdue-university-college-of-agriculture-goals",
+        "type": "HAS_DEPARTMENT",
+        "properties": {}
+      }
+    },
+    {
+      "end_id": "univ-dept-purdue-university-college-of-science",
+      "type": "HAS_DEPARTMENT",
+      "relationship": {
+        "start_id": "univ-purdue-university",
+        "end_id": "univ-dept-purdue-university-college-of-science",
+        "type": "HAS_DEPARTMENT",
+        "properties": {}
+      }
+    },
+    {
+      "end_id": "univ-dept-purdue-university-college-of-liberal-arts",
+      "type": "HAS_DEPARTMENT",
+      "relationship": {
+        "start_id": "univ-purdue-university",
+        "end_id": "univ-dept-purdue-university-college-of-liberal-arts",
+        "type": "HAS_DEPARTMENT",
+        "properties": {}
+      }
+    },
+    {
+      "end_id": "univ-dept-purdue-university-college-of-education",
+      "type": "HAS_DEPARTMENT",
+      "relationship": {
+        "start_id": "univ-purdue-university",
+        "end_id": "univ-dept-purdue-university-college-of-education",
+        "type": "HAS_DEPARTMENT",
+        "properties": {}
+      }
+    },
+    {
+      "end_id": "univ-dept-purdue-university-college-of-engineering",
+      "type": "HAS_DEPARTMENT",
+      "relationship": {
+        "start_id": "univ-purdue-university",
+        "end_id": "univ-dept-purdue-university-college-of-engineering",
+        "type": "HAS_DEPARTMENT",
+        "properties": {}
+      }
+    },
+    {
+      "end_id": "univ-prog-purdue-university-bs-in-forestry",
+      "type": "HAS_PROGRAM",
+      "relationship": {
+        "start_id": "univ-purdue-university",
+        "end_id": "univ-prog-purdue-university-bs-in-forestry",
+        "type": "HAS_PROGRAM",
+        "properties": {}
+      }
+    },
+    {
+      "end_id": "univ-prog-purdue-university-bs-in-forestry",
+      "type": "OFFERS_PROGRAM",
+      "relationship": {
+        "start_id": "univ-dept-purdue-university-college-of-agriculture-strategic-priorities",
+        "end_id": "univ-prog-purdue-university-bs-in-forestry",
+        "type": "OFFERS_PROGRAM",
+        "properties": {}
+      }
+    },
+    {
+      "end_id": "univ-prog-purdue-university-msphd-in-forestry",
+      "type": "HAS_PROGRAM",
+      "relationship": {
+        "start_id": "univ-purdue-university",
+        "end_id": "univ-prog-purdue-university-msphd-in-forestry",
+        "type": "HAS_PROGRAM",
+        "properties": {}
+      }
+    },
+    {
+      "end_id": "univ-prog-purdue-university-msphd-in-forestry",
+      "type": "OFFERS_PROGRAM",
+      "relationship": {
+        "start_id": "univ-dept-purdue-university-college-of-agriculture-strategic-priorities",
+        "end_id": "univ-prog-purdue-university-msphd-in-forestry",
+        "type": "OFFERS_PROGRAM",
+        "properties": {}
+      }
+    },
+    {
+      "end_id": "univ-prog-purdue-university-phd-in-forestry",
+      "type": "HAS_PROGRAM",
+      "relationship": {
+        "start_id": "univ-purdue-university",
+        "end_id": "univ-prog-purdue-university-phd-in-forestry",
+        "type": "HAS_PROGRAM",
+        "properties": {}
+      }
+    },
+    {
+      "end_id": "univ-prog-purdue-university-phd-in-forestry",
+      "type": "OFFERS_PROGRAM",
+      "relationship": {
+        "start_id": "univ-dept-purdue-university-college-of-agriculture-strategic-priorities",
+        "end_id": "univ-prog-purdue-university-phd-in-forestry",
+        "type": "OFFERS_PROGRAM",
+        "properties": {}
+      }
+    },
+    {
+      "end_id": "univ-prog-purdue-university-phd-4135873974httpswwwcjbnetworkcomprogrampurdue-university-forestry",
+      "type": "HAS_PROGRAM",
+      "relationship": {
+        "start_id": "univ-purdue-university",
+        "end_id": "univ-prog-purdue-university-phd-4135873974httpswwwcjbnetworkcomprogrampurdue-university-forestry",
+        "type": "HAS_PROGRAM",
+        "properties": {}
+      }
+    },
+    {
+      "end_id": "univ-prog-purdue-university-phd-4135873974httpswwwcjbnetworkcomprogrampurdue-university-forestry",
+      "type": "OFFERS_PROGRAM",
+      "relationship": {
+        "start_id": "univ-dept-purdue-university-college-of-agriculture-strategic-priorities",
+        "end_id": "univ-prog-purdue-university-phd-4135873974httpswwwcjbnetworkcomprogrampurdue-university-forestry",
+        "type": "OFFERS_PROGRAM",
+        "properties": {}
+      }
+    },
+    {
+      "end_id": "univ-dept-purdue-university-college-of-agriculture-strategic-priorities",
+      "type": "MEMBER_OF",
+      "relationship": {
+        "start_id": "fac-purdue-university-margaret-gitau",
+        "end_id": "univ-dept-purdue-university-college-of-agriculture-strategic-priorities",
+        "type": "MEMBER_OF",
+        "properties": {}
+      }
+    },
+    {
+      "end_id": "univ-dept-purdue-university-college-of-agriculture-strategic-priorities",
+      "type": "MEMBER_OF",
+      "relationship": {
+        "start_id": "fac-purdue-university-jamie-mohler",
+        "end_id": "univ-dept-purdue-university-college-of-agriculture-strategic-priorities",
+        "type": "MEMBER_OF",
+        "properties": {}
+      }
+    },
+    {
+      "end_id": "univ-dept-purdue-university-college-of-agriculture-strategic-priorities",
+      "type": "MEMBER_OF",
+      "relationship": {
+        "start_id": "fac-purdue-university-jingjing-liang",
+        "end_id": "univ-dept-purdue-university-college-of-agriculture-strategic-priorities",
+        "type": "MEMBER_OF",
+        "properties": {}
+      }
+    },
+    {
+      "end_id": "univ-dept-purdue-university-college-of-agriculture-strategic-priorities",
+      "type": "MEMBER_OF",
+      "relationship": {
+        "start_id": "fac-purdue-university-brady-hardiman",
+        "end_id": "univ-dept-purdue-university-college-of-agriculture-strategic-priorities",
+        "type": "MEMBER_OF",
+        "properties": {}
+      }
+    }
+  ],
+  "duplicate_relationships": [],
+  "orphaned_entities_sample": [
+    {
+      "id": "course:univ-university-of-georgia:GRSC:8550",
+      "type": "course",
+      "name": "Responsible Conduct of Research and Scholarship"
+    },
+    {
+      "id": "course:univ-louisiana-state-university:ISDS:4141",
+      "type": "course",
+      "name": "Data Mining & Artificial Intelligence for Business"
+    },
+    {
+      "id": "course:univ-university-of-missouri:forestry:4360/7360",
+      "type": "course",
+      "name": "Photogrammetry"
+    },
+    {
+      "id": "course:univ-oregon-state-university:FOR:421",
+      "type": "course",
+      "name": "Spatial Analysis of Forested Landscapes"
+    },
+    {
+      "id": "course:univ-university-of-arkansas-at-monticello:NRM:2042",
+      "type": "course",
+      "name": "Forest Inventory Forest measurement"
+    },
+    {
+      "id": "course:univ-washington-state-university:SOE:404",
+      "type": "course",
+      "name": "Sampling Terrestrial Ecosystems"
+    },
+    {
+      "id": "fac-michigan-state-university-raju-pokharel",
+      "type": "faculty",
+      "name": "Raju Pokharel"
+    },
+    {
+      "id": "fac-university-of-minnesota-william-harcombe",
+      "type": "faculty",
+      "name": "William Harcombe"
+    },
+    {
+      "id": "colorado-state-university|ECE",
+      "type": "department",
+      "name": "Department of ECE"
+    },
+    {
+      "id": "course:univ-university-of-tennessee:IE:465",
+      "type": "course",
+      "name": "Applied Data Science"
+    },
+    {
+      "id": "course:univ-virginia-tech:CMDA:2005/2006",
+      "type": "course",
+      "name": "Python programming"
+    },
+    {
+      "id": "course:univ-university-of-missouri:SOIL:8400",
+      "type": "course",
+      "name": "Solute Transport in the Vadose Zone (development of flow equations)"
+    },
+    {
+      "id": "course:univ-michigan-state-university:FOR:419",
+      "type": "course",
+      "name": "Applications of Geographic Information Systems to Natural Resources Management Focuses"
+    },
+    {
+      "id": "course:univ-texas-a-m-university:AI:510",
+      "type": "course",
+      "name": "Artificial Intelligence 510"
+    },
+    {
+      "id": "course:univ-west-virginia-university:DSCI:480",
+      "type": "course",
+      "name": "Capstone in Data Science"
+    },
+    {
+      "id": "university-of-washington|MATH",
+      "type": "department",
+      "name": "Department of MATH"
+    },
+    {
+      "id": "course:univ-mississippi-state-university:FO:6453",
+      "type": "course",
+      "name": "Remote Sensing Appsbr- FO 8233 Advanced Forest Inventorybr- FO 6203 Forest Busine"
+    },
+    {
+      "id": "oregon-state-university|FOR",
+      "type": "department",
+      "name": "Department of FOR"
+    },
+    {
+      "id": "pennsylvania-state-university|IST",
+      "type": "department",
+      "name": "Department of IST"
+    },
+    {
+      "id": "course:univ-utah-state-university:NR:6920",
+      "type": "course",
+      "name": "Python Programming for GIS NR (Cross-Dept) Graduate-level Python programming for GIS automati"
+    },
+    {
+      "id": "course:univ-university-of-maine:SFR:400",
+      "type": "course",
+      "name": "Applied Geographic Information Systems"
+    },
+    {
+      "id": "cal-poly-san-luis-obispo|ESCI",
+      "type": "department",
+      "name": "Department of ESCI"
+    },
+    {
+      "id": "cal-poly-san-luis-obispo|ERSC",
+      "type": "department",
+      "name": "Department of ERSC"
+    },
+    {
+      "id": "univ-oregon-state-university",
+      "type": "university",
+      "name": "Oregon State University"
+    },
+    {
+      "id": "fac-purdue-university-bryan-c-pijanowski",
+      "type": "faculty",
+      "name": "Bryan C. Pijanowski"
+    },
+    {
+      "id": "louisiana-tech|MATH",
+      "type": "department",
+      "name": "Department of MATH"
+    },
+    {
+      "id": "course:univ-texas-a-m-university:GEOG:479",
+      "type": "course",
+      "name": "Principles of Geocomputation"
+    },
+    {
+      "id": "course:univ-university-of-florida:FNR:4460",
+      "type": "course",
+      "name": "Forestry and Natural Resources 4460"
+    },
+    {
+      "id": "center-ohio-state-university-center-for-urban-and-regional-analysis",
+      "type": "researchCenter",
+      "name": "Center for Urban and Regional Analysis (CURA)"
+    },
+    {
+      "id": "fac-alabama-a-m-university-troy-bowman",
+      "type": "faculty",
+      "name": "Troy Bowman"
+    },
+    {
+      "id": "fac:univ-west-virginia-university:yibing-han",
+      "type": "faculty",
+      "name": "Yibing Han"
+    },
+    {
+      "id": "colorado-state-university|CO",
+      "type": "department",
+      "name": "Department of CO"
+    },
+    {
+      "id": "course:univ-louisiana-state-university:ENVS:7000",
+      "type": "course",
+      "name": "Remote Sensing Fundamentals"
+    },
+    {
+      "id": "course:univ-university-of-vermont:CEE:6990A",
+      "type": "course",
+      "name": "Data Analytics for Water Resources"
+    },
+    {
+      "id": "course:univ-michigan-state-university:FOR:372",
+      "type": "course",
+      "name": "Ecological Monitoring and Data Analysis"
+    },
+    {
+      "id": "clemson-university|CE",
+      "type": "department",
+      "name": "Department of CE"
+    },
+    {
+      "id": "dept:university-of-wisconsin-stevens-point:college-of-natural-resources-forestry",
+      "type": "department",
+      "name": "College of Natural Resources, Forestry (FOR)"
+    },
+    {
+      "id": "yale-university|GEN",
+      "type": "department",
+      "name": "Department of GEN"
+    },
+    {
+      "id": "course:univ-pennsylvania-state-university:GEOG:260",
+      "type": "course",
+      "name": "GIS"
+    },
+    {
+      "id": "course:univ-university-of-montana:GPHY:474",
+      "type": "course",
+      "name": "UAV Remote Sensing for Field Ecology"
+    },
+    {
+      "id": "course:univ-ohio-state-university:CSE:3521",
+      "type": "course",
+      "name": "Survey of Advanced Artificial Intelligence"
+    },
+    {
+      "id": "course:univ-virginia-tech:GEOG:5354",
+      "type": "course",
+      "name": "Advanced Remote Sensing"
+    },
+    {
+      "id": "course:univ-university-of-washington:SCI:291/292",
+      "type": "course",
+      "name": "Calculus for Natural Systems I & II"
+    },
+    {
+      "id": "course:univ-cal-poly-san-luis-obispo:BRAE:239",
+      "type": "course",
+      "name": "Engineering Surveying"
+    },
+    {
+      "id": "course:univ-university-of-georgia:AAEC:6630",
+      "type": "course",
+      "name": "Quantitative Tools for Agribusiness Management"
+    },
+    {
+      "id": "pennsylvania-state-university|AGBM",
+      "type": "department",
+      "name": "Department of AGBM"
+    },
+    {
+      "id": "course:univ-west-virginia-university:DSCI:409",
+      "type": "course",
+      "name": "Advanced Case Studies in Data Science"
+    },
+    {
+      "id": "fac:univ-mississippi-state-university:raymond-iglay",
+      "type": "faculty",
+      "name": "Raymond Iglay"
+    },
+    {
+      "id": "course:univ-michigan-technological-university:EET:4501",
+      "type": "course",
+      "name": "Applied Machine Learning"
+    },
+    {
+      "id": "course:univ-university-of-maine:INT:601",
+      "type": "course",
+      "name": "Responsible Conduct of Research"
+    }
+  ]
+}

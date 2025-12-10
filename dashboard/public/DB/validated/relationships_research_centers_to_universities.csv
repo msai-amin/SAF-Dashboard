@@ -1,0 +1,20 @@
+source_id,target_id,relationship_type,properties
+center-university-of-georgia-center-for-geospatial-research-cgr,univ-university-of-georgia,located_at,{"focus": "Geospatial", "tags": "['GIS', 'Remote Sensing', 'Data Science']"}
+center-university-of-georgia-institute-for-artificial-intelligence,univ-university-of-georgia,located_at,{"focus": "AI", "tags": "['AI', 'Machine Learning', 'Data Science']"}
+center-utah-state-university-rs-gis-laboratory,univ-utah-state-university,located_at,{"focus": "Geospatial", "tags": "['GIS', 'Remote Sensing']"}
+center-duke-university-marine-robotics-and-remote-sensing-marss-lab,univ-duke-university,located_at,{"focus": "UAS/Remote Sensing", "tags": "['Drones', 'Remote Sensing', 'Data Science']"}
+center-university-of-new-hampshire-earth-systems-research-center-esrc,univ-university-of-new-hampshire,located_at,{"focus": "Geospatial", "tags": "['GIS', 'Remote Sensing', 'Data Science']"}
+center-west-virginia-university-natural-resource-analysis-center-nrac,univ-west-virginia-university,located_at,{"focus": "Geospatial", "tags": "['GIS', 'Remote Sensing']"}
+center-university-of-washington-escience-institute,univ-university-of-washington,located_at,{"focus": "Data Science", "tags": "['AI', 'Machine Learning', 'Data Science']"}
+center-university-of-washington-computing-for-the-environment-cs4env,univ-university-of-washington,located_at,{"focus": "Interdisciplinary", "tags": "['AI', 'Data Science', 'Remote Sensing']"}
+center-university-of-maine-umaine-ai-initiative,univ-university-of-maine,located_at,{"focus": "AI", "tags": "['AI', 'Machine Learning', 'Data Science']"}
+center-university-of-maine-arcsim-advanced-research-computing,univ-university-of-maine,located_at,{"focus": "HPC", "tags": "['AI', 'Data Science']"}
+center-texas-a-m-university-texas-a-m-institute-of-data-science-tamids,univ-texas-a-m-university,located_at,{"focus": "Data Science", "tags": "['AI', 'Machine Learning', 'Data Science']"}
+center-texas-a-m-university-center-for-geospatial-sciences-applications-technology-geosat,univ-texas-a-m-university,located_at,{"focus": "Geospatial", "tags": "['GIS', 'Remote Sensing', 'GeoAI']"}
+center-texas-a-m-university-high-performance-research-computing-hprc,univ-texas-a-m-university,located_at,{"focus": "HPC", "tags": "['AI', 'Data Science']"}
+center-pennsylvania-state-university-icds-roar-supercomputing,univ-pennsylvania-state-university,located_at,{"focus": "HPC", "tags": "['AI', 'Data Science']"}
+center-pennsylvania-state-university-institute-for-computational-and-data-sciences,univ-pennsylvania-state-university,located_at,{"focus": "Data Science", "tags": "['AI', 'Machine Learning', 'Data Science', 'HPC']"}
+center-salish-kootenai-college-indigenous-research-center-irc,univ-salish-kootenai-college,located_at,{"focus": "Indigenous research; GIS/RS use cases", "tags": "['Remote Sensing', 'GIS', 'Data Science']"}
+center-clemson-university-artificial-intelligence-research-institute-for-science-and-engineering-airise,univ-clemson-university,located_at,{"focus": "AI research and education", "tags": "['AI', 'Machine Learning', 'Data Science']"}
+center-clemson-university-clemson-center-for-geospatial-technologies-ccgt,univ-clemson-university,located_at,{"focus": "Campus GIS training and workshops", "tags": "['GIS', 'Spatial Analysis', 'Data Science']"}
+center-alabama-a-m-university-usfs-partnership-co-located,univ-alabama-a-m-university,located_at,{"focus": "Agency collaboration for forestry research", "tags": "['Remote Sensing', 'GIS', 'Wildlife']"}

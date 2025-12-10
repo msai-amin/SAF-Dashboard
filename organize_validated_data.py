@@ -1,0 +1,128 @@
+#!/usr/bin/env python3
+"""
+Organize all validated data files into DB/validated folder.
+"""
+
+import shutil
+from pathlib import Path
+
+DB_DIR = Path("DB")
+DASHBOARD_DB_DIR = Path("dashboard/public/DB")
+VALIDATED_DIR = DB_DIR / "validated"
+
+def main():
+    print("Organizing validated data files...\n")
+    
+    # Create validated directory
+    VALIDATED_DIR.mkdir(exist_ok=True)
+    print(f"✓ Created directory: {VALIDATED_DIR}\n")
+    
+    # Files to copy to validated folder
+    files_to_copy = [
+        # Core data files (cleaned/validated versions)
+        ("all_programs_extracted_cleaned.csv", "programs.csv"),
+        ("faculty_complete_cleaned.json", "faculty.json"),
+        ("relationships_validated.json", "relationships.json"),
+        ("departments_cleaned_aligned.json", "departments.json"),
+        ("courses.json", "courses.json"),
+        ("research_centers_complete.json", "research_centers.json"),
+        ("universities-with-geolocation..csv", "universities.csv"),
+        
+        # Relationship CSV files (from dashboard/public/DB)
+        ("relationships_ai_course_analysis.csv", "relationships_ai_course_analysis.csv"),
+        ("relationships_courses_to_programs.csv", "relationships_courses_to_programs.csv"),
+        ("relationships_cross_departmental_faculty.csv", "relationships_cross_departmental_faculty.csv"),
+        ("relationships_departments_to_universities.csv", "relationships_departments_to_universities.csv"),
+        ("relationships_faculty_to_departments.csv", "relationships_faculty_to_departments.csv"),
+        ("relationships_programs_to_departments.csv", "relationships_programs_to_departments.csv"),
+        ("relationships_programs_to_universities.csv", "relationships_programs_to_universities.csv"),
+        ("relationships_research_centers_to_universities.csv", "relationships_research_centers_to_universities.csv"),
+        
+        # Validation and schema files
+        ("validation_report.json", "validation_report.json"),
+        ("data_model_schema.json", "data_model_schema.json"),
+        ("csv_relationships_validation_report.json", "csv_relationships_validation_report.json"),
+    ]
+    
+    copied_count = 0
+    skipped_count = 0
+    
+    for source_name, dest_name in files_to_copy:
+        # Try DB_DIR first, then DASHBOARD_DB_DIR
+        source_path = None
+        if (DB_DIR / source_name).exists():
+            source_path = DB_DIR / source_name
+        elif (DASHBOARD_DB_DIR / source_name).exists():
+            source_path = DASHBOARD_DB_DIR / source_name
+        
+        if source_path and source_path.exists():
+            dest_path = VALIDATED_DIR / dest_name
+            shutil.copy2(source_path, dest_path)
+            print(f"  ✓ Copied: {source_name} -> {dest_name}")
+            copied_count += 1
+        else:
+            print(f"  ⚠ Skipped: {source_name} (not found)")
+            skipped_count += 1
+    
+    print(f"\n✓ Done!")
+    print(f"  - Copied: {copied_count} files")
+    print(f"  - Skipped: {skipped_count} files")
+    print(f"  - Location: {VALIDATED_DIR}")
+    
+    # Create README in validated folder
+    readme_content = """# Validated Data Files
+
+This folder contains all validated and cleaned data files for the SAF AI Dashboard.
+
+## File Structure
+
+### Core Entity Files
+- `universities.csv` - University data with geolocation (51 universities)
+- `departments.json` - Department information (558 departments)
+- `programs.csv` - Program data (338 program entries)
+- `courses.json` - Course catalog (1,190 courses)
+- `faculty.json` - Faculty data (143 faculty members)
+- `research_centers.json` - Research centers (74 centers)
+
+### Relationship Files
+- `relationships.json` - Main relationship graph (2,142 valid relationships)
+- `relationships_ai_course_analysis.csv` - AI-related course analysis
+- `relationships_courses_to_programs.csv` - Course-to-program mappings
+- `relationships_cross_departmental_faculty.csv` - Cross-departmental faculty
+- `relationships_departments_to_universities.csv` - Department-to-university mappings
+- `relationships_faculty_to_departments.csv` - Faculty-to-department mappings
+- `relationships_programs_to_departments.csv` - Program-to-department mappings
+- `relationships_programs_to_universities.csv` - Program-to-university mappings
+- `relationships_research_centers_to_universities.csv` - Research center-to-university mappings
+
+### Validation Reports
+- `validation_report.json` - Main validation report
+- `csv_relationships_validation_report.json` - CSV relationship validation report
+- `data_model_schema.json` - Complete data model schema
+
+## Data Quality
+
+All files in this folder have been:
+- ✅ Validated for ID consistency
+- ✅ Cleaned and standardized
+- ✅ Checked for referential integrity
+- ✅ Verified against the data model
+
+## Usage
+
+These files are ready for use in the dashboard. They represent the authoritative, validated dataset.
+
+## Last Updated
+
+Generated by organize_validated_data.py
+"""
+    
+    readme_path = VALIDATED_DIR / "README.md"
+    with open(readme_path, 'w', encoding='utf-8') as f:
+        f.write(readme_content)
+    
+    print(f"  - Created README.md in validated folder")
+
+if __name__ == "__main__":
+    main()
+

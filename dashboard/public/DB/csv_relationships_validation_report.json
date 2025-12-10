@@ -1,0 +1,216 @@
+{
+  "summary": {
+    "total_files": 8,
+    "total_rows": 109,
+    "total_valid": 95,
+    "total_invalid": 24
+  },
+  "files": [
+    {
+      "file": "relationships_ai_course_analysis.csv",
+      "total_rows": 13,
+      "valid_rows": 13,
+      "invalid_rows": 0,
+      "missing_source_ids": [],
+      "missing_target_ids": [],
+      "format_errors": [],
+      "warnings": []
+    },
+    {
+      "file": "relationships_courses_to_programs.csv",
+      "total_rows": 13,
+      "valid_rows": 13,
+      "invalid_rows": 7,
+      "missing_source_ids": [],
+      "missing_target_ids": [
+        {
+          "row": 8,
+          "id": "prog:university-of-missouri:--",
+          "type": "programs"
+        },
+        {
+          "row": 9,
+          "id": "prog:university-of-missouri:--",
+          "type": "programs"
+        },
+        {
+          "row": 10,
+          "id": "prog:university-of-missouri:--",
+          "type": "programs"
+        },
+        {
+          "row": 11,
+          "id": "prog:northern-arizona-university:bs-forest-resource-management",
+          "type": "programs"
+        },
+        {
+          "row": 12,
+          "id": "prog:northern-arizona-university:bs-forest-resource-management",
+          "type": "programs"
+        },
+        {
+          "row": 13,
+          "id": "prog:northern-arizona-university:bs-forest-resource-management",
+          "type": "programs"
+        },
+        {
+          "row": 14,
+          "id": "prog:clemson-university:bs-forestry",
+          "type": "programs"
+        }
+      ],
+      "format_errors": [],
+      "warnings": []
+    },
+    {
+      "file": "relationships_cross_departmental_faculty.csv",
+      "total_rows": 7,
+      "valid_rows": 7,
+      "invalid_rows": 0,
+      "missing_source_ids": [],
+      "missing_target_ids": [],
+      "format_errors": [],
+      "warnings": []
+    },
+    {
+      "file": "relationships_departments_to_universities.csv",
+      "total_rows": 20,
+      "valid_rows": 18,
+      "invalid_rows": 4,
+      "missing_source_ids": [
+        {
+          "row": 17,
+          "id": "dept:north-carolina-state-university:department-of-forestry-and-environm",
+          "type": "departments"
+        },
+        {
+          "row": 21,
+          "id": "dept:pennsylvania-state-university:department-of-ecosystem-science-and-m",
+          "type": "departments"
+        }
+      ],
+      "missing_target_ids": [
+        {
+          "row": 12,
+          "id": "univ-iowa-state-university",
+          "type": "universities"
+        },
+        {
+          "row": 13,
+          "id": "univ-louisiana-tech-university",
+          "type": "universities"
+        }
+      ],
+      "format_errors": [],
+      "warnings": []
+    },
+    {
+      "file": "relationships_faculty_to_departments.csv",
+      "total_rows": 13,
+      "valid_rows": 13,
+      "invalid_rows": 0,
+      "missing_source_ids": [],
+      "missing_target_ids": [],
+      "format_errors": [],
+      "warnings": []
+    },
+    {
+      "file": "relationships_programs_to_departments.csv",
+      "total_rows": 12,
+      "valid_rows": 6,
+      "invalid_rows": 7,
+      "missing_source_ids": [
+        {
+          "row": 8,
+          "id": "prog:university-of-wisconsin-stevens-point:--",
+          "type": "programs"
+        },
+        {
+          "row": 9,
+          "id": "prog:university-of-idaho:--",
+          "type": "programs"
+        },
+        {
+          "row": 10,
+          "id": "prog:university-of-idaho:--",
+          "type": "programs"
+        },
+        {
+          "row": 11,
+          "id": "prog:university-of-idaho:--",
+          "type": "programs"
+        },
+        {
+          "row": 12,
+          "id": "prog:university-of-idaho:--",
+          "type": "programs"
+        },
+        {
+          "row": 13,
+          "id": "prog:university-of-missouri:--",
+          "type": "programs"
+        }
+      ],
+      "missing_target_ids": [
+        {
+          "row": 5,
+          "id": "dept:state-university-of-new-york-college-of-environmental-science-and-forestry:department-of-sustainable-resources-manage",
+          "type": "departments"
+        }
+      ],
+      "format_errors": [],
+      "warnings": []
+    },
+    {
+      "file": "relationships_programs_to_universities.csv",
+      "total_rows": 12,
+      "valid_rows": 6,
+      "invalid_rows": 6,
+      "missing_source_ids": [
+        {
+          "row": 8,
+          "id": "prog:university-of-wisconsin-stevens-point:--",
+          "type": "programs"
+        },
+        {
+          "row": 9,
+          "id": "prog:university-of-idaho:--",
+          "type": "programs"
+        },
+        {
+          "row": 10,
+          "id": "prog:university-of-idaho:--",
+          "type": "programs"
+        },
+        {
+          "row": 11,
+          "id": "prog:university-of-idaho:--",
+          "type": "programs"
+        },
+        {
+          "row": 12,
+          "id": "prog:university-of-idaho:--",
+          "type": "programs"
+        },
+        {
+          "row": 13,
+          "id": "prog:university-of-missouri:--",
+          "type": "programs"
+        }
+      ],
+      "missing_target_ids": [],
+      "format_errors": [],
+      "warnings": []
+    },
+    {
+      "file": "relationships_research_centers_to_universities.csv",
+      "total_rows": 19,
+      "valid_rows": 19,
+      "invalid_rows": 0,
+      "missing_source_ids": [],
+      "missing_target_ids": [],
+      "format_errors": [],
+      "warnings": []
+    }
+  ]
+}

@@ -1,0 +1,4067 @@
+[
+  {
+    "id": "dept:cal-poly-humboldt:department-of-forestry-fire-and-rangeland",
+    "name": "Department of Forestry, Fire & Rangeland Management",
+    "university_id": "univ-cal-poly-humboldt",
+    "code": null,
+    "original_ids": [
+      "dept-cal-poly-humboldt-department-of-forestry-fire-rangeland-management"
+    ]
+  },
+  {
+    "id": "dept:cal-poly-san-luis-obispo:college-of-agriculture-food-and-environm",
+    "name": "College of Agriculture, Food & Environmental Sciences",
+    "university_id": "univ-cal-poly-san-luis-obispo",
+    "code": null,
+    "original_ids": [
+      "dept:cal-poly-san-luis-obispo:college-of-agriculture-food-and-environmental-sciences"
+    ]
+  },
+  {
+    "id": "dept:cal-poly-san-luis-obispo:college-of-engineering",
+    "name": "College of Engineering",
+    "university_id": "univ-cal-poly-san-luis-obispo",
+    "code": null,
+    "original_ids": [
+      "dept:cal-poly-san-luis-obispo:college-of-engineering"
+    ]
+  },
+  {
+    "id": "dept:clemson-university:environmental-and-natural-resources",
+    "name": "Environmental & Natural Resources (ENR)",
+    "university_id": "univ-clemson-university",
+    "code": "ENR",
+    "original_ids": [
+      "dept:clemson:enr"
+    ]
+  },
+  {
+    "id": "dept:clemson-university:forestry",
+    "name": "Forestry (FOR)",
+    "university_id": "univ-clemson-university",
+    "code": "FOR",
+    "original_ids": [
+      "clemson-university|FOR",
+      "dept:clemson:for"
+    ]
+  },
+  {
+    "id": "dept:clemson-university:geography",
+    "name": "Geography (GEOG)",
+    "university_id": "univ-clemson-university",
+    "code": "GEOG",
+    "original_ids": [
+      "clemson-university|GEOG",
+      "dept:clemson:geog"
+    ]
+  },
+  {
+    "id": "dept:clemson-university:wildlife-and-fisheries-biology",
+    "name": "Wildlife & Fisheries Biology (WFB)",
+    "university_id": "univ-clemson-university",
+    "code": "WFB",
+    "original_ids": [
+      "dept:clemson:wfb"
+    ]
+  },
+  {
+    "id": "dept:colorado-state-university:department-of-computer-science",
+    "name": "Department of Computer Science (CS)",
+    "university_id": "univ-colorado-state-university",
+    "code": "CS",
+    "original_ids": [
+      "colorado-state-university|CS",
+      "dept:colorado-state-university:department-of-computer-science"
+    ]
+  },
+  {
+    "id": "dept:colorado-state-university:department-of-forest-and-rangeland-stew",
+    "name": "Department of Forest and Rangeland Stewardship",
+    "university_id": "univ-colorado-state-university",
+    "code": null,
+    "original_ids": [
+      "dept-colorado-state-university-department-of-forest-and-rangeland-stewardship",
+      "dept:colorado-state-university:department-of-forest-and-rangeland-stewardship"
+    ]
+  },
+  {
+    "id": "dept:colorado-state-university:department-of-statistics",
+    "name": "Department of Statistics (STAT)",
+    "university_id": "univ-colorado-state-university",
+    "code": "STAT",
+    "original_ids": [
+      "colorado-state-university|STAT",
+      "dept:colorado-state-university:department-of-statistics"
+    ]
+  },
+  {
+    "id": "dept:colorado-state-university:warner-college-of-natural-resources",
+    "name": "Warner College of Natural Resources (NR)",
+    "university_id": "univ-colorado-state-university",
+    "code": "NR",
+    "original_ids": [
+      "colorado-state-university|NR",
+      "dept-colorado-state-university-warner-college-of-natural-resources",
+      "dept:colorado-state-university:college-of-natural-resources"
+    ]
+  },
+  {
+    "id": "dept:duke-university:nicholas-school-of-the-environment",
+    "name": "Nicholas School of the Environment",
+    "university_id": "univ-duke-university",
+    "code": null,
+    "original_ids": [
+      "dept-duke-university-nicholas-school-of-the-environment"
+    ]
+  },
+  {
+    "id": "dept:iowa-state-university:department-of-natural-resource-ecology-an",
+    "name": "Department of Natural Resource Ecology and Management",
+    "university_id": "univ-iowa-state",
+    "code": null,
+    "original_ids": [
+      "dept-iowa-state-university-department-of-natural-resource-ecology-and-management"
+    ]
+  },
+  {
+    "id": "dept:louisiana-tech-university:college-of-business",
+    "name": "College of Business",
+    "university_id": "univ-louisiana-tech",
+    "code": null,
+    "original_ids": [
+      "dept:louisiana-tech:college-of-business"
+    ]
+  },
+  {
+    "id": "dept:louisiana-tech-university:department-of-forestry",
+    "name": "Department of Forestry (FOR)",
+    "university_id": "univ-louisiana-tech",
+    "code": "FOR",
+    "original_ids": [
+      "dept:louisiana-tech:department-of-forestry",
+      "louisiana-tech|FOR"
+    ]
+  },
+  {
+    "id": "dept:michigan-state-university:college-of-agriculture-and-natural-resou",
+    "name": "College of Agriculture and Natural Resources",
+    "university_id": "univ-michigan-state-university",
+    "code": null,
+    "original_ids": [
+      "dept-michigan-state-university-college-of-agriculture-and-natural-resources"
+    ]
+  },
+  {
+    "id": "dept:michigan-technological-university:college-of-computing",
+    "name": "College of Computing",
+    "university_id": "univ-michigan-technological-university",
+    "code": null,
+    "original_ids": [
+      "dept:michigan-technological-university:college-of-computing"
+    ]
+  },
+  {
+    "id": "dept:michigan-technological-university:department-of-computer-science",
+    "name": "Department of Computer Science (CS)",
+    "university_id": "univ-michigan-technological-university",
+    "code": "CS",
+    "original_ids": [
+      "michigan-technological-university|CS"
+    ]
+  },
+  {
+    "id": "dept:mississippi-state-university:college-of-forest-resources",
+    "name": "College of Forest Resources",
+    "university_id": "univ-mississippi-state-university",
+    "code": null,
+    "original_ids": [
+      "dept:mississippi-state-university:college-of-forest-resources"
+    ]
+  },
+  {
+    "id": "dept:mississippi-state-university:department-of-computer-science-and-engine",
+    "name": "Department of Computer Science and Engineering (CSE)",
+    "university_id": "univ-mississippi-state-university",
+    "code": "CSE",
+    "original_ids": [
+      "mississippi-state-university|CSE"
+    ]
+  },
+  {
+    "id": "dept:mississippi-state-university:department-of-forestry",
+    "name": "Department of Forestry (FOR)",
+    "university_id": "univ-mississippi-state-university",
+    "code": "FOR",
+    "original_ids": [
+      "dept:mississippi-state-university:department-of-forestry",
+      "mississippi-state-university|FOR"
+    ]
+  },
+  {
+    "id": "dept:university-of-missouri:college-of-engineering",
+    "name": "College of Engineering",
+    "university_id": "univ-university-of-missouri",
+    "code": null,
+    "original_ids": [
+      "dept-university-of-missouri-college-of-engineering",
+      "dept-university-of-missouri-college-of-engineering-14"
+    ]
+  },
+  {
+    "id": "dept:university-of-missouri:forestry",
+    "name": "Forestry (FOR)",
+    "university_id": "univ-university-of-missouri",
+    "code": "FOR",
+    "original_ids": [
+      "dept:missouri:for",
+      "university-of-missouri|FOR"
+    ]
+  },
+  {
+    "id": "dept:university-of-missouri:geography",
+    "name": "Geography (GEOG)",
+    "university_id": "univ-university-of-missouri",
+    "code": "GEOG",
+    "original_ids": [
+      "dept:missouri:geog",
+      "university-of-missouri|GEOG"
+    ]
+  },
+  {
+    "id": "dept:university-of-missouri:statistics",
+    "name": "Statistics (STAT)",
+    "university_id": "univ-university-of-missouri",
+    "code": "STAT",
+    "original_ids": [
+      "dept:missouri:stat",
+      "university-of-missouri|STAT"
+    ]
+  },
+  {
+    "id": "dept:northern-arizona-university:computer-science",
+    "name": "Computer Science (CS)",
+    "university_id": "univ-northern-arizona-university",
+    "code": "CS",
+    "original_ids": [
+      "dept:nau:cs",
+      "northern-arizona-university|CS"
+    ]
+  },
+  {
+    "id": "dept:northern-arizona-university:forestry",
+    "name": "Forestry (FOR)",
+    "university_id": "univ-northern-arizona-university",
+    "code": "FOR",
+    "original_ids": [
+      "dept:nau:for",
+      "northern-arizona-university|FOR"
+    ]
+  },
+  {
+    "id": "dept:northern-arizona-university:geospatial-science-and-planning",
+    "name": "Geospatial Science & Planning (GSP)",
+    "university_id": "univ-northern-arizona-university",
+    "code": "GSP",
+    "original_ids": [
+      "dept:nau:gsp"
+    ]
+  },
+  {
+    "id": "dept:northern-arizona-university:mathematics-and-statistics",
+    "name": "Mathematics & Statistics (MAT)",
+    "university_id": "univ-northern-arizona-university",
+    "code": "MAT",
+    "original_ids": [
+      "dept:nau:mat"
+    ]
+  },
+  {
+    "id": "dept:northern-arizona-university:statistics",
+    "name": "Statistics (STA)",
+    "university_id": "univ-northern-arizona-university",
+    "code": "STA",
+    "original_ids": [
+      "dept:nau:sta"
+    ]
+  },
+  {
+    "id": "dept:ohio-state-university:college-of-engineering",
+    "name": "College of Engineering",
+    "university_id": "univ-ohio-state-university",
+    "code": null,
+    "original_ids": [
+      "dept-ohio-state-university-college-of-engineering"
+    ]
+  },
+  {
+    "id": "dept:ohio-state-university:college-of-law",
+    "name": "College of Law",
+    "university_id": "univ-ohio-state-university",
+    "code": null,
+    "original_ids": [
+      "dept-ohio-state-university-college-of-law"
+    ]
+  },
+  {
+    "id": "dept:oregon-state-university:college-of-forestry",
+    "name": "College of Forestry",
+    "university_id": "univ-oregon-state-university",
+    "code": null,
+    "original_ids": [
+      "dept-oregon-state-university-college-of-forestry"
+    ]
+  },
+  {
+    "id": "dept:paul-smiths-college:college-of-business",
+    "name": "College of Business",
+    "university_id": "univ-paul-smiths-college-of-arts-and-sciences",
+    "code": null,
+    "original_ids": [
+      "dept-paul-smiths-college-of-arts-and-sciences-college-of-business"
+    ]
+  },
+  {
+    "id": "dept:paul-smiths-college:college-of-law",
+    "name": "College of Law",
+    "university_id": "univ-paul-smiths-college-of-arts-and-sciences",
+    "code": null,
+    "original_ids": [
+      "dept-paul-smiths-college-of-arts-and-sciences-college-of-law"
+    ]
+  },
+  {
+    "id": "dept:pennsylvania-state-university:department-of-ecosystem-science-and-manag",
+    "name": "Department of Ecosystem Science and Management",
+    "university_id": "univ-pennsylvania-state-university",
+    "code": null,
+    "original_ids": [
+      "dept-penn-state-department-of-ecosystem-science-and-management"
+    ]
+  },
+  {
+    "id": "dept:purdue-university:college-of-agriculture",
+    "name": "College of Agriculture",
+    "university_id": "univ-purdue-university",
+    "code": null,
+    "original_ids": [
+      "dept-purdue-university-college-of-agriculture"
+    ]
+  },
+  {
+    "id": "dept:purdue-university:college-of-engineering",
+    "name": "College of Engineering",
+    "university_id": "univ-purdue-university",
+    "code": null,
+    "original_ids": [
+      "dept-purdue-university-college-of-engineering"
+    ]
+  },
+  {
+    "id": "dept:state-university-of-new-york-esf:department-of-sustainable-resources-manage",
+    "name": "Department of Sustainable Resources Management",
+    "university_id": "univ-state-university-of-new-york-college-of-environmental-science-and-forestry",
+    "code": null,
+    "original_ids": [
+      "dept-state-university-of-new-york-college-of-environmental-science-and-forestry-department-of-sustainable-resources-management"
+    ]
+  },
+  {
+    "id": "dept:stephen-f-austin-state-university:department-of-forestry",
+    "name": "Department of Forestry (FOR)",
+    "university_id": "univ-stephen-f-austin-state-university",
+    "code": "FOR",
+    "original_ids": [
+      "stephen-f-austin-state-university|FOR"
+    ]
+  },
+  {
+    "id": "dept:university-of-minnesota:college-of-liberal-arts",
+    "name": "College of Liberal Arts",
+    "university_id": "univ-university-of-minnesota",
+    "code": null,
+    "original_ids": [
+      "dept-university-of-minnesota-college-of-liberal-arts"
+    ]
+  },
+  {
+    "id": "dept:university-of-minnesota:college-of-science-and-engineering",
+    "name": "College of Science & Engineering",
+    "university_id": "univ-university-of-minnesota",
+    "code": null,
+    "original_ids": [
+      "dept-university-of-minnesota-college-of-science-engineering"
+    ]
+  },
+  {
+    "id": "dept:university-of-montana:department-of-computer-science",
+    "name": "Department of Computer Science",
+    "university_id": "univ-university-of-montana",
+    "code": null,
+    "original_ids": [
+      "dept-university-of-montana-department-of-computer-science"
+    ]
+  },
+  {
+    "id": "dept:university-of-montana:w-a-franke-college-of-forestry-and-conser",
+    "name": "W.A. Franke College of Forestry & Conservation",
+    "university_id": "univ-university-of-montana",
+    "code": null,
+    "original_ids": [
+      "dept-university-of-montana-w-a-franke-college-of-forestry-conservation"
+    ]
+  },
+  {
+    "id": "dept:university-of-vermont:college-of-education-and-social-services",
+    "name": "College of Education and Social Services (CS)",
+    "university_id": "univ-university-of-vermont",
+    "code": "CS",
+    "original_ids": [
+      "university-of-vermont|CS"
+    ]
+  },
+  {
+    "id": "dept:university-of-vermont:college-of-engineering-and-mathematical-s",
+    "name": "College of Engineering and Mathematical Sciences (STAT)",
+    "university_id": "univ-university-of-vermont",
+    "code": "STAT",
+    "original_ids": [
+      "university-of-vermont|STAT"
+    ]
+  },
+  {
+    "id": "dept:university-of-vermont:department-of-geography-and-geosciences",
+    "name": "Department of Geography and Geosciences (GEOG)",
+    "university_id": "univ-university-of-vermont",
+    "code": "GEOG",
+    "original_ids": [
+      "university-of-vermont|GEOG"
+    ]
+  },
+  {
+    "id": "dept:university-of-vermont:school-of-engineering",
+    "name": "School of Engineering (MATH)",
+    "university_id": "univ-university-of-vermont",
+    "code": "MATH",
+    "original_ids": [
+      "dept-university-of-vermont-school-of-engineering"
+    ]
+  },
+  {
+    "id": "dept:university-of-vermont:school-of-environment-and-natural",
+    "name": "School of Environment and Natural (FOR)",
+    "university_id": "univ-university-of-vermont",
+    "code": "FOR",
+    "original_ids": [
+      "university-of-vermont|FOR"
+    ]
+  },
+  {
+    "id": "dept:university-of-vermont:school-of-natural-resources",
+    "name": "School of Natural Resources (NR)",
+    "university_id": "univ-university-of-vermont",
+    "code": "NR",
+    "original_ids": [
+      "university-of-vermont|NR"
+    ]
+  },
+  {
+    "id": "dept:university-of-washington:school-of-environmental-and-forest-scien",
+    "name": "School of Environmental and Forest Sciences (NR)",
+    "university_id": "univ-university-of-washington",
+    "code": "NR",
+    "original_ids": [
+      "dept-university-of-washington-school-of-environmental-and-forest-sciences",
+      "university-of-washington|NR"
+    ]
+  },
+  {
+    "id": "dept:university-of-wisconsin-madison:department-of-computer-sciences",
+    "name": "Department of Computer Sciences (CS)",
+    "university_id": "univ-university-of-wisconsin-madison",
+    "code": "CS",
+    "original_ids": [
+      "university-of-wisconsin-madison|CS"
+    ]
+  },
+  {
+    "id": "dept:university-of-wisconsin-madison:department-of-geography",
+    "name": "Department of Geography (GEOG)",
+    "university_id": "univ-university-of-wisconsin-madison",
+    "code": "GEOG",
+    "original_ids": [
+      "university-of-wisconsin-madison|GEOG"
+    ]
+  },
+  {
+    "id": "dept:university-of-wisconsin-madison:department-of-statistics",
+    "name": "Department of Statistics (STAT)",
+    "university_id": "univ-university-of-wisconsin-madison",
+    "code": "STAT",
+    "original_ids": [
+      "university-of-wisconsin-madison|STAT"
+    ]
+  },
+  {
+    "id": "dept:university-of-wisconsin-stevens-point:college-of-natural-resources-forestry",
+    "name": "Department of Forestry (FOR)",
+    "university_id": "univ-university-of-wisconsin-stevens-point",
+    "code": "FOR",
+    "original_ids": [
+      "university-of-wisconsin-stevens-point|FOR"
+    ]
+  },
+  {
+    "id": "dept:university-of-wisconsin-stevens-point:department-of-geography-and-geology",
+    "name": "Department of Geography and Geology (GEOG)",
+    "university_id": "univ-university-of-wisconsin-stevens-point",
+    "code": "GEOG",
+    "original_ids": [
+      "university-of-wisconsin-stevens-point|GEOG"
+    ]
+  },
+  {
+    "id": "dept:university-of-wisconsin-stevens-point:department-of-mathematical-sciences",
+    "name": "Department of Mathematical Sciences (MATH)",
+    "university_id": "univ-university-of-wisconsin-stevens-point",
+    "code": "MATH",
+    "original_ids": [
+      "university-of-wisconsin-stevens-point|MATH"
+    ]
+  },
+  {
+    "id": "dept:utah-state-university:department-of-wildland-resources",
+    "name": "Department of Wildland Resources",
+    "university_id": "univ-utah-state-university",
+    "code": null,
+    "original_ids": [
+      "dept-utah-state-university-department-of-wildland-resources"
+    ]
+  },
+  {
+    "id": "dept:yale-university:department-of-statistics-and-data-science",
+    "name": "Department of Statistics & Data Science",
+    "university_id": "univ-yale-university",
+    "code": null,
+    "original_ids": [
+      "dept:yale-university:department-of-statistics-and-data-science"
+    ]
+  },
+  {
+    "id": "dept:yale-university:school-of-the-environment",
+    "name": "School of the Environment",
+    "university_id": "univ-yale-university",
+    "code": null,
+    "original_ids": [
+      "dept:yale-university:school-of-the-environment"
+    ]
+  },
+  {
+    "id": "dept:university-of-wisconsin-stevens-point:college-of-letters-and-science",
+    "name": "College of Letters and Science",
+    "university_id": "univ-university-of-wisconsin-stevens-point",
+    "code": null,
+    "original_ids": [
+      "dept:university-of-wisconsin-stevens-point:college-of-letters-and-science"
+    ]
+  },
+  {
+    "id": "dept:university-of-wisconsin-stevens-point:college-of-natural-resources",
+    "name": "College of Natural Resources",
+    "university_id": "univ-university-of-wisconsin-stevens-point",
+    "code": null,
+    "original_ids": [
+      "dept-university-of-wisconsin-stevens-point-college-of-natural-resources",
+      "dept:university-of-wisconsin-stevens-point:college-of-natural-resources---university-of-wisconsin"
+    ]
+  },
+  {
+    "id": "dept:university-of-idaho:department-of-forestry",
+    "name": "Department of Forestry",
+    "university_id": "univ-university-of-idaho",
+    "code": "FOR",
+    "original_ids": []
+  },
+  {
+    "id": "dept:university-of-massachusetts-amherst:department-of-forestry",
+    "name": "Department of Forestry",
+    "university_id": "univ-university-of-massachusetts-amherst",
+    "code": "FOR",
+    "original_ids": []
+  },
+  {
+    "id": "dept:abraham-baldwin-agricultural-college:department-of-forestry",
+    "name": "Department of Forestry",
+    "university_id": "univ-abraham-baldwin-agricultural-college",
+    "code": "FOR",
+    "original_ids": []
+  },
+  {
+    "id": "dept:alabama-a-m-university:department-of-forestry",
+    "name": "Department of Forestry",
+    "university_id": "univ-alabama-a-m-university",
+    "code": "FOR",
+    "original_ids": []
+  },
+  {
+    "id": "dept:auburn-university:department-of-forestry",
+    "name": "Department of Forestry",
+    "university_id": "univ-auburn-university",
+    "code": "FOR",
+    "original_ids": []
+  },
+  {
+    "id": "dept:louisiana-state-university:department-of-forestry",
+    "name": "Department of Forestry",
+    "university_id": "univ-louisiana-state-university",
+    "code": "FOR",
+    "original_ids": []
+  },
+  {
+    "id": "dept:north-carolina-state-university:department-of-forestry",
+    "name": "Department of Forestry",
+    "university_id": "univ-north-carolina-state-university",
+    "code": "FOR",
+    "original_ids": []
+  },
+  {
+    "id": "dept:salish-kootenai-college:department-of-forestry",
+    "name": "Department of Forestry",
+    "university_id": "univ-salish-kootenai-college",
+    "code": "FOR",
+    "original_ids": []
+  },
+  {
+    "id": "dept:southern-illinois-university:department-of-forestry",
+    "name": "Department of Forestry",
+    "university_id": "univ-southern-illinois-university",
+    "code": "FOR",
+    "original_ids": []
+  },
+  {
+    "id": "dept:southern-university-a-m-college:department-of-forestry",
+    "name": "Department of Forestry",
+    "university_id": "univ-southern-university-a-m-college",
+    "code": "FOR",
+    "original_ids": []
+  },
+  {
+    "id": "dept:texas-a-m-university:department-of-forestry",
+    "name": "Department of Forestry",
+    "university_id": "univ-texas-a-m-university",
+    "code": "FOR",
+    "original_ids": []
+  },
+  {
+    "id": "dept:university-of-arkansas-monticello:department-of-forestry",
+    "name": "Department of Forestry",
+    "university_id": "univ-university-of-arkansas-at-monticello",
+    "code": "FOR",
+    "original_ids": []
+  },
+  {
+    "id": "dept:university-of-california-berkeley:department-of-forestry",
+    "name": "Department of Environmental Science, Policy, and Management (ESPM)",
+    "university_id": "univ-university-of-california-berkeley",
+    "code": "FOR",
+    "original_ids": []
+  },
+  {
+    "id": "dept:university-of-florida:department-of-forestry",
+    "name": "Department of Forestry",
+    "university_id": "univ-university-of-florida",
+    "code": "FOR",
+    "original_ids": []
+  },
+  {
+    "id": "dept:university-of-georgia:department-of-forestry",
+    "name": "Department of Forestry",
+    "university_id": "univ-university-of-georgia",
+    "code": "FOR",
+    "original_ids": []
+  },
+  {
+    "id": "dept:university-of-kentucky:department-of-forestry",
+    "name": "Department of Forestry",
+    "university_id": "univ-university-of-kentucky",
+    "code": "FOR",
+    "original_ids": []
+  },
+  {
+    "id": "dept:new-mexico-highlands-university:department-of-forestry",
+    "name": "Department of Forestry",
+    "university_id": "univ-new-mexico-highlands-university",
+    "code": "FOR",
+    "original_ids": []
+  },
+  {
+    "id": "dept:university-of-maine:department-of-forestry",
+    "name": "Department of Forestry",
+    "university_id": "univ-university-of-maine",
+    "code": "FOR",
+    "original_ids": []
+  },
+  {
+    "id": "dept:university-of-new-hampshire:department-of-forestry",
+    "name": "Department of Forestry",
+    "university_id": "univ-university-of-new-hampshire",
+    "code": "FOR",
+    "original_ids": []
+  },
+  {
+    "id": "dept:university-of-tennessee:department-of-forestry",
+    "name": "Department of Forestry",
+    "university_id": "univ-university-of-tennessee-knoxville",
+    "code": "FOR",
+    "original_ids": []
+  },
+  {
+    "id": "dept:virginia-tech:department-of-forestry",
+    "name": "Department of Forestry",
+    "university_id": "univ-virginia-tech",
+    "code": "FOR",
+    "original_ids": []
+  },
+  {
+    "id": "dept:washington-state-university:department-of-forestry",
+    "name": "Department of Forestry",
+    "university_id": "univ-washington-state-university",
+    "code": "FOR",
+    "original_ids": []
+  },
+  {
+    "id": "dept:west-virginia-university:department-of-forestry",
+    "name": "Department of Forestry",
+    "university_id": "univ-west-virginia-university",
+    "code": "FOR",
+    "original_ids": []
+  },
+  {
+    "id": "dept:university-of-idaho:department-of-computer-science",
+    "name": "Department of Computer Science",
+    "university_id": "univ-university-of-idaho",
+    "code": "CS",
+    "original_ids": []
+  },
+  {
+    "id": "dept:university-of-idaho:department-of-earth-spatial-sciences",
+    "name": "Department of Earth & Spatial Sciences",
+    "university_id": "univ-university-of-idaho",
+    "code": "GEOG",
+    "original_ids": []
+  },
+  {
+    "id": "dept:university-of-idaho:department-of-mathematics-statistics",
+    "name": "Department of Mathematics & Statistics",
+    "university_id": "univ-university-of-idaho",
+    "code": "STAT",
+    "original_ids": []
+  },
+  {
+    "id": "dept:university-of-idaho:institute-for-interdisciplinary-data-sciences",
+    "name": "Institute for Interdisciplinary Data Sciences (IIDS)",
+    "university_id": "univ-university-of-idaho",
+    "code": "IIDS",
+    "original_ids": []
+  },
+  {
+    "id": "dept:university-of-idaho:department-of-natural-resources-society",
+    "name": "Department of Natural Resources and Society",
+    "university_id": "univ-university-of-idaho",
+    "code": "NRS",
+    "original_ids": []
+  },
+  {
+    "id": "dept:university-of-idaho:college-of-engineering",
+    "name": "College of Engineering",
+    "university_id": "univ-university-of-idaho",
+    "code": "ENG",
+    "original_ids": []
+  },
+  {
+    "id": "dept:university-of-idaho:college-of-science",
+    "name": "College of Science",
+    "university_id": "univ-university-of-idaho",
+    "code": "SCI",
+    "original_ids": []
+  },
+  {
+    "id": "dept:university-of-idaho:college-of-natural-resources",
+    "name": "College of Natural Resources",
+    "university_id": "univ-university-of-idaho",
+    "code": "CNR",
+    "original_ids": []
+  },
+  {
+    "id": "cal-poly-san-luis-obispo|NR",
+    "name": "Department of NR",
+    "university_id": "univ-cal-poly-san-luis-obispo",
+    "code": "NR",
+    "original_ids": []
+  },
+  {
+    "id": "cal-poly-san-luis-obispo|LA",
+    "name": "Department of LA",
+    "university_id": "univ-cal-poly-san-luis-obispo",
+    "code": "LA",
+    "original_ids": []
+  },
+  {
+    "id": "cal-poly-san-luis-obispo|BRAE",
+    "name": "Department of BRAE",
+    "university_id": "univ-cal-poly-san-luis-obispo",
+    "code": "BRAE",
+    "original_ids": []
+  },
+  {
+    "id": "cal-poly-san-luis-obispo|GEOG",
+    "name": "Department of GEOG",
+    "university_id": "univ-cal-poly-san-luis-obispo",
+    "code": "GEOG",
+    "original_ids": []
+  },
+  {
+    "id": "cal-poly-san-luis-obispo|STAT",
+    "name": "Department of STAT",
+    "university_id": "univ-cal-poly-san-luis-obispo",
+    "code": "STAT",
+    "original_ids": []
+  },
+  {
+    "id": "cal-poly-san-luis-obispo|ERSC",
+    "name": "Department of ERSC",
+    "university_id": "univ-cal-poly-san-luis-obispo",
+    "code": "ERSC",
+    "original_ids": []
+  },
+  {
+    "id": "cal-poly-san-luis-obispo|ESCI",
+    "name": "Department of ESCI",
+    "university_id": "univ-cal-poly-san-luis-obispo",
+    "code": "ESCI",
+    "original_ids": []
+  },
+  {
+    "id": "cal-poly-san-luis-obispo|MATH",
+    "name": "Department of MATH",
+    "university_id": "univ-cal-poly-san-luis-obispo",
+    "code": "MATH",
+    "original_ids": []
+  },
+  {
+    "id": "cal-poly-san-luis-obispo|CPE",
+    "name": "Department of CPE",
+    "university_id": "univ-cal-poly-san-luis-obispo",
+    "code": "CPE",
+    "original_ids": []
+  },
+  {
+    "id": "cal-poly-san-luis-obispo|CSC",
+    "name": "Department of CSC",
+    "university_id": "univ-cal-poly-san-luis-obispo",
+    "code": "CSC",
+    "original_ids": []
+  },
+  {
+    "id": "cal-poly-san-luis-obispo|DATA",
+    "name": "Department of DATA",
+    "university_id": "univ-cal-poly-san-luis-obispo",
+    "code": "DATA",
+    "original_ids": []
+  },
+  {
+    "id": "cal-poly-san-luis-obispo|CENG",
+    "name": "Department of CENG",
+    "university_id": "univ-cal-poly-san-luis-obispo",
+    "code": "CENG",
+    "original_ids": []
+  },
+  {
+    "id": "cal-poly-san-luis-obispo|SURP",
+    "name": "Department of SURP",
+    "university_id": "univ-cal-poly-san-luis-obispo",
+    "code": "SURP",
+    "original_ids": []
+  },
+  {
+    "id": "cal-poly-san-luis-obispo|GEN",
+    "name": "Department of GEN",
+    "university_id": "univ-cal-poly-san-luis-obispo",
+    "code": "GEN",
+    "original_ids": []
+  },
+  {
+    "id": "university-of-missouri|ABM",
+    "name": "Department of ABM",
+    "university_id": "univ-university-of-missouri",
+    "code": "ABM",
+    "original_ids": []
+  },
+  {
+    "id": "university-of-missouri|SOIL",
+    "name": "Department of SOIL",
+    "university_id": "univ-university-of-missouri",
+    "code": "SOIL",
+    "original_ids": []
+  },
+  {
+    "id": "university-of-missouri|NATR",
+    "name": "Department of NATR",
+    "university_id": "univ-university-of-missouri",
+    "code": "NATR",
+    "original_ids": []
+  },
+  {
+    "id": "university-of-missouri|MATH",
+    "name": "Department of MATH",
+    "university_id": "univ-university-of-missouri",
+    "code": "MATH",
+    "original_ids": []
+  },
+  {
+    "id": "university-of-missouri|ECE",
+    "name": "Department of ECE",
+    "university_id": "univ-university-of-missouri",
+    "code": "ECE",
+    "original_ids": []
+  },
+  {
+    "id": "university-of-missouri|AMD",
+    "name": "Department of AMD",
+    "university_id": "univ-university-of-missouri",
+    "code": "AMD",
+    "original_ids": []
+  },
+  {
+    "id": "university-of-missouri|GEN",
+    "name": "Department of GEN",
+    "university_id": "univ-university-of-missouri",
+    "code": "GEN",
+    "original_ids": []
+  },
+  {
+    "id": "northern-arizona-university|INF",
+    "name": "Department of INF",
+    "university_id": "univ-northern-arizona-university",
+    "code": "INF",
+    "original_ids": []
+  },
+  {
+    "id": "northern-arizona-university|GEN",
+    "name": "Department of GEN",
+    "university_id": "univ-northern-arizona-university",
+    "code": "GEN",
+    "original_ids": []
+  },
+  {
+    "id": "clemson-university|FNR",
+    "name": "Department of FNR",
+    "university_id": "univ-clemson-university",
+    "code": "FNR",
+    "original_ids": []
+  },
+  {
+    "id": "clemson-university|CPSC",
+    "name": "Department of CPSC",
+    "university_id": "univ-clemson-university",
+    "code": "CPSC",
+    "original_ids": []
+  },
+  {
+    "id": "clemson-university|ECE",
+    "name": "Department of ECE",
+    "university_id": "univ-clemson-university",
+    "code": "ECE",
+    "original_ids": []
+  },
+  {
+    "id": "clemson-university|STAT",
+    "name": "Department of STAT",
+    "university_id": "univ-clemson-university",
+    "code": "STAT",
+    "original_ids": []
+  },
+  {
+    "id": "clemson-university|CE",
+    "name": "Department of CE",
+    "university_id": "univ-clemson-university",
+    "code": "CE",
+    "original_ids": []
+  },
+  {
+    "id": "clemson-university|MATH",
+    "name": "Department of MATH",
+    "university_id": "univ-clemson-university",
+    "code": "MATH",
+    "original_ids": []
+  },
+  {
+    "id": "clemson-university|FORS",
+    "name": "Department of FORS",
+    "university_id": "univ-clemson-university",
+    "code": "FORS",
+    "original_ids": []
+  },
+  {
+    "id": "clemson-university|AI",
+    "name": "Department of AI",
+    "university_id": "univ-clemson-university",
+    "code": "AI",
+    "original_ids": []
+  },
+  {
+    "id": "clemson-university|ME",
+    "name": "Department of ME",
+    "university_id": "univ-clemson-university",
+    "code": "ME",
+    "original_ids": []
+  },
+  {
+    "id": "clemson-university|CRP",
+    "name": "Department of CRP",
+    "university_id": "univ-clemson-university",
+    "code": "CRP",
+    "original_ids": []
+  },
+  {
+    "id": "clemson-university|GEN",
+    "name": "Department of GEN",
+    "university_id": "univ-clemson-university",
+    "code": "GEN",
+    "original_ids": []
+  },
+  {
+    "id": "abraham-baldwin-agricultural-college|FRSC",
+    "name": "Department of FRSC",
+    "university_id": "univ-abraham-baldwin-agricultural-college",
+    "code": "FRSC",
+    "original_ids": []
+  },
+  {
+    "id": "abraham-baldwin-agricultural-college|AENG",
+    "name": "Department of AENG",
+    "university_id": "univ-abraham-baldwin-agricultural-college",
+    "code": "AENG",
+    "original_ids": []
+  },
+  {
+    "id": "abraham-baldwin-agricultural-college|GEN",
+    "name": "Department of GEN",
+    "university_id": "univ-abraham-baldwin-agricultural-college",
+    "code": "GEN",
+    "original_ids": []
+  },
+  {
+    "id": "louisiana-state-university|RNR",
+    "name": "Department of RNR",
+    "university_id": "univ-louisiana-state-university",
+    "code": "RNR",
+    "original_ids": []
+  },
+  {
+    "id": "louisiana-state-university|EXST",
+    "name": "Department of EXST",
+    "university_id": "univ-louisiana-state-university",
+    "code": "EXST",
+    "original_ids": []
+  },
+  {
+    "id": "louisiana-state-university|GEOG",
+    "name": "Department of GEOG",
+    "university_id": "univ-louisiana-state-university",
+    "code": "GEOG",
+    "original_ids": []
+  },
+  {
+    "id": "louisiana-state-university|ENVS",
+    "name": "Department of ENVS",
+    "university_id": "univ-louisiana-state-university",
+    "code": "ENVS",
+    "original_ids": []
+  },
+  {
+    "id": "louisiana-state-university|ISDS",
+    "name": "Department of ISDS",
+    "university_id": "univ-louisiana-state-university",
+    "code": "ISDS",
+    "original_ids": []
+  },
+  {
+    "id": "louisiana-state-university|AI",
+    "name": "Department of AI",
+    "university_id": "univ-louisiana-state-university",
+    "code": "AI",
+    "original_ids": []
+  },
+  {
+    "id": "louisiana-state-university|COMS",
+    "name": "Department of COMS",
+    "university_id": "univ-louisiana-state-university",
+    "code": "COMS",
+    "original_ids": []
+  },
+  {
+    "id": "louisiana-state-university|NREM",
+    "name": "Department of NREM",
+    "university_id": "univ-louisiana-state-university",
+    "code": "NREM",
+    "original_ids": []
+  },
+  {
+    "id": "louisiana-state-university|PLAN",
+    "name": "Department of PLAN",
+    "university_id": "univ-louisiana-state-university",
+    "code": "PLAN",
+    "original_ids": []
+  },
+  {
+    "id": "louisiana-state-university|GEN",
+    "name": "Department of GEN",
+    "university_id": "univ-louisiana-state-university",
+    "code": "GEN",
+    "original_ids": []
+  },
+  {
+    "id": "west-virginia-university|FNRS",
+    "name": "Department of FNRS",
+    "university_id": "univ-west-virginia-university",
+    "code": "FNRS",
+    "original_ids": []
+  },
+  {
+    "id": "west-virginia-university|STAT",
+    "name": "Department of STAT",
+    "university_id": "univ-west-virginia-university",
+    "code": "STAT",
+    "original_ids": []
+  },
+  {
+    "id": "west-virginia-university|GEOG",
+    "name": "Department of GEOG",
+    "university_id": "univ-west-virginia-university",
+    "code": "GEOG",
+    "original_ids": []
+  },
+  {
+    "id": "west-virginia-university|RESM",
+    "name": "Department of RESM",
+    "university_id": "univ-west-virginia-university",
+    "code": "RESM",
+    "original_ids": []
+  },
+  {
+    "id": "west-virginia-university|MATH",
+    "name": "Department of MATH",
+    "university_id": "univ-west-virginia-university",
+    "code": "MATH",
+    "original_ids": []
+  },
+  {
+    "id": "west-virginia-university|WMAN",
+    "name": "Department of WMAN",
+    "university_id": "univ-west-virginia-university",
+    "code": "WMAN",
+    "original_ids": []
+  },
+  {
+    "id": "west-virginia-university|CS",
+    "name": "Department of CS",
+    "university_id": "univ-west-virginia-university",
+    "code": "CS",
+    "original_ids": []
+  },
+  {
+    "id": "west-virginia-university|CPE",
+    "name": "Department of CPE",
+    "university_id": "univ-west-virginia-university",
+    "code": "CPE",
+    "original_ids": []
+  },
+  {
+    "id": "west-virginia-university|DSCI",
+    "name": "Department of DSCI",
+    "university_id": "univ-west-virginia-university",
+    "code": "DSCI",
+    "original_ids": []
+  },
+  {
+    "id": "west-virginia-university|NIST",
+    "name": "Department of NIST",
+    "university_id": "univ-west-virginia-university",
+    "code": "NIST",
+    "original_ids": []
+  },
+  {
+    "id": "west-virginia-university|GEN",
+    "name": "Department of GEN",
+    "university_id": "univ-west-virginia-university",
+    "code": "GEN",
+    "original_ids": []
+  },
+  {
+    "id": "university-of-montana|FORS",
+    "name": "Department of FORS",
+    "university_id": "univ-university-of-montana",
+    "code": "FORS",
+    "original_ids": []
+  },
+  {
+    "id": "university-of-montana|STAT",
+    "name": "Department of STAT",
+    "university_id": "univ-university-of-montana",
+    "code": "STAT",
+    "original_ids": []
+  },
+  {
+    "id": "university-of-montana|WILD",
+    "name": "Department of WILD",
+    "university_id": "univ-university-of-montana",
+    "code": "WILD",
+    "original_ids": []
+  },
+  {
+    "id": "university-of-montana|GPHY",
+    "name": "Department of GPHY",
+    "university_id": "univ-university-of-montana",
+    "code": "GPHY",
+    "original_ids": []
+  },
+  {
+    "id": "university-of-montana|NRSM",
+    "name": "Department of NRSM",
+    "university_id": "univ-university-of-montana",
+    "code": "NRSM",
+    "original_ids": []
+  },
+  {
+    "id": "university-of-montana|ERTH",
+    "name": "Department of ERTH",
+    "university_id": "univ-university-of-montana",
+    "code": "ERTH",
+    "original_ids": []
+  },
+  {
+    "id": "university-of-montana|GEO",
+    "name": "Department of GEO",
+    "university_id": "univ-university-of-montana",
+    "code": "GEO",
+    "original_ids": []
+  },
+  {
+    "id": "university-of-montana|ENSC",
+    "name": "Department of ENSC",
+    "university_id": "univ-university-of-montana",
+    "code": "ENSC",
+    "original_ids": []
+  },
+  {
+    "id": "university-of-montana|ANTY",
+    "name": "Department of ANTY",
+    "university_id": "univ-university-of-montana",
+    "code": "ANTY",
+    "original_ids": []
+  },
+  {
+    "id": "university-of-montana|CSCI",
+    "name": "Department of CSCI",
+    "university_id": "univ-university-of-montana",
+    "code": "CSCI",
+    "original_ids": []
+  },
+  {
+    "id": "university-of-montana|BIOS",
+    "name": "Department of BIOS",
+    "university_id": "univ-university-of-montana",
+    "code": "BIOS",
+    "original_ids": []
+  },
+  {
+    "id": "university-of-montana|GEN",
+    "name": "Department of GEN",
+    "university_id": "univ-university-of-montana",
+    "code": "GEN",
+    "original_ids": []
+  },
+  {
+    "id": "north-carolina-state-university|CSC",
+    "name": "Department of CSC",
+    "university_id": "univ-north-carolina-state-university",
+    "code": "CSC",
+    "original_ids": []
+  },
+  {
+    "id": "north-carolina-state-university|GIS",
+    "name": "Department of GIS",
+    "university_id": "univ-north-carolina-state-university",
+    "code": "GIS",
+    "original_ids": []
+  },
+  {
+    "id": "north-carolina-state-university|GEN",
+    "name": "Department of GEN",
+    "university_id": "univ-north-carolina-state-university",
+    "code": "GEN",
+    "original_ids": []
+  },
+  {
+    "id": "oregon-state-university|FOR",
+    "name": "Department of FOR",
+    "university_id": "univ-oregon-state-university",
+    "code": "FOR",
+    "original_ids": []
+  },
+  {
+    "id": "oregon-state-university|FE",
+    "name": "Department of FE",
+    "university_id": "univ-oregon-state-university",
+    "code": "FE",
+    "original_ids": []
+  },
+  {
+    "id": "oregon-state-university|ST",
+    "name": "Department of ST",
+    "university_id": "univ-oregon-state-university",
+    "code": "ST",
+    "original_ids": []
+  },
+  {
+    "id": "oregon-state-university|AI",
+    "name": "Department of AI",
+    "university_id": "univ-oregon-state-university",
+    "code": "AI",
+    "original_ids": []
+  },
+  {
+    "id": "oregon-state-university|CS",
+    "name": "Department of CS",
+    "university_id": "univ-oregon-state-university",
+    "code": "CS",
+    "original_ids": []
+  },
+  {
+    "id": "oregon-state-university|ECE",
+    "name": "Department of ECE",
+    "university_id": "univ-oregon-state-university",
+    "code": "ECE",
+    "original_ids": []
+  },
+  {
+    "id": "oregon-state-university|RTX",
+    "name": "Department of RTX",
+    "university_id": "univ-oregon-state-university",
+    "code": "RTX",
+    "original_ids": []
+  },
+  {
+    "id": "oregon-state-university|CAFS",
+    "name": "Department of CAFS",
+    "university_id": "univ-oregon-state-university",
+    "code": "CAFS",
+    "original_ids": []
+  },
+  {
+    "id": "oregon-state-university|TDI",
+    "name": "Department of TDI",
+    "university_id": "univ-oregon-state-university",
+    "code": "TDI",
+    "original_ids": []
+  },
+  {
+    "id": "oregon-state-university|PHL",
+    "name": "Department of PHL",
+    "university_id": "univ-oregon-state-university",
+    "code": "PHL",
+    "original_ids": []
+  },
+  {
+    "id": "oregon-state-university|GEN",
+    "name": "Department of GEN",
+    "university_id": "univ-oregon-state-university",
+    "code": "GEN",
+    "original_ids": []
+  },
+  {
+    "id": "duke-university|ECS",
+    "name": "Department of ECS",
+    "university_id": "univ-duke-university",
+    "code": "ECS",
+    "original_ids": []
+  },
+  {
+    "id": "duke-university|EGR",
+    "name": "Department of EGR",
+    "university_id": "univ-duke-university",
+    "code": "EGR",
+    "original_ids": []
+  },
+  {
+    "id": "duke-university|STA",
+    "name": "Department of STA",
+    "university_id": "univ-duke-university",
+    "code": "STA",
+    "original_ids": []
+  },
+  {
+    "id": "duke-university|STAT",
+    "name": "Department of STAT",
+    "university_id": "univ-duke-university",
+    "code": "STAT",
+    "original_ids": []
+  },
+  {
+    "id": "duke-university|ECE",
+    "name": "Department of ECE",
+    "university_id": "univ-duke-university",
+    "code": "ECE",
+    "original_ids": []
+  },
+  {
+    "id": "duke-university|AIPI",
+    "name": "Department of AIPI",
+    "university_id": "univ-duke-university",
+    "code": "AIPI",
+    "original_ids": []
+  },
+  {
+    "id": "duke-university|MATH",
+    "name": "Department of MATH",
+    "university_id": "univ-duke-university",
+    "code": "MATH",
+    "original_ids": []
+  },
+  {
+    "id": "duke-university|CS",
+    "name": "Department of CS",
+    "university_id": "univ-duke-university",
+    "code": "CS",
+    "original_ids": []
+  },
+  {
+    "id": "duke-university|RTX",
+    "name": "Department of RTX",
+    "university_id": "univ-duke-university",
+    "code": "RTX",
+    "original_ids": []
+  },
+  {
+    "id": "duke-university|ENV",
+    "name": "Department of ENV",
+    "university_id": "univ-duke-university",
+    "code": "ENV",
+    "original_ids": []
+  },
+  {
+    "id": "duke-university|GEN",
+    "name": "Department of GEN",
+    "university_id": "univ-duke-university",
+    "code": "GEN",
+    "original_ids": []
+  },
+  {
+    "id": "university-of-washington|ESRM",
+    "name": "Department of ESRM",
+    "university_id": "univ-university-of-washington",
+    "code": "ESRM",
+    "original_ids": []
+  },
+  {
+    "id": "university-of-washington|SCI",
+    "name": "Department of SCI",
+    "university_id": "univ-university-of-washington",
+    "code": "SCI",
+    "original_ids": []
+  },
+  {
+    "id": "university-of-washington|FISH",
+    "name": "Department of FISH",
+    "university_id": "univ-university-of-washington",
+    "code": "FISH",
+    "original_ids": []
+  },
+  {
+    "id": "university-of-washington|BSE",
+    "name": "Department of BSE",
+    "university_id": "univ-university-of-washington",
+    "code": "BSE",
+    "original_ids": []
+  },
+  {
+    "id": "university-of-washington|QERM",
+    "name": "Department of QERM",
+    "university_id": "univ-university-of-washington",
+    "code": "QERM",
+    "original_ids": []
+  },
+  {
+    "id": "university-of-washington|CSE",
+    "name": "Department of CSE",
+    "university_id": "univ-university-of-washington",
+    "code": "CSE",
+    "original_ids": []
+  },
+  {
+    "id": "university-of-washington|STAT",
+    "name": "Department of STAT",
+    "university_id": "univ-university-of-washington",
+    "code": "STAT",
+    "original_ids": []
+  },
+  {
+    "id": "university-of-washington|MATH",
+    "name": "Department of MATH",
+    "university_id": "univ-university-of-washington",
+    "code": "MATH",
+    "original_ids": []
+  },
+  {
+    "id": "university-of-washington|CFRM",
+    "name": "Department of CFRM",
+    "university_id": "univ-university-of-washington",
+    "code": "CFRM",
+    "original_ids": []
+  },
+  {
+    "id": "university-of-washington|GEN",
+    "name": "Department of GEN",
+    "university_id": "univ-university-of-washington",
+    "code": "GEN",
+    "original_ids": []
+  },
+  {
+    "id": "louisiana-tech|GISC",
+    "name": "Department of Geographic Information Science (GISC)",
+    "university_id": "univ-louisiana-tech",
+    "code": "GISC",
+    "original_ids": []
+  },
+  {
+    "id": "louisiana-tech|ENSC",
+    "name": "Department of Environmental Science (ENSC)",
+    "university_id": "univ-louisiana-tech",
+    "code": "ENSC",
+    "original_ids": []
+  },
+  {
+    "id": "louisiana-tech|CSC",
+    "name": "Department of Computer Science (CSC)",
+    "university_id": "univ-louisiana-tech",
+    "code": "CSC",
+    "original_ids": []
+  },
+  {
+    "id": "louisiana-tech|STAT",
+    "name": "Department of Statistics (STAT)",
+    "university_id": "univ-louisiana-tech",
+    "code": "STAT",
+    "original_ids": []
+  },
+  {
+    "id": "louisiana-tech|INEN",
+    "name": "Department of Industrial Engineering (INEN)",
+    "university_id": "univ-louisiana-tech",
+    "code": "INEN",
+    "original_ids": []
+  },
+  {
+    "id": "louisiana-tech|CIS",
+    "name": "Department of Computer Information Systems (CIS)",
+    "university_id": "univ-louisiana-tech",
+    "code": "CIS",
+    "original_ids": []
+  },
+  {
+    "id": "louisiana-tech|FINC",
+    "name": "Department of Finance (FINC)",
+    "university_id": "univ-louisiana-tech",
+    "code": "FINC",
+    "original_ids": []
+  },
+  {
+    "id": "louisiana-tech|ACCT",
+    "name": "Department of Accounting (ACCT)",
+    "university_id": "univ-louisiana-tech",
+    "code": "ACCT",
+    "original_ids": []
+  },
+  {
+    "id": "louisiana-tech|ECON",
+    "name": "Department of Economics (ECON)",
+    "university_id": "univ-louisiana-tech",
+    "code": "ECON",
+    "original_ids": []
+  },
+  {
+    "id": "louisiana-tech|MKTG",
+    "name": "Department of Marketing (MKTG)",
+    "university_id": "univ-louisiana-tech",
+    "code": "MKTG",
+    "original_ids": []
+  },
+  {
+    "id": "louisiana-tech|MATH",
+    "name": "Department of Mathematics (MATH)",
+    "university_id": "univ-louisiana-tech",
+    "code": "MATH",
+    "original_ids": []
+  },
+  {
+    "id": "louisiana-tech|FY",
+    "name": "Department of First Year Studies (FY)",
+    "university_id": "univ-louisiana-tech",
+    "code": "FY",
+    "original_ids": []
+  },
+  {
+    "id": "louisiana-tech|PLAN",
+    "name": "Department of Planning (PLAN)",
+    "university_id": "univ-louisiana-tech",
+    "code": "PLAN",
+    "original_ids": []
+  },
+  {
+    "id": "louisiana-tech|HE",
+    "name": "Department of Health Education (HE)",
+    "university_id": "univ-louisiana-tech",
+    "code": "HE",
+    "original_ids": []
+  },
+  {
+    "id": "louisiana-tech|GEN",
+    "name": "Department of General Studies (GEN)",
+    "university_id": "univ-louisiana-tech",
+    "code": "GEN",
+    "original_ids": []
+  },
+  {
+    "id": "alabama-a-m-university|NRE",
+    "name": "Department of NRE",
+    "university_id": "univ-alabama-a-m-university",
+    "code": "NRE",
+    "original_ids": []
+  },
+  {
+    "id": "alabama-a-m-university|GEN",
+    "name": "Department of GEN",
+    "university_id": "univ-alabama-a-m-university",
+    "code": "GEN",
+    "original_ids": []
+  },
+  {
+    "id": "utah-state-university|STAT",
+    "name": "Department of STAT",
+    "university_id": "univ-utah-state-university",
+    "code": "STAT",
+    "original_ids": []
+  },
+  {
+    "id": "utah-state-university|MATH",
+    "name": "Department of MATH",
+    "university_id": "univ-utah-state-university",
+    "code": "MATH",
+    "original_ids": []
+  },
+  {
+    "id": "utah-state-university|WILD",
+    "name": "Department of WILD",
+    "university_id": "univ-utah-state-university",
+    "code": "WILD",
+    "original_ids": []
+  },
+  {
+    "id": "utah-state-university|GEOG",
+    "name": "Department of GEOG",
+    "university_id": "univ-utah-state-university",
+    "code": "GEOG",
+    "original_ids": []
+  },
+  {
+    "id": "utah-state-university|APEC",
+    "name": "Department of APEC",
+    "university_id": "univ-utah-state-university",
+    "code": "APEC",
+    "original_ids": []
+  },
+  {
+    "id": "utah-state-university|ENVS",
+    "name": "Department of ENVS",
+    "university_id": "univ-utah-state-university",
+    "code": "ENVS",
+    "original_ids": []
+  },
+  {
+    "id": "utah-state-university|NR",
+    "name": "Department of NR",
+    "university_id": "univ-utah-state-university",
+    "code": "NR",
+    "original_ids": []
+  },
+  {
+    "id": "utah-state-university|DATA",
+    "name": "Department of DATA",
+    "university_id": "univ-utah-state-university",
+    "code": "DATA",
+    "original_ids": []
+  },
+  {
+    "id": "utah-state-university|CS",
+    "name": "Department of CS",
+    "university_id": "univ-utah-state-university",
+    "code": "CS",
+    "original_ids": []
+  },
+  {
+    "id": "utah-state-university|CAI",
+    "name": "Department of CAI",
+    "university_id": "univ-utah-state-university",
+    "code": "CAI",
+    "original_ids": []
+  },
+  {
+    "id": "utah-state-university|GEN",
+    "name": "Department of GEN",
+    "university_id": "univ-utah-state-university",
+    "code": "GEN",
+    "original_ids": []
+  },
+  {
+    "id": "university-of-tennessee|DATA",
+    "name": "Department of DATA",
+    "university_id": "univ-university-of-tennessee-knoxville",
+    "code": "DATA",
+    "original_ids": []
+  },
+  {
+    "id": "university-of-tennessee|IE",
+    "name": "Department of IE",
+    "university_id": "univ-university-of-tennessee-knoxville",
+    "code": "IE",
+    "original_ids": []
+  },
+  {
+    "id": "university-of-tennessee|COSC",
+    "name": "Department of COSC",
+    "university_id": "univ-university-of-tennessee-knoxville",
+    "code": "COSC",
+    "original_ids": []
+  },
+  {
+    "id": "university-of-tennessee|ECE",
+    "name": "Department of ECE",
+    "university_id": "univ-university-of-tennessee-knoxville",
+    "code": "ECE",
+    "original_ids": []
+  },
+  {
+    "id": "university-of-tennessee|MATH",
+    "name": "Department of MATH",
+    "university_id": "univ-university-of-tennessee-knoxville",
+    "code": "MATH",
+    "original_ids": []
+  },
+  {
+    "id": "university-of-tennessee|STAT",
+    "name": "Department of STAT",
+    "university_id": "univ-university-of-tennessee-knoxville",
+    "code": "STAT",
+    "original_ids": []
+  },
+  {
+    "id": "university-of-tennessee|EEPS",
+    "name": "Department of EEPS",
+    "university_id": "univ-university-of-tennessee-knoxville",
+    "code": "EEPS",
+    "original_ids": []
+  },
+  {
+    "id": "university-of-tennessee|SUST",
+    "name": "Department of SUST",
+    "university_id": "univ-university-of-tennessee-knoxville",
+    "code": "SUST",
+    "original_ids": []
+  },
+  {
+    "id": "university-of-tennessee|FWF",
+    "name": "Department of FWF",
+    "university_id": "univ-university-of-tennessee-knoxville",
+    "code": "FWF",
+    "original_ids": []
+  },
+  {
+    "id": "university-of-tennessee|FORS",
+    "name": "Department of FORS",
+    "university_id": "univ-university-of-tennessee-knoxville",
+    "code": "FORS",
+    "original_ids": []
+  },
+  {
+    "id": "university-of-tennessee|ANSC",
+    "name": "Department of ANSC",
+    "university_id": "univ-university-of-tennessee-knoxville",
+    "code": "ANSC",
+    "original_ids": []
+  },
+  {
+    "id": "university-of-tennessee|CEM",
+    "name": "Department of CEM",
+    "university_id": "univ-university-of-tennessee-knoxville",
+    "code": "CEM",
+    "original_ids": []
+  },
+  {
+    "id": "university-of-tennessee|PLSC",
+    "name": "Department of PLSC",
+    "university_id": "univ-university-of-tennessee-knoxville",
+    "code": "PLSC",
+    "original_ids": []
+  },
+  {
+    "id": "university-of-tennessee|GEN",
+    "name": "Department of GEN",
+    "university_id": "univ-university-of-tennessee-knoxville",
+    "code": "GEN",
+    "original_ids": []
+  },
+  {
+    "id": "southern-university-a-m-college|UFOR",
+    "name": "Department of UFOR",
+    "university_id": "univ-southern-university-and-a-m-college",
+    "code": "UFOR",
+    "original_ids": []
+  },
+  {
+    "id": "southern-university-a-m-college|AGSC",
+    "name": "Department of AGSC",
+    "university_id": "univ-southern-university-and-a-m-college",
+    "code": "AGSC",
+    "original_ids": []
+  },
+  {
+    "id": "southern-university-a-m-college|CMPS",
+    "name": "Department of CMPS",
+    "university_id": "univ-southern-university-and-a-m-college",
+    "code": "CMPS",
+    "original_ids": []
+  },
+  {
+    "id": "southern-university-a-m-college|GEN",
+    "name": "Department of GEN",
+    "university_id": "univ-southern-university-and-a-m-college",
+    "code": "GEN",
+    "original_ids": []
+  },
+  {
+    "id": "texas-a-m-university|STAT",
+    "name": "Department of Statistics (STAT)",
+    "university_id": "univ-texas-a-m-university",
+    "code": "STAT",
+    "original_ids": []
+  },
+  {
+    "id": "texas-a-m-university|ECCB",
+    "name": "Department of Ecology and Conservation Biology (ECCB)",
+    "university_id": "univ-texas-a-m-university",
+    "code": "ECCB",
+    "original_ids": []
+  },
+  {
+    "id": "texas-a-m-university|GEOG",
+    "name": "Department of Geography (GEOG)",
+    "university_id": "univ-texas-a-m-university",
+    "code": "GEOG",
+    "original_ids": []
+  },
+  {
+    "id": "texas-a-m-university|ATMO",
+    "name": "Department of Atmospheric Sciences (ATMO)",
+    "university_id": "univ-texas-a-m-university",
+    "code": "ATMO",
+    "original_ids": []
+  },
+  {
+    "id": "texas-a-m-university|OCNG",
+    "name": "Department of Oceanography (OCNG)",
+    "university_id": "univ-texas-a-m-university",
+    "code": "OCNG",
+    "original_ids": []
+  },
+  {
+    "id": "texas-a-m-university|ENTO",
+    "name": "Department of Entomology (ENTO)",
+    "university_id": "univ-texas-a-m-university",
+    "code": "ENTO",
+    "original_ids": []
+  },
+  {
+    "id": "texas-a-m-university|CSCE",
+    "name": "Department of Computer Science and Engineering (CSCE)",
+    "university_id": "univ-texas-a-m-university",
+    "code": "CSCE",
+    "original_ids": []
+  },
+  {
+    "id": "texas-a-m-university|ISEN",
+    "name": "Department of Industrial and Systems Engineering (ISEN)",
+    "university_id": "univ-texas-a-m-university",
+    "code": "ISEN",
+    "original_ids": []
+  },
+  {
+    "id": "texas-a-m-university|MATH",
+    "name": "Department of Mathematics (MATH)",
+    "university_id": "univ-texas-a-m-university",
+    "code": "MATH",
+    "original_ids": []
+  },
+  {
+    "id": "texas-a-m-university|RTX",
+    "name": "Department of RTX",
+    "university_id": "univ-texas-a-m-university",
+    "code": "RTX",
+    "original_ids": []
+  },
+  {
+    "id": "texas-a-m-university|NSF",
+    "name": "Department of NSF",
+    "university_id": "univ-texas-a-m-university",
+    "code": "NSF",
+    "original_ids": []
+  },
+  {
+    "id": "texas-a-m-university|AI",
+    "name": "Department of AI",
+    "university_id": "univ-texas-a-m-university",
+    "code": "AI",
+    "original_ids": []
+  },
+  {
+    "id": "texas-a-m-university|TMGT",
+    "name": "Department of TMGT",
+    "university_id": "univ-texas-a-m-university",
+    "code": "TMGT",
+    "original_ids": []
+  },
+  {
+    "id": "texas-a-m-university|GEN",
+    "name": "Department of GEN",
+    "university_id": "univ-texas-a-m-university",
+    "code": "GEN",
+    "original_ids": []
+  },
+  {
+    "id": "state-university-of-new-york-esf|ESF",
+    "name": "Department of ESF",
+    "university_id": "univ-state-university-of-new-york-college-of-environmental-science-and-forestry",
+    "code": "ESF",
+    "original_ids": []
+  },
+  {
+    "id": "state-university-of-new-york-esf|ERE",
+    "name": "Department of ERE",
+    "university_id": "univ-state-university-of-new-york-college-of-environmental-science-and-forestry",
+    "code": "ERE",
+    "original_ids": []
+  },
+  {
+    "id": "state-university-of-new-york-esf|SUS",
+    "name": "Department of SUS",
+    "university_id": "univ-state-university-of-new-york-college-of-environmental-science-and-forestry",
+    "code": "SUS",
+    "original_ids": []
+  },
+  {
+    "id": "state-university-of-new-york-esf|CME",
+    "name": "Department of CME",
+    "university_id": "univ-state-university-of-new-york-college-of-environmental-science-and-forestry",
+    "code": "CME",
+    "original_ids": []
+  },
+  {
+    "id": "state-university-of-new-york-esf|GEN",
+    "name": "Department of GEN",
+    "university_id": "univ-state-university-of-new-york-college-of-environmental-science-and-forestry",
+    "code": "GEN",
+    "original_ids": []
+  },
+  {
+    "id": "southern-illinois-university|MBBS",
+    "name": "Department of MBBS",
+    "university_id": "univ-southern-illinois-university",
+    "code": "MBBS",
+    "original_ids": []
+  },
+  {
+    "id": "southern-illinois-university|CS",
+    "name": "Department of CS",
+    "university_id": "univ-southern-illinois-university",
+    "code": "CS",
+    "original_ids": []
+  },
+  {
+    "id": "southern-illinois-university|GEN",
+    "name": "Department of GEN",
+    "university_id": "univ-southern-illinois-university",
+    "code": "GEN",
+    "original_ids": []
+  },
+  {
+    "id": "university-of-kentucky|CS",
+    "name": "Department of CS",
+    "university_id": "univ-university-of-kentucky",
+    "code": "CS",
+    "original_ids": []
+  },
+  {
+    "id": "university-of-kentucky|ICT",
+    "name": "Department of ICT",
+    "university_id": "univ-university-of-kentucky",
+    "code": "ICT",
+    "original_ids": []
+  },
+  {
+    "id": "university-of-kentucky|STA",
+    "name": "Department of STA",
+    "university_id": "univ-university-of-kentucky",
+    "code": "STA",
+    "original_ids": []
+  },
+  {
+    "id": "university-of-kentucky|NRE",
+    "name": "Department of NRE",
+    "university_id": "univ-university-of-kentucky",
+    "code": "NRE",
+    "original_ids": []
+  },
+  {
+    "id": "university-of-kentucky|MA",
+    "name": "Department of MA",
+    "university_id": "univ-university-of-kentucky",
+    "code": "MA",
+    "original_ids": []
+  },
+  {
+    "id": "university-of-kentucky|LA",
+    "name": "Department of LA",
+    "university_id": "univ-university-of-kentucky",
+    "code": "LA",
+    "original_ids": []
+  },
+  {
+    "id": "university-of-kentucky|GEN",
+    "name": "Department of GEN",
+    "university_id": "univ-university-of-kentucky",
+    "code": "GEN",
+    "original_ids": []
+  },
+  {
+    "id": "university-of-wisconsin-stevens-point|BIOL",
+    "name": "Department of Biology (BIOL)",
+    "university_id": "univ-university-of-wisconsin-stevens-point",
+    "code": "BIOL",
+    "original_ids": []
+  },
+  {
+    "id": "university-of-wisconsin-stevens-point|CHEM",
+    "name": "Department of Chemistry (CHEM)",
+    "university_id": "univ-university-of-wisconsin-stevens-point",
+    "code": "CHEM",
+    "original_ids": []
+  },
+  {
+    "id": "university-of-wisconsin-stevens-point|PHYS",
+    "name": "Department of Physics (PHYS)",
+    "university_id": "univ-university-of-wisconsin-stevens-point",
+    "code": "PHYS",
+    "original_ids": []
+  },
+  {
+    "id": "university-of-wisconsin-stevens-point|WLDL",
+    "name": "Department of Wildlife Ecology (WLDL)",
+    "university_id": "univ-university-of-wisconsin-stevens-point",
+    "code": "WLDL",
+    "original_ids": []
+  },
+  {
+    "id": "university-of-wisconsin-stevens-point|WATR",
+    "name": "Department of Fisheries and Water Resources (WATR)",
+    "university_id": "univ-university-of-wisconsin-stevens-point",
+    "code": "WATR",
+    "original_ids": []
+  },
+  {
+    "id": "university-of-wisconsin-stevens-point|NRES",
+    "name": "Department of Natural Resources (NRES)",
+    "university_id": "univ-university-of-wisconsin-stevens-point",
+    "code": "NRES",
+    "original_ids": []
+  },
+  {
+    "id": "university-of-wisconsin-stevens-point|DAC",
+    "name": "Department of Data Analytics (DAC)",
+    "university_id": "univ-university-of-wisconsin-stevens-point",
+    "code": "DAC",
+    "original_ids": []
+  },
+  {
+    "id": "university-of-wisconsin-stevens-point|DS",
+    "name": "Department of Data Science (DS)",
+    "university_id": "univ-university-of-wisconsin-stevens-point",
+    "code": "DS",
+    "original_ids": []
+  },
+  {
+    "id": "university-of-wisconsin-stevens-point|CIS",
+    "name": "Department of Computer Information Systems (CIS)",
+    "university_id": "univ-university-of-wisconsin-stevens-point",
+    "code": "CIS",
+    "original_ids": []
+  },
+  {
+    "id": "university-of-wisconsin-stevens-point|CNMT",
+    "name": "Department of Computing and New Media Technologies (CNMT)",
+    "university_id": "univ-university-of-wisconsin-stevens-point",
+    "code": "CNMT",
+    "original_ids": []
+  },
+  {
+    "id": "university-of-wisconsin-stevens-point|WD",
+    "name": "Department of Web Development (WD)",
+    "university_id": "univ-university-of-wisconsin-stevens-point",
+    "code": "WD",
+    "original_ids": []
+  },
+  {
+    "id": "university-of-wisconsin-stevens-point|MSTU",
+    "name": "Department of Media Studies (MSTU)",
+    "university_id": "univ-university-of-wisconsin-stevens-point",
+    "code": "MSTU",
+    "original_ids": []
+  },
+  {
+    "id": "university-of-wisconsin-stevens-point|UWEC",
+    "name": "Department of UW-Eau Claire (UWEC)",
+    "university_id": "univ-university-of-wisconsin-stevens-point",
+    "code": "UWEC",
+    "original_ids": []
+  },
+  {
+    "id": "university-of-wisconsin-stevens-point|PHIL",
+    "name": "Department of Philosophy (PHIL)",
+    "university_id": "univ-university-of-wisconsin-stevens-point",
+    "code": "PHIL",
+    "original_ids": []
+  },
+  {
+    "id": "university-of-wisconsin-stevens-point|CITL",
+    "name": "Center for Inclusive Teaching and Learning (CITL)",
+    "university_id": "univ-university-of-wisconsin-stevens-point",
+    "code": "CITL",
+    "original_ids": []
+  },
+  {
+    "id": "university-of-wisconsin-stevens-point|FY",
+    "name": "Department of First Year Studies (FY)",
+    "university_id": "univ-university-of-wisconsin-stevens-point",
+    "code": "FY",
+    "original_ids": []
+  },
+  {
+    "id": "university-of-wisconsin-stevens-point|AFS",
+    "name": "Department of American Fisheries Society (AFS)",
+    "university_id": "univ-university-of-wisconsin-stevens-point",
+    "code": "AFS",
+    "original_ids": []
+  },
+  {
+    "id": "university-of-wisconsin-stevens-point|GEN",
+    "name": "Department of General Studies (GEN)",
+    "university_id": "univ-university-of-wisconsin-stevens-point",
+    "code": "GEN",
+    "original_ids": []
+  },
+  {
+    "id": "university-of-california-berkeley|ESPM",
+    "name": "Department of ESPM",
+    "university_id": "univ-university-of-california-berkeley",
+    "code": "ESPM",
+    "original_ids": []
+  },
+  {
+    "id": "university-of-california-berkeley|GEOG",
+    "name": "Department of Geography",
+    "university_id": "univ-university-of-california-berkeley",
+    "code": "GEOG",
+    "original_ids": []
+  },
+  {
+    "id": "university-of-california-berkeley|CS",
+    "name": "Department of Electrical Engineering and Computer Sciences (EECS)",
+    "university_id": "univ-university-of-california-berkeley",
+    "code": "CS",
+    "original_ids": []
+  },
+  {
+    "id": "university-of-california-berkeley|STAT",
+    "name": "Department of Statistics",
+    "university_id": "univ-university-of-california-berkeley",
+    "code": "STAT",
+    "original_ids": []
+  },
+  {
+    "id": "university-of-california-berkeley|RTX",
+    "name": "Department of Rhetoric",
+    "university_id": "univ-university-of-california-berkeley",
+    "code": "RTX",
+    "original_ids": []
+  },
+  {
+    "id": "university-of-california-berkeley|LEC",
+    "name": "Department of Legal Studies",
+    "university_id": "univ-university-of-california-berkeley",
+    "code": "LEC",
+    "original_ids": []
+  },
+  {
+    "id": "university-of-california-berkeley|SEM",
+    "name": "Department of Sociology",
+    "university_id": "univ-university-of-california-berkeley",
+    "code": "SEM",
+    "original_ids": []
+  },
+  {
+    "id": "university-of-california-berkeley|GEN",
+    "name": "Department of Genetics",
+    "university_id": "univ-university-of-california-berkeley",
+    "code": "GEN",
+    "original_ids": []
+  },
+  {
+    "id": "colorado-state-university|GR",
+    "name": "Department of GR",
+    "university_id": "univ-colorado-state-university",
+    "code": "GR",
+    "original_ids": []
+  },
+  {
+    "id": "colorado-state-university|ESS",
+    "name": "Department of ESS",
+    "university_id": "univ-colorado-state-university",
+    "code": "ESS",
+    "original_ids": []
+  },
+  {
+    "id": "colorado-state-university|WR",
+    "name": "Department of WR",
+    "university_id": "univ-colorado-state-university",
+    "code": "WR",
+    "original_ids": []
+  },
+  {
+    "id": "colorado-state-university|NRRT",
+    "name": "Department of NRRT",
+    "university_id": "univ-colorado-state-university",
+    "code": "NRRT",
+    "original_ids": []
+  },
+  {
+    "id": "colorado-state-university|FW",
+    "name": "Department of FW",
+    "university_id": "univ-colorado-state-university",
+    "code": "FW",
+    "original_ids": []
+  },
+  {
+    "id": "colorado-state-university|MATH",
+    "name": "Department of MATH",
+    "university_id": "univ-colorado-state-university",
+    "code": "MATH",
+    "original_ids": []
+  },
+  {
+    "id": "colorado-state-university|DSCI",
+    "name": "Department of DSCI",
+    "university_id": "univ-colorado-state-university",
+    "code": "DSCI",
+    "original_ids": []
+  },
+  {
+    "id": "colorado-state-university|SYSE",
+    "name": "Department of SYSE",
+    "university_id": "univ-colorado-state-university",
+    "code": "SYSE",
+    "original_ids": []
+  },
+  {
+    "id": "colorado-state-university|CO",
+    "name": "Department of CO",
+    "university_id": "univ-colorado-state-university",
+    "code": "CO",
+    "original_ids": []
+  },
+  {
+    "id": "colorado-state-university|JTC",
+    "name": "Department of JTC",
+    "university_id": "univ-colorado-state-university",
+    "code": "JTC",
+    "original_ids": []
+  },
+  {
+    "id": "colorado-state-university|ECE",
+    "name": "Department of ECE",
+    "university_id": "univ-colorado-state-university",
+    "code": "ECE",
+    "original_ids": []
+  },
+  {
+    "id": "colorado-state-university|ANTH",
+    "name": "Department of ANTH",
+    "university_id": "univ-colorado-state-university",
+    "code": "ANTH",
+    "original_ids": []
+  },
+  {
+    "id": "colorado-state-university|GEN",
+    "name": "Department of GEN",
+    "university_id": "univ-colorado-state-university",
+    "code": "GEN",
+    "original_ids": []
+  },
+  {
+    "id": "pennsylvania-state-university|STAT",
+    "name": "Department of STAT",
+    "university_id": "univ-pennsylvania-state-university",
+    "code": "STAT",
+    "original_ids": []
+  },
+  {
+    "id": "pennsylvania-state-university|FOR",
+    "name": "Department of FOR",
+    "university_id": "univ-pennsylvania-state-university",
+    "code": "FOR",
+    "original_ids": []
+  },
+  {
+    "id": "pennsylvania-state-university|CHEM",
+    "name": "Department of CHEM",
+    "university_id": "univ-pennsylvania-state-university",
+    "code": "CHEM",
+    "original_ids": []
+  },
+  {
+    "id": "pennsylvania-state-university|AGBM",
+    "name": "Department of AGBM",
+    "university_id": "univ-pennsylvania-state-university",
+    "code": "AGBM",
+    "original_ids": []
+  },
+  {
+    "id": "pennsylvania-state-university|ECON",
+    "name": "Department of ECON",
+    "university_id": "univ-pennsylvania-state-university",
+    "code": "ECON",
+    "original_ids": []
+  },
+  {
+    "id": "pennsylvania-state-university|ENGL",
+    "name": "Department of ENGL",
+    "university_id": "univ-pennsylvania-state-university",
+    "code": "ENGL",
+    "original_ids": []
+  },
+  {
+    "id": "pennsylvania-state-university|CAS",
+    "name": "Department of CAS",
+    "university_id": "univ-pennsylvania-state-university",
+    "code": "CAS",
+    "original_ids": []
+  },
+  {
+    "id": "pennsylvania-state-university|MATH",
+    "name": "Department of MATH",
+    "university_id": "univ-pennsylvania-state-university",
+    "code": "MATH",
+    "original_ids": []
+  },
+  {
+    "id": "pennsylvania-state-university|BIOL",
+    "name": "Department of BIOL",
+    "university_id": "univ-pennsylvania-state-university",
+    "code": "BIOL",
+    "original_ids": []
+  },
+  {
+    "id": "pennsylvania-state-university|GEOG",
+    "name": "Department of GEOG",
+    "university_id": "univ-pennsylvania-state-university",
+    "code": "GEOG",
+    "original_ids": []
+  },
+  {
+    "id": "pennsylvania-state-university|HORT",
+    "name": "Department of HORT",
+    "university_id": "univ-pennsylvania-state-university",
+    "code": "HORT",
+    "original_ids": []
+  },
+  {
+    "id": "pennsylvania-state-university|DS",
+    "name": "Department of DS",
+    "university_id": "univ-pennsylvania-state-university",
+    "code": "DS",
+    "original_ids": []
+  },
+  {
+    "id": "pennsylvania-state-university|IST",
+    "name": "Department of IST",
+    "university_id": "univ-pennsylvania-state-university",
+    "code": "IST",
+    "original_ids": []
+  },
+  {
+    "id": "pennsylvania-state-university|CSE",
+    "name": "Department of CSE",
+    "university_id": "univ-pennsylvania-state-university",
+    "code": "CSE",
+    "original_ids": []
+  },
+  {
+    "id": "pennsylvania-state-university|NIST",
+    "name": "Department of NIST",
+    "university_id": "univ-pennsylvania-state-university",
+    "code": "NIST",
+    "original_ids": []
+  },
+  {
+    "id": "pennsylvania-state-university|WFS",
+    "name": "Department of WFS",
+    "university_id": "univ-pennsylvania-state-university",
+    "code": "WFS",
+    "original_ids": []
+  },
+  {
+    "id": "pennsylvania-state-university|GEN",
+    "name": "Department of GEN",
+    "university_id": "univ-pennsylvania-state-university",
+    "code": "GEN",
+    "original_ids": []
+  },
+  {
+    "id": "mississippi-state-university|MSU",
+    "name": "Department of MSU",
+    "university_id": "univ-mississippi-state-university",
+    "code": "MSU",
+    "original_ids": []
+  },
+  {
+    "id": "mississippi-state-university|FO",
+    "name": "Department of FO",
+    "university_id": "univ-mississippi-state-university",
+    "code": "FO",
+    "original_ids": []
+  },
+  {
+    "id": "mississippi-state-university|ST",
+    "name": "Department of ST",
+    "university_id": "univ-mississippi-state-university",
+    "code": "ST",
+    "original_ids": []
+  },
+  {
+    "id": "mississippi-state-university|GTX",
+    "name": "Department of GTX",
+    "university_id": "univ-mississippi-state-university",
+    "code": "GTX",
+    "original_ids": []
+  },
+  {
+    "id": "mississippi-state-university|GEN",
+    "name": "Department of GEN",
+    "university_id": "univ-mississippi-state-university",
+    "code": "GEN",
+    "original_ids": []
+  },
+  {
+    "id": "university-of-wisconsin-madison|RTX",
+    "name": "Department of RTX",
+    "university_id": "univ-university-of-wisconsin-madison",
+    "code": "RTX",
+    "original_ids": []
+  },
+  {
+    "id": "university-of-wisconsin-madison|ECOL",
+    "name": "Department of ECOL",
+    "university_id": "univ-university-of-wisconsin-madison",
+    "code": "ECOL",
+    "original_ids": []
+  },
+  {
+    "id": "university-of-wisconsin-madison|PATH",
+    "name": "Department of PATH",
+    "university_id": "univ-university-of-wisconsin-madison",
+    "code": "PATH",
+    "original_ids": []
+  },
+  {
+    "id": "university-of-wisconsin-madison|CHEM",
+    "name": "Department of CHEM",
+    "university_id": "univ-university-of-wisconsin-madison",
+    "code": "CHEM",
+    "original_ids": []
+  },
+  {
+    "id": "university-of-wisconsin-madison|ME",
+    "name": "Department of ME",
+    "university_id": "univ-university-of-wisconsin-madison",
+    "code": "ME",
+    "original_ids": []
+  },
+  {
+    "id": "university-of-wisconsin-madison|GEN",
+    "name": "Department of GEN",
+    "university_id": "univ-university-of-wisconsin-madison",
+    "code": "GEN",
+    "original_ids": []
+  },
+  {
+    "id": "university-of-vermont|ENSC",
+    "name": "Department of ENSC",
+    "university_id": "univ-university-of-vermont",
+    "code": "ENSC",
+    "original_ids": []
+  },
+  {
+    "id": "university-of-vermont|ALE",
+    "name": "Department of ALE",
+    "university_id": "univ-university-of-vermont",
+    "code": "ALE",
+    "original_ids": []
+  },
+  {
+    "id": "university-of-vermont|PBIO",
+    "name": "Department of PBIO",
+    "university_id": "univ-university-of-vermont",
+    "code": "PBIO",
+    "original_ids": []
+  },
+  {
+    "id": "university-of-vermont|BCOR",
+    "name": "Department of BCOR",
+    "university_id": "univ-university-of-vermont",
+    "code": "BCOR",
+    "original_ids": []
+  },
+  {
+    "id": "university-of-vermont|ASCI",
+    "name": "Department of ASCI",
+    "university_id": "univ-university-of-vermont",
+    "code": "ASCI",
+    "original_ids": []
+  },
+  {
+    "id": "university-of-vermont|CEE",
+    "name": "Department of CEE",
+    "university_id": "univ-university-of-vermont",
+    "code": "CEE",
+    "original_ids": []
+  },
+  {
+    "id": "university-of-vermont|ENVS",
+    "name": "Department of ENVS",
+    "university_id": "univ-university-of-vermont",
+    "code": "ENVS",
+    "original_ids": []
+  },
+  {
+    "id": "university-of-vermont|CSYS",
+    "name": "Department of CSYS",
+    "university_id": "univ-university-of-vermont",
+    "code": "CSYS",
+    "original_ids": []
+  },
+  {
+    "id": "university-of-vermont|ME",
+    "name": "Department of ME",
+    "university_id": "univ-university-of-vermont",
+    "code": "ME",
+    "original_ids": []
+  },
+  {
+    "id": "university-of-vermont|NATR",
+    "name": "Department of NATR",
+    "university_id": "univ-university-of-vermont",
+    "code": "NATR",
+    "original_ids": []
+  },
+  {
+    "id": "university-of-vermont|GEN",
+    "name": "Department of GEN",
+    "university_id": "univ-university-of-vermont",
+    "code": "GEN",
+    "original_ids": []
+  },
+  {
+    "id": "michigan-technological-university|EET",
+    "name": "Department of EET",
+    "university_id": "univ-michigan-technological-university",
+    "code": "EET",
+    "original_ids": []
+  },
+  {
+    "id": "michigan-technological-university|SAT",
+    "name": "Department of SAT",
+    "university_id": "univ-michigan-technological-university",
+    "code": "SAT",
+    "original_ids": []
+  },
+  {
+    "id": "michigan-technological-university|MA",
+    "name": "Department of MA",
+    "university_id": "univ-michigan-technological-university",
+    "code": "MA",
+    "original_ids": []
+  },
+  {
+    "id": "michigan-technological-university|DATA",
+    "name": "Department of DATA",
+    "university_id": "univ-michigan-technological-university",
+    "code": "DATA",
+    "original_ids": []
+  },
+  {
+    "id": "michigan-technological-university|BL",
+    "name": "Department of BL",
+    "university_id": "univ-michigan-technological-university",
+    "code": "BL",
+    "original_ids": []
+  },
+  {
+    "id": "michigan-technological-university|CH",
+    "name": "Department of CH",
+    "university_id": "univ-michigan-technological-university",
+    "code": "CH",
+    "original_ids": []
+  },
+  {
+    "id": "michigan-technological-university|FW",
+    "name": "Department of FW",
+    "university_id": "univ-michigan-technological-university",
+    "code": "FW",
+    "original_ids": []
+  },
+  {
+    "id": "michigan-technological-university|CM",
+    "name": "Department of CM",
+    "university_id": "univ-michigan-technological-university",
+    "code": "CM",
+    "original_ids": []
+  },
+  {
+    "id": "michigan-technological-university|GEN",
+    "name": "Department of GEN",
+    "university_id": "univ-michigan-technological-university",
+    "code": "GEN",
+    "original_ids": []
+  },
+  {
+    "id": "university-of-maine|DSE",
+    "name": "Department of DSE",
+    "university_id": "univ-university-of-maine",
+    "code": "DSE",
+    "original_ids": []
+  },
+  {
+    "id": "university-of-maine|COS",
+    "name": "Department of COS",
+    "university_id": "univ-university-of-maine",
+    "code": "COS",
+    "original_ids": []
+  },
+  {
+    "id": "university-of-maine|ECE",
+    "name": "Department of ECE",
+    "university_id": "univ-university-of-maine",
+    "code": "ECE",
+    "original_ids": []
+  },
+  {
+    "id": "university-of-maine|SIE",
+    "name": "Department of SIE",
+    "university_id": "univ-university-of-maine",
+    "code": "SIE",
+    "original_ids": []
+  },
+  {
+    "id": "university-of-maine|SFR",
+    "name": "Department of SFR",
+    "university_id": "univ-university-of-maine",
+    "code": "SFR",
+    "original_ids": []
+  },
+  {
+    "id": "university-of-maine|INT",
+    "name": "Department of INT",
+    "university_id": "univ-university-of-maine",
+    "code": "INT",
+    "original_ids": []
+  },
+  {
+    "id": "university-of-maine|WLE",
+    "name": "Department of WLE",
+    "university_id": "univ-university-of-maine",
+    "code": "WLE",
+    "original_ids": []
+  },
+  {
+    "id": "university-of-maine|ERS",
+    "name": "Department of ERS",
+    "university_id": "univ-university-of-maine",
+    "code": "ERS",
+    "original_ids": []
+  },
+  {
+    "id": "university-of-maine|RTX",
+    "name": "Department of RTX",
+    "university_id": "univ-university-of-maine",
+    "code": "RTX",
+    "original_ids": []
+  },
+  {
+    "id": "university-of-maine|STA",
+    "name": "Department of STA",
+    "university_id": "univ-university-of-maine",
+    "code": "STA",
+    "original_ids": []
+  },
+  {
+    "id": "university-of-maine|GEN",
+    "name": "Department of GEN",
+    "university_id": "univ-university-of-maine",
+    "code": "GEN",
+    "original_ids": []
+  },
+  {
+    "id": "university-of-florida|FY",
+    "name": "Department of FY",
+    "university_id": "univ-university-of-florida",
+    "code": "FY",
+    "original_ids": []
+  },
+  {
+    "id": "university-of-florida|MAC",
+    "name": "Department of MAC",
+    "university_id": "univ-university-of-florida",
+    "code": "MAC",
+    "original_ids": []
+  },
+  {
+    "id": "university-of-florida|STA",
+    "name": "Department of STA",
+    "university_id": "univ-university-of-florida",
+    "code": "STA",
+    "original_ids": []
+  },
+  {
+    "id": "university-of-florida|MAS",
+    "name": "Department of MAS",
+    "university_id": "univ-university-of-florida",
+    "code": "MAS",
+    "original_ids": []
+  },
+  {
+    "id": "university-of-florida|FNR",
+    "name": "Department of FNR",
+    "university_id": "univ-university-of-florida",
+    "code": "FNR",
+    "original_ids": []
+  },
+  {
+    "id": "university-of-florida|EVS",
+    "name": "Department of EVS",
+    "university_id": "univ-university-of-florida",
+    "code": "EVS",
+    "original_ids": []
+  },
+  {
+    "id": "university-of-florida|SUR",
+    "name": "Department of SUR",
+    "university_id": "univ-university-of-florida",
+    "code": "SUR",
+    "original_ids": []
+  },
+  {
+    "id": "university-of-florida|ABE",
+    "name": "Department of ABE",
+    "university_id": "univ-university-of-florida",
+    "code": "ABE",
+    "original_ids": []
+  },
+  {
+    "id": "university-of-florida|AOM",
+    "name": "Department of AOM",
+    "university_id": "univ-university-of-florida",
+    "code": "AOM",
+    "original_ids": []
+  },
+  {
+    "id": "university-of-florida|SWS",
+    "name": "Department of SWS",
+    "university_id": "univ-university-of-florida",
+    "code": "SWS",
+    "original_ids": []
+  },
+  {
+    "id": "university-of-florida|ALS",
+    "name": "Department of ALS",
+    "university_id": "univ-university-of-florida",
+    "code": "ALS",
+    "original_ids": []
+  },
+  {
+    "id": "university-of-florida|BSC",
+    "name": "Department of BSC",
+    "university_id": "univ-university-of-florida",
+    "code": "BSC",
+    "original_ids": []
+  },
+  {
+    "id": "university-of-florida|PHI",
+    "name": "Department of PHI",
+    "university_id": "univ-university-of-florida",
+    "code": "PHI",
+    "original_ids": []
+  },
+  {
+    "id": "university-of-florida|COP",
+    "name": "Department of COP",
+    "university_id": "univ-university-of-florida",
+    "code": "COP",
+    "original_ids": []
+  },
+  {
+    "id": "university-of-florida|CIS",
+    "name": "Department of CIS",
+    "university_id": "univ-university-of-florida",
+    "code": "CIS",
+    "original_ids": []
+  },
+  {
+    "id": "university-of-florida|CAP",
+    "name": "Department of CAP",
+    "university_id": "univ-university-of-florida",
+    "code": "CAP",
+    "original_ids": []
+  },
+  {
+    "id": "university-of-florida|CAI",
+    "name": "Department of CAI",
+    "university_id": "univ-university-of-florida",
+    "code": "CAI",
+    "original_ids": []
+  },
+  {
+    "id": "university-of-florida|RTX",
+    "name": "Department of RTX",
+    "university_id": "univ-university-of-florida",
+    "code": "RTX",
+    "original_ids": []
+  },
+  {
+    "id": "university-of-florida|GEN",
+    "name": "Department of GEN",
+    "university_id": "univ-university-of-florida",
+    "code": "GEN",
+    "original_ids": []
+  },
+  {
+    "id": "yale-university|ENV",
+    "name": "Department of ENV",
+    "university_id": "univ-yale-university",
+    "code": "ENV",
+    "original_ids": []
+  },
+  {
+    "id": "yale-university|CPSC",
+    "name": "Department of CPSC",
+    "university_id": "univ-yale-university",
+    "code": "CPSC",
+    "original_ids": []
+  },
+  {
+    "id": "yale-university|DS",
+    "name": "Department of DS",
+    "university_id": "univ-yale-university",
+    "code": "DS",
+    "original_ids": []
+  },
+  {
+    "id": "yale-university|MATH",
+    "name": "Department of MATH",
+    "university_id": "univ-yale-university",
+    "code": "MATH",
+    "original_ids": []
+  },
+  {
+    "id": "yale-university|NIST",
+    "name": "Department of NIST",
+    "university_id": "univ-yale-university",
+    "code": "NIST",
+    "original_ids": []
+  },
+  {
+    "id": "yale-university|YSE",
+    "name": "Department of YSE",
+    "university_id": "univ-yale-university",
+    "code": "YSE",
+    "original_ids": []
+  },
+  {
+    "id": "yale-university|CITI",
+    "name": "Department of CITI",
+    "university_id": "univ-yale-university",
+    "code": "CITI",
+    "original_ids": []
+  },
+  {
+    "id": "yale-university|YCRC",
+    "name": "Department of YCRC",
+    "university_id": "univ-yale-university",
+    "code": "YCRC",
+    "original_ids": []
+  },
+  {
+    "id": "yale-university|DEC",
+    "name": "Department of DEC",
+    "university_id": "univ-yale-university",
+    "code": "DEC",
+    "original_ids": []
+  },
+  {
+    "id": "yale-university|PLAN",
+    "name": "Department of PLAN",
+    "university_id": "univ-yale-university",
+    "code": "PLAN",
+    "original_ids": []
+  },
+  {
+    "id": "yale-university|GEN",
+    "name": "Department of GEN",
+    "university_id": "univ-yale-university",
+    "code": "GEN",
+    "original_ids": []
+  },
+  {
+    "id": "salish-kootenai-college|CSCD",
+    "name": "Department of CSCD",
+    "university_id": "univ-salish-kootenai-college",
+    "code": "CSCD",
+    "original_ids": []
+  },
+  {
+    "id": "salish-kootenai-college|ITEC",
+    "name": "Department of ITEC",
+    "university_id": "univ-salish-kootenai-college",
+    "code": "ITEC",
+    "original_ids": []
+  },
+  {
+    "id": "salish-kootenai-college|LFSC",
+    "name": "Department of LFSC",
+    "university_id": "univ-salish-kootenai-college",
+    "code": "LFSC",
+    "original_ids": []
+  },
+  {
+    "id": "salish-kootenai-college|SAF",
+    "name": "Department of SAF",
+    "university_id": "univ-salish-kootenai-college",
+    "code": "SAF",
+    "original_ids": []
+  },
+  {
+    "id": "salish-kootenai-college|GEN",
+    "name": "Department of GEN",
+    "university_id": "univ-salish-kootenai-college",
+    "code": "GEN",
+    "original_ids": []
+  },
+  {
+    "id": "university-of-georgia|FANR",
+    "name": "Department of FANR",
+    "university_id": "univ-university-of-georgia",
+    "code": "FANR",
+    "original_ids": []
+  },
+  {
+    "id": "university-of-georgia|FORS",
+    "name": "Department of FORS",
+    "university_id": "univ-university-of-georgia",
+    "code": "FORS",
+    "original_ids": []
+  },
+  {
+    "id": "university-of-georgia|STAT",
+    "name": "Department of STAT",
+    "university_id": "univ-university-of-georgia",
+    "code": "STAT",
+    "original_ids": []
+  },
+  {
+    "id": "university-of-georgia|BIOS",
+    "name": "Department of BIOS",
+    "university_id": "univ-university-of-georgia",
+    "code": "BIOS",
+    "original_ids": []
+  },
+  {
+    "id": "university-of-georgia|MATH",
+    "name": "Department of MATH",
+    "university_id": "univ-university-of-georgia",
+    "code": "MATH",
+    "original_ids": []
+  },
+  {
+    "id": "university-of-georgia|WILD",
+    "name": "Department of WILD",
+    "university_id": "univ-university-of-georgia",
+    "code": "WILD",
+    "original_ids": []
+  },
+  {
+    "id": "university-of-georgia|ECOL",
+    "name": "Department of ECOL",
+    "university_id": "univ-university-of-georgia",
+    "code": "ECOL",
+    "original_ids": []
+  },
+  {
+    "id": "university-of-georgia|CRSS",
+    "name": "Department of CRSS",
+    "university_id": "univ-university-of-georgia",
+    "code": "CRSS",
+    "original_ids": []
+  },
+  {
+    "id": "university-of-georgia|AAEC",
+    "name": "Department of AAEC",
+    "university_id": "univ-university-of-georgia",
+    "code": "AAEC",
+    "original_ids": []
+  },
+  {
+    "id": "university-of-georgia|ENVE",
+    "name": "Department of ENVE",
+    "university_id": "univ-university-of-georgia",
+    "code": "ENVE",
+    "original_ids": []
+  },
+  {
+    "id": "university-of-georgia|BINF",
+    "name": "Department of BINF",
+    "university_id": "univ-university-of-georgia",
+    "code": "BINF",
+    "original_ids": []
+  },
+  {
+    "id": "university-of-georgia|GEOG",
+    "name": "Department of GEOG",
+    "university_id": "univ-university-of-georgia",
+    "code": "GEOG",
+    "original_ids": []
+  },
+  {
+    "id": "university-of-georgia|NPS",
+    "name": "Department of NPS",
+    "university_id": "univ-university-of-georgia",
+    "code": "NPS",
+    "original_ids": []
+  },
+  {
+    "id": "university-of-georgia|ESRI",
+    "name": "Department of ESRI",
+    "university_id": "univ-university-of-georgia",
+    "code": "ESRI",
+    "original_ids": []
+  },
+  {
+    "id": "university-of-georgia|LTAR",
+    "name": "Department of LTAR",
+    "university_id": "univ-university-of-georgia",
+    "code": "LTAR",
+    "original_ids": []
+  },
+  {
+    "id": "university-of-georgia|UWG",
+    "name": "Department of UWG",
+    "university_id": "univ-university-of-georgia",
+    "code": "UWG",
+    "original_ids": []
+  },
+  {
+    "id": "university-of-georgia|GSU",
+    "name": "Department of GSU",
+    "university_id": "univ-university-of-georgia",
+    "code": "GSU",
+    "original_ids": []
+  },
+  {
+    "id": "university-of-georgia|UNG",
+    "name": "Department of UNG",
+    "university_id": "univ-university-of-georgia",
+    "code": "UNG",
+    "original_ids": []
+  },
+  {
+    "id": "university-of-georgia|INFO",
+    "name": "Department of INFO",
+    "university_id": "univ-university-of-georgia",
+    "code": "INFO",
+    "original_ids": []
+  },
+  {
+    "id": "university-of-georgia|CSCI",
+    "name": "Department of CSCI",
+    "university_id": "univ-university-of-georgia",
+    "code": "CSCI",
+    "original_ids": []
+  },
+  {
+    "id": "university-of-georgia|LING",
+    "name": "Department of LING",
+    "university_id": "univ-university-of-georgia",
+    "code": "LING",
+    "original_ids": []
+  },
+  {
+    "id": "university-of-georgia|MIST",
+    "name": "Department of MIST",
+    "university_id": "univ-university-of-georgia",
+    "code": "MIST",
+    "original_ids": []
+  },
+  {
+    "id": "university-of-georgia|ARTI",
+    "name": "Department of ARTI",
+    "university_id": "univ-university-of-georgia",
+    "code": "ARTI",
+    "original_ids": []
+  },
+  {
+    "id": "university-of-georgia|PHIL",
+    "name": "Department of PHIL",
+    "university_id": "univ-university-of-georgia",
+    "code": "PHIL",
+    "original_ids": []
+  },
+  {
+    "id": "university-of-georgia|CAES",
+    "name": "Department of CAES",
+    "university_id": "univ-university-of-georgia",
+    "code": "CAES",
+    "original_ids": []
+  },
+  {
+    "id": "university-of-georgia|GRSC",
+    "name": "Department of GRSC",
+    "university_id": "univ-university-of-georgia",
+    "code": "GRSC",
+    "original_ids": []
+  },
+  {
+    "id": "university-of-georgia|CBIO",
+    "name": "Department of CBIO",
+    "university_id": "univ-university-of-georgia",
+    "code": "CBIO",
+    "original_ids": []
+  },
+  {
+    "id": "university-of-georgia|GENE",
+    "name": "Department of GENE",
+    "university_id": "univ-university-of-georgia",
+    "code": "GENE",
+    "original_ids": []
+  },
+  {
+    "id": "university-of-georgia|PHAR",
+    "name": "Department of PHAR",
+    "university_id": "univ-university-of-georgia",
+    "code": "PHAR",
+    "original_ids": []
+  },
+  {
+    "id": "university-of-georgia|PLAN",
+    "name": "Department of PLAN",
+    "university_id": "univ-university-of-georgia",
+    "code": "PLAN",
+    "original_ids": []
+  },
+  {
+    "id": "university-of-georgia|11",
+    "name": "Department of 11",
+    "university_id": "univ-university-of-georgia",
+    "code": "11",
+    "original_ids": []
+  },
+  {
+    "id": "university-of-georgia|01",
+    "name": "Department of 01",
+    "university_id": "univ-university-of-georgia",
+    "code": "01",
+    "original_ids": []
+  },
+  {
+    "id": "university-of-georgia|GEN",
+    "name": "Department of GEN",
+    "university_id": "univ-university-of-georgia",
+    "code": "GEN",
+    "original_ids": []
+  },
+  {
+    "id": "ohio-state-university|STAT",
+    "name": "Department of STAT",
+    "university_id": "univ-ohio-state-university",
+    "code": "STAT",
+    "original_ids": []
+  },
+  {
+    "id": "ohio-state-university|ENR",
+    "name": "Department of ENR",
+    "university_id": "univ-ohio-state-university",
+    "code": "ENR",
+    "original_ids": []
+  },
+  {
+    "id": "ohio-state-university|GEOG",
+    "name": "Department of GEOG",
+    "university_id": "univ-ohio-state-university",
+    "code": "GEOG",
+    "original_ids": []
+  },
+  {
+    "id": "ohio-state-university|MATH",
+    "name": "Department of MATH",
+    "university_id": "univ-ohio-state-university",
+    "code": "MATH",
+    "original_ids": []
+  },
+  {
+    "id": "ohio-state-university|CSE",
+    "name": "Department of CSE",
+    "university_id": "univ-ohio-state-university",
+    "code": "CSE",
+    "original_ids": []
+  },
+  {
+    "id": "ohio-state-university|ISE",
+    "name": "Department of ISE",
+    "university_id": "univ-ohio-state-university",
+    "code": "ISE",
+    "original_ids": []
+  },
+  {
+    "id": "ohio-state-university|PHIL",
+    "name": "Department of PHIL",
+    "university_id": "univ-ohio-state-university",
+    "code": "PHIL",
+    "original_ids": []
+  },
+  {
+    "id": "ohio-state-university|GEN",
+    "name": "Department of GEN",
+    "university_id": "univ-ohio-state-university",
+    "code": "GEN",
+    "original_ids": []
+  },
+  {
+    "id": "iowa-state|FOR",
+    "name": "Department of FOR",
+    "university_id": "univ-iowa-state",
+    "code": "FOR",
+    "original_ids": []
+  },
+  {
+    "id": "iowa-state|STAT",
+    "name": "Department of STAT",
+    "university_id": "univ-iowa-state",
+    "code": "STAT",
+    "original_ids": []
+  },
+  {
+    "id": "iowa-state|MATH",
+    "name": "Department of MATH",
+    "university_id": "univ-iowa-state",
+    "code": "MATH",
+    "original_ids": []
+  },
+  {
+    "id": "iowa-state|NREM",
+    "name": "Department of NREM",
+    "university_id": "univ-iowa-state",
+    "code": "NREM",
+    "original_ids": []
+  },
+  {
+    "id": "iowa-state|DS",
+    "name": "Department of DS",
+    "university_id": "univ-iowa-state",
+    "code": "DS",
+    "original_ids": []
+  },
+  {
+    "id": "iowa-state|COMS",
+    "name": "Department of COMS",
+    "university_id": "univ-iowa-state",
+    "code": "COMS",
+    "original_ids": []
+  },
+  {
+    "id": "iowa-state|CPRE",
+    "name": "Department of CPRE",
+    "university_id": "univ-iowa-state",
+    "code": "CPRE",
+    "original_ids": []
+  },
+  {
+    "id": "iowa-state|EE",
+    "name": "Department of EE",
+    "university_id": "univ-iowa-state",
+    "code": "EE",
+    "original_ids": []
+  },
+  {
+    "id": "iowa-state|IE",
+    "name": "Department of IE",
+    "university_id": "univ-iowa-state",
+    "code": "IE",
+    "original_ids": []
+  },
+  {
+    "id": "iowa-state|PHIL",
+    "name": "Department of PHIL",
+    "university_id": "univ-iowa-state",
+    "code": "PHIL",
+    "original_ids": []
+  },
+  {
+    "id": "iowa-state|GEN",
+    "name": "Department of GEN",
+    "university_id": "univ-iowa-state",
+    "code": "GEN",
+    "original_ids": []
+  },
+  {
+    "id": "purdue-university|STAT",
+    "name": "Department of STAT",
+    "university_id": "univ-purdue-university",
+    "code": "STAT",
+    "original_ids": []
+  },
+  {
+    "id": "purdue-university|FNR",
+    "name": "Department of FNR",
+    "university_id": "univ-purdue-university",
+    "code": "FNR",
+    "original_ids": []
+  },
+  {
+    "id": "purdue-university|CS",
+    "name": "Department of CS",
+    "university_id": "univ-purdue-university",
+    "code": "CS",
+    "original_ids": []
+  },
+  {
+    "id": "purdue-university|ME",
+    "name": "Department of ME",
+    "university_id": "univ-purdue-university",
+    "code": "ME",
+    "original_ids": []
+  },
+  {
+    "id": "purdue-university|CE",
+    "name": "Department of CE",
+    "university_id": "univ-purdue-university",
+    "code": "CE",
+    "original_ids": []
+  },
+  {
+    "id": "purdue-university|MA",
+    "name": "Department of MA",
+    "university_id": "univ-purdue-university",
+    "code": "MA",
+    "original_ids": []
+  },
+  {
+    "id": "purdue-university|PSY",
+    "name": "Department of PSY",
+    "university_id": "univ-purdue-university",
+    "code": "PSY",
+    "original_ids": []
+  },
+  {
+    "id": "purdue-university|PHIL",
+    "name": "Department of PHIL",
+    "university_id": "univ-purdue-university",
+    "code": "PHIL",
+    "original_ids": []
+  },
+  {
+    "id": "purdue-university|ILS",
+    "name": "Department of ILS",
+    "university_id": "univ-purdue-university",
+    "code": "ILS",
+    "original_ids": []
+  },
+  {
+    "id": "purdue-university|SP",
+    "name": "Department of SP",
+    "university_id": "univ-purdue-university",
+    "code": "SP",
+    "original_ids": []
+  },
+  {
+    "id": "purdue-university|ECE",
+    "name": "Department of ECE",
+    "university_id": "univ-purdue-university",
+    "code": "ECE",
+    "original_ids": []
+  },
+  {
+    "id": "purdue-university|GEN",
+    "name": "Department of GEN",
+    "university_id": "univ-purdue-university",
+    "code": "GEN",
+    "original_ids": []
+  },
+  {
+    "id": "virginia-tech|GEOG",
+    "name": "Department of GEOG",
+    "university_id": "univ-virginia-tech",
+    "code": "GEOG",
+    "original_ids": []
+  },
+  {
+    "id": "virginia-tech|FREC",
+    "name": "Department of FREC",
+    "university_id": "univ-virginia-tech",
+    "code": "FREC",
+    "original_ids": []
+  },
+  {
+    "id": "virginia-tech|NR",
+    "name": "Department of NR",
+    "university_id": "univ-virginia-tech",
+    "code": "NR",
+    "original_ids": []
+  },
+  {
+    "id": "virginia-tech|FIW",
+    "name": "Department of FIW",
+    "university_id": "univ-virginia-tech",
+    "code": "FIW",
+    "original_ids": []
+  },
+  {
+    "id": "virginia-tech|STAT",
+    "name": "Department of STAT",
+    "university_id": "univ-virginia-tech",
+    "code": "STAT",
+    "original_ids": []
+  },
+  {
+    "id": "virginia-tech|MATH",
+    "name": "Department of MATH",
+    "university_id": "univ-virginia-tech",
+    "code": "MATH",
+    "original_ids": []
+  },
+  {
+    "id": "virginia-tech|CS",
+    "name": "Department of CS",
+    "university_id": "univ-virginia-tech",
+    "code": "CS",
+    "original_ids": []
+  },
+  {
+    "id": "virginia-tech|BIT",
+    "name": "Department of BIT",
+    "university_id": "univ-virginia-tech",
+    "code": "BIT",
+    "original_ids": []
+  },
+  {
+    "id": "virginia-tech|ECE",
+    "name": "Department of ECE",
+    "university_id": "univ-virginia-tech",
+    "code": "ECE",
+    "original_ids": []
+  },
+  {
+    "id": "virginia-tech|CMDA",
+    "name": "Department of CMDA",
+    "university_id": "univ-virginia-tech",
+    "code": "CMDA",
+    "original_ids": []
+  },
+  {
+    "id": "virginia-tech|GEN",
+    "name": "Department of GEN",
+    "university_id": "univ-virginia-tech",
+    "code": "GEN",
+    "original_ids": []
+  },
+  {
+    "id": "university-of-minnesota|FNRM",
+    "name": "Department of FNRM",
+    "university_id": "univ-university-of-minnesota",
+    "code": "FNRM",
+    "original_ids": []
+  },
+  {
+    "id": "university-of-minnesota|ESPM",
+    "name": "Department of ESPM",
+    "university_id": "univ-university-of-minnesota",
+    "code": "ESPM",
+    "original_ids": []
+  },
+  {
+    "id": "university-of-minnesota|CEGE",
+    "name": "Department of CEGE",
+    "university_id": "univ-university-of-minnesota",
+    "code": "CEGE",
+    "original_ids": []
+  },
+  {
+    "id": "university-of-minnesota|NR",
+    "name": "Department of NR",
+    "university_id": "univ-university-of-minnesota",
+    "code": "NR",
+    "original_ids": []
+  },
+  {
+    "id": "university-of-minnesota|PUBH",
+    "name": "Department of PUBH",
+    "university_id": "univ-university-of-minnesota",
+    "code": "PUBH",
+    "original_ids": []
+  },
+  {
+    "id": "university-of-minnesota|CSCI",
+    "name": "Department of CSCI",
+    "university_id": "univ-university-of-minnesota",
+    "code": "CSCI",
+    "original_ids": []
+  },
+  {
+    "id": "university-of-minnesota|GEN",
+    "name": "Department of GEN",
+    "university_id": "univ-university-of-minnesota",
+    "code": "GEN",
+    "original_ids": []
+  },
+  {
+    "id": "university-of-arkansas-at-monticello|GEOS",
+    "name": "Department of Geospatial Science",
+    "university_id": "univ-university-of-arkansas-at-monticello",
+    "code": "GEOS",
+    "original_ids": []
+  },
+  {
+    "id": "university-of-arkansas-at-monticello|NRM",
+    "name": "Department of Natural Resources Management",
+    "university_id": "univ-university-of-arkansas-at-monticello",
+    "code": "NRM",
+    "original_ids": []
+  },
+  {
+    "id": "university-of-arkansas-at-monticello|GIS",
+    "name": "Department of Geographic Information Systems",
+    "university_id": "univ-university-of-arkansas-at-monticello",
+    "code": "GIS",
+    "original_ids": []
+  },
+  {
+    "id": "university-of-arkansas-at-monticello|SAF",
+    "name": "Department of Forestry (SAF-accredited)",
+    "university_id": "univ-university-of-arkansas-at-monticello",
+    "code": "SAF",
+    "original_ids": []
+  },
+  {
+    "id": "university-of-arkansas-at-monticello|GEN",
+    "name": "Department of General Studies",
+    "university_id": "univ-university-of-arkansas-at-monticello",
+    "code": "GEN",
+    "original_ids": []
+  },
+  {
+    "id": "university-of-new-hampshire|NR",
+    "name": "Department of NR",
+    "university_id": "univ-university-of-new-hampshire",
+    "code": "NR",
+    "original_ids": []
+  },
+  {
+    "id": "university-of-new-hampshire|BIOL",
+    "name": "Department of BIOL",
+    "university_id": "univ-university-of-new-hampshire",
+    "code": "BIOL",
+    "original_ids": []
+  },
+  {
+    "id": "university-of-new-hampshire|MATH",
+    "name": "Department of MATH",
+    "university_id": "univ-university-of-new-hampshire",
+    "code": "MATH",
+    "original_ids": []
+  },
+  {
+    "id": "university-of-new-hampshire|CEE",
+    "name": "Department of CEE",
+    "university_id": "univ-university-of-new-hampshire",
+    "code": "CEE",
+    "original_ids": []
+  },
+  {
+    "id": "university-of-new-hampshire|ESCI",
+    "name": "Department of ESCI",
+    "university_id": "univ-university-of-new-hampshire",
+    "code": "ESCI",
+    "original_ids": []
+  },
+  {
+    "id": "university-of-new-hampshire|COMP",
+    "name": "Department of COMP",
+    "university_id": "univ-university-of-new-hampshire",
+    "code": "COMP",
+    "original_ids": []
+  },
+  {
+    "id": "university-of-new-hampshire|CS",
+    "name": "Department of CS",
+    "university_id": "univ-university-of-new-hampshire",
+    "code": "CS",
+    "original_ids": []
+  },
+  {
+    "id": "university-of-new-hampshire|IAM",
+    "name": "Department of IAM",
+    "university_id": "univ-university-of-new-hampshire",
+    "code": "IAM",
+    "original_ids": []
+  },
+  {
+    "id": "university-of-new-hampshire|DATA",
+    "name": "Department of DATA",
+    "university_id": "univ-university-of-new-hampshire",
+    "code": "DATA",
+    "original_ids": []
+  },
+  {
+    "id": "university-of-new-hampshire|GRAD",
+    "name": "Department of GRAD",
+    "university_id": "univ-university-of-new-hampshire",
+    "code": "GRAD",
+    "original_ids": []
+  },
+  {
+    "id": "university-of-new-hampshire|UNH",
+    "name": "Department of UNH",
+    "university_id": "univ-university-of-new-hampshire",
+    "code": "UNH",
+    "original_ids": []
+  },
+  {
+    "id": "university-of-new-hampshire|GEN",
+    "name": "Department of GEN",
+    "university_id": "univ-university-of-new-hampshire",
+    "code": "GEN",
+    "original_ids": []
+  },
+  {
+    "id": "auburn-university|GEN",
+    "name": "Department of GEN",
+    "university_id": "univ-auburn-university",
+    "code": "GEN",
+    "original_ids": []
+  },
+  {
+    "id": "cal-poly-humboldt|GSP",
+    "name": "Department of GSP",
+    "university_id": "univ-cal-poly-humboldt",
+    "code": "GSP",
+    "original_ids": []
+  },
+  {
+    "id": "cal-poly-humboldt|FOR",
+    "name": "Department of FOR",
+    "university_id": "univ-cal-poly-humboldt",
+    "code": "FOR",
+    "original_ids": []
+  },
+  {
+    "id": "cal-poly-humboldt|STAT",
+    "name": "Department of STAT",
+    "university_id": "univ-cal-poly-humboldt",
+    "code": "STAT",
+    "original_ids": []
+  },
+  {
+    "id": "cal-poly-humboldt|FISH",
+    "name": "Department of FISH",
+    "university_id": "univ-cal-poly-humboldt",
+    "code": "FISH",
+    "original_ids": []
+  },
+  {
+    "id": "cal-poly-humboldt|ESM",
+    "name": "Department of ESM",
+    "university_id": "univ-cal-poly-humboldt",
+    "code": "ESM",
+    "original_ids": []
+  },
+  {
+    "id": "cal-poly-humboldt|ENGR",
+    "name": "Department of ENGR",
+    "university_id": "univ-cal-poly-humboldt",
+    "code": "ENGR",
+    "original_ids": []
+  },
+  {
+    "id": "cal-poly-humboldt|WLDF",
+    "name": "Department of WLDF",
+    "university_id": "univ-cal-poly-humboldt",
+    "code": "WLDF",
+    "original_ids": []
+  },
+  {
+    "id": "cal-poly-humboldt|CS",
+    "name": "Department of CS",
+    "university_id": "univ-cal-poly-humboldt",
+    "code": "CS",
+    "original_ids": []
+  },
+  {
+    "id": "cal-poly-humboldt|DATA",
+    "name": "Department of DATA",
+    "university_id": "univ-cal-poly-humboldt",
+    "code": "DATA",
+    "original_ids": []
+  },
+  {
+    "id": "cal-poly-humboldt|MATH",
+    "name": "Department of MATH",
+    "university_id": "univ-cal-poly-humboldt",
+    "code": "MATH",
+    "original_ids": []
+  },
+  {
+    "id": "cal-poly-humboldt|WSHD",
+    "name": "Department of WSHD",
+    "university_id": "univ-cal-poly-humboldt",
+    "code": "WSHD",
+    "original_ids": []
+  },
+  {
+    "id": "cal-poly-humboldt|BOT",
+    "name": "Department of BOT",
+    "university_id": "univ-cal-poly-humboldt",
+    "code": "BOT",
+    "original_ids": []
+  },
+  {
+    "id": "cal-poly-humboldt|BIOL",
+    "name": "Department of BIOL",
+    "university_id": "univ-cal-poly-humboldt",
+    "code": "BIOL",
+    "original_ids": []
+  },
+  {
+    "id": "cal-poly-humboldt|NR",
+    "name": "Department of NR",
+    "university_id": "univ-cal-poly-humboldt",
+    "code": "NR",
+    "original_ids": []
+  },
+  {
+    "id": "cal-poly-humboldt|GEN",
+    "name": "Department of GEN",
+    "university_id": "univ-cal-poly-humboldt",
+    "code": "GEN",
+    "original_ids": []
+  },
+  {
+    "id": "michigan-state-university|MSU",
+    "name": "Department of MSU",
+    "university_id": "univ-michigan-state-university",
+    "code": "MSU",
+    "original_ids": []
+  },
+  {
+    "id": "michigan-state-university|FCCP",
+    "name": "Department of FCCP",
+    "university_id": "univ-michigan-state-university",
+    "code": "FCCP",
+    "original_ids": []
+  },
+  {
+    "id": "michigan-state-university|STT",
+    "name": "Department of STT",
+    "university_id": "univ-michigan-state-university",
+    "code": "STT",
+    "original_ids": []
+  },
+  {
+    "id": "michigan-state-university|CMSE",
+    "name": "Department of CMSE",
+    "university_id": "univ-michigan-state-university",
+    "code": "CMSE",
+    "original_ids": []
+  },
+  {
+    "id": "michigan-state-university|MTH",
+    "name": "Department of MTH",
+    "university_id": "univ-michigan-state-university",
+    "code": "MTH",
+    "original_ids": []
+  },
+  {
+    "id": "michigan-state-university|COMS",
+    "name": "Department of COMS",
+    "university_id": "univ-michigan-state-university",
+    "code": "COMS",
+    "original_ids": []
+  },
+  {
+    "id": "michigan-state-university|CSE",
+    "name": "Department of CSE",
+    "university_id": "univ-michigan-state-university",
+    "code": "CSE",
+    "original_ids": []
+  },
+  {
+    "id": "michigan-state-university|FOR",
+    "name": "Department of FOR",
+    "university_id": "univ-michigan-state-university",
+    "code": "FOR",
+    "original_ids": []
+  },
+  {
+    "id": "michigan-state-university|PHIL",
+    "name": "Department of PHIL",
+    "university_id": "univ-michigan-state-university",
+    "code": "PHIL",
+    "original_ids": []
+  },
+  {
+    "id": "michigan-state-university|BE",
+    "name": "Department of BE",
+    "university_id": "univ-michigan-state-university",
+    "code": "BE",
+    "original_ids": []
+  },
+  {
+    "id": "michigan-state-university|CPS",
+    "name": "Department of CPS",
+    "university_id": "univ-michigan-state-university",
+    "code": "CPS",
+    "original_ids": []
+  },
+  {
+    "id": "michigan-state-university|GEN",
+    "name": "Department of GEN",
+    "university_id": "univ-michigan-state-university",
+    "code": "GEN",
+    "original_ids": []
+  },
+  {
+    "id": "paul-smith-s-college-of-arts-and-sciences|FOR",
+    "name": "Department of FOR",
+    "university_id": "univ-paul-smiths-college-of-arts-and-sciences",
+    "code": "FOR",
+    "original_ids": []
+  },
+  {
+    "id": "paul-smith-s-college-of-arts-and-sciences|FWS",
+    "name": "Department of FWS",
+    "university_id": "univ-paul-smiths-college-of-arts-and-sciences",
+    "code": "FWS",
+    "original_ids": []
+  },
+  {
+    "id": "paul-smith-s-college-of-arts-and-sciences|GIS",
+    "name": "Department of GIS",
+    "university_id": "univ-paul-smiths-college-of-arts-and-sciences",
+    "code": "GIS",
+    "original_ids": []
+  },
+  {
+    "id": "paul-smith-s-college-of-arts-and-sciences|BIO",
+    "name": "Department of BIO",
+    "university_id": "univ-paul-smiths-college-of-arts-and-sciences",
+    "code": "BIO",
+    "original_ids": []
+  },
+  {
+    "id": "paul-smith-s-college-of-arts-and-sciences|ECN",
+    "name": "Department of ECN",
+    "university_id": "univ-paul-smiths-college-of-arts-and-sciences",
+    "code": "ECN",
+    "original_ids": []
+  },
+  {
+    "id": "paul-smith-s-college-of-arts-and-sciences|SRV",
+    "name": "Department of SRV",
+    "university_id": "univ-paul-smiths-college-of-arts-and-sciences",
+    "code": "SRV",
+    "original_ids": []
+  },
+  {
+    "id": "paul-smith-s-college-of-arts-and-sciences|MAT",
+    "name": "Department of MAT",
+    "university_id": "univ-paul-smiths-college-of-arts-and-sciences",
+    "code": "MAT",
+    "original_ids": []
+  },
+  {
+    "id": "paul-smith-s-college-of-arts-and-sciences|GEN",
+    "name": "Department of GEN",
+    "university_id": "univ-paul-smiths-college-of-arts-and-sciences",
+    "code": "GEN",
+    "original_ids": []
+  },
+  {
+    "id": "washington-state-university|SCI",
+    "name": "Department of SCI",
+    "university_id": "univ-washington-state-university",
+    "code": "SCI",
+    "original_ids": []
+  },
+  {
+    "id": "washington-state-university|STAT",
+    "name": "Department of STAT",
+    "university_id": "univ-washington-state-university",
+    "code": "STAT",
+    "original_ids": []
+  },
+  {
+    "id": "washington-state-university|SOE",
+    "name": "Department of SOE",
+    "university_id": "univ-washington-state-university",
+    "code": "SOE",
+    "original_ids": []
+  },
+  {
+    "id": "washington-state-university|DATA",
+    "name": "Department of DATA",
+    "university_id": "univ-washington-state-university",
+    "code": "DATA",
+    "original_ids": []
+  },
+  {
+    "id": "washington-state-university|EE",
+    "name": "Department of EE",
+    "university_id": "univ-washington-state-university",
+    "code": "EE",
+    "original_ids": []
+  },
+  {
+    "id": "washington-state-university|CS",
+    "name": "Department of CS",
+    "university_id": "univ-washington-state-university",
+    "code": "CS",
+    "original_ids": []
+  },
+  {
+    "id": "washington-state-university|MATH",
+    "name": "Department of MATH",
+    "university_id": "univ-washington-state-university",
+    "code": "MATH",
+    "original_ids": []
+  },
+  {
+    "id": "washington-state-university|CPTS",
+    "name": "Department of CPTS",
+    "university_id": "univ-washington-state-university",
+    "code": "CPTS",
+    "original_ids": []
+  },
+  {
+    "id": "washington-state-university|GEN",
+    "name": "Department of GEN",
+    "university_id": "univ-washington-state-university",
+    "code": "GEN",
+    "original_ids": []
+  },
+  {
+    "id": "stephen-f-austin-state-university|GISC",
+    "name": "Department of Geospatial Science (GISC)",
+    "university_id": "univ-stephen-f-austin-state-university",
+    "code": "GISC",
+    "original_ids": []
+  },
+  {
+    "id": "stephen-f-austin-state-university|GIS",
+    "name": "Department of Geographic Information Science (GIS)",
+    "university_id": "univ-stephen-f-austin-state-university",
+    "code": "GIS",
+    "original_ids": []
+  },
+  {
+    "id": "stephen-f-austin-state-university|FORS",
+    "name": "Department of Forest Science (FORS)",
+    "university_id": "univ-stephen-f-austin-state-university",
+    "code": "FORS",
+    "original_ids": []
+  },
+  {
+    "id": "stephen-f-austin-state-university|ENVR",
+    "name": "Department of Environmental Science (ENVR)",
+    "university_id": "univ-stephen-f-austin-state-university",
+    "code": "ENVR",
+    "original_ids": []
+  },
+  {
+    "id": "stephen-f-austin-state-university|STAT",
+    "name": "Department of Statistics (STAT)",
+    "university_id": "univ-stephen-f-austin-state-university",
+    "code": "STAT",
+    "original_ids": []
+  },
+  {
+    "id": "stephen-f-austin-state-university|SAF",
+    "name": "Department of Society of American Foresters (SAF)",
+    "university_id": "univ-stephen-f-austin-state-university",
+    "code": "SAF",
+    "original_ids": []
+  },
+  {
+    "id": "stephen-f-austin-state-university|GEN",
+    "name": "Department of General Studies (GEN)",
+    "university_id": "univ-stephen-f-austin-state-university",
+    "code": "GEN",
+    "original_ids": []
+  },
+  {
+    "id": "dept:univ-university-of-british-columbia:forest-resources-management",
+    "name": "Department of Forest Resources Management",
+    "university_id": "univ-university-of-british-columbia"
+  },
+  {
+    "id": "dept:univ-oklahoma-state-university:natural-resource-ecology-management",
+    "name": "Department of Natural Resource Ecology and Management",
+    "code": "NREM",
+    "university_id": "univ-oklahoma-state-university"
+  },
+  {
+    "id": "dept:university-of-british-columbia:department-of-forest-and-conservation-sciences",
+    "name": "Department of Forest and Conservation Sciences",
+    "university_id": "univ-university-of-british-columbia",
+    "code": "FCS",
+    "original_ids": []
+  },
+  {
+    "id": "dept:university-of-british-columbia:department-of-wood-science",
+    "name": "Department of Wood Science",
+    "university_id": "univ-university-of-british-columbia",
+    "code": "WS",
+    "original_ids": []
+  }
+]

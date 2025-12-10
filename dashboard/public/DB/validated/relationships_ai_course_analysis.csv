@@ -1,0 +1,14 @@
+course_id,university_id,department_id,ai_related,ai_tags,status,offered_by_forestry_unit,cross_listed,title
+course:univ-cal-poly-san-luis-obispo:BRAE:345,univ-cal-poly-san-luis-obispo,dept:cal-poly-san-luis-obispo:college-of-engineering,True,"['Remote Sensing']",unknown,False,True,Aerial Photogrammetry and Remote Sensing
+course:univ-cal-poly-san-luis-obispo:GEOG:218,univ-cal-poly-san-luis-obispo,dept:cal-poly-san-luis-obispo:college-of-engineering,True,"['GIS']",core,False,True,Applied GIS
+course:univ-cal-poly-san-luis-obispo:NR:418,univ-cal-poly-san-luis-obispo,dept:cal-poly-san-luis-obispo:college-of-agriculture-food-and-environm,True,"['GIS']",core,True,True,Applied GIS
+course:univ-cal-poly-san-luis-obispo:CSC:480,univ-cal-poly-san-luis-obispo,dept:cal-poly-san-luis-obispo:college-of-engineering,True,"['AI']",elective,False,False,Artificial Intelligence
+course:univ-cal-poly-san-luis-obispo:CSC:481,univ-cal-poly-san-luis-obispo,dept:cal-poly-san-luis-obispo:college-of-engineering,True,,core,False,False,Knowledge Based Systems
+course:univ-cal-poly-san-luis-obispo:CSC:587,univ-cal-poly-san-luis-obispo,dept:cal-poly-san-luis-obispo:college-of-engineering,True,"['AI']",elective,False,False,Deep Learning
+course:univ-university-of-missouri:geography:3040,univ-university-of-missouri,dept:university-of-missouri:geography,True,"['GIS']",unknown,False,False,Geographic Information Systems GIS
+course:univ-university-of-missouri:geography:3830,univ-university-of-missouri,dept:university-of-missouri:geography,True,"['Remote Sensing']",elective,False,False,Remote Sensing
+course:univ-university-of-missouri:forestry:4360,univ-university-of-missouri,dept:university-of-missouri:forestry,True,"['Remote Sensing']",required,True,False,Photogrammetry
+course:univ-northern-arizona-university:forestry:225,univ-northern-arizona-university,dept:northern-arizona-university:forestry,True,"['GIS']",core,True,False,Intro GIS
+course:univ-northern-arizona-university:forestry:425,univ-northern-arizona-university,dept:northern-arizona-university:forestry,True,"['GIS']",elective,True,True,Forest Management Applications In GIS
+course:univ-northern-arizona-university:forestry:333,univ-northern-arizona-university,dept:northern-arizona-university:forestry,True,"['GIS']",required,True,True,Spatial Technologies In Forestry
+course:univ-clemson-university:forestry:4340,univ-clemson-university,dept:clemson-university:forestry,True,"['GIS']",required,True,False,Geographic Information Systems for Natural Resources

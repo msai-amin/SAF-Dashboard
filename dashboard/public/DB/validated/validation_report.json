@@ -1,0 +1,38 @@
+{
+  "summary": {
+    "universities": 51,
+    "departments": 558,
+    "programs": 31,
+    "courses": 1190,
+    "faculty": 143,
+    "research_centers": 74,
+    "valid_relationships": 2142,
+    "invalid_relationships": 63
+  },
+  "id_formats": {
+    "universities": [
+      "univ-state-university-of-new-york-college-of-environmental-science-and-forestry",
+      "univ-oregon-state-university",
+      "univ-university-of-tennessee-knoxville",
+      "univ-state-university-of-new-york-esf",
+      "univ-southern-university-aandm-college"
+    ],
+    "departments": [
+      "colorado-state-university|NRRT",
+      "university-of-georgia|BIOS",
+      "cal-poly-humboldt|BOT",
+      "dept:clemson-university:geography",
+      "university-of-washington|CSE"
+    ],
+    "programs": [
+      "prog:louisiana-tech:--",
+      "prog:university-of-kentucky:--",
+      "prog:university-of-montana:--",
+      "prog:duke-university:--",
+      "prog:university-of-florida:--"
+    ]
+  },
+  "issues": [
+    "Found 63 invalid relationships"
+  ]
+}

@@ -1,0 +1,13 @@
+source_id,target_id,relationship_type,properties
+prog:cal-poly-humboldt:--,dept:cal-poly-humboldt:department-of-forestry-fire-and-rangeland,offered_by,"{""degree_level"": ""bachelor"""
+prog:colorado-state-university:--,dept:colorado-state-university:department-of-forest-and-rangeland-stew,offered_by,"{""degree_level"": ""bachelor"""
+prog:duke-university:--,dept:duke-university:nicholas-school-of-the-environment,offered_by,"{""degree_level"": ""unknown"""
+prog:state-university-of-new-york--esf:--,dept:state-university-of-new-york-college-of-environmental-science-and-forestry:department-of-sustainable-resources-manage,offered_by,"{""degree_level"": ""bachelor"""
+prog:university-of-montana:--,dept:university-of-montana:w-a-franke-college-of-forestry-and-conser,offered_by,"{""degree_level"": ""bachelor"""
+prog:university-of-washington:--,dept:university-of-washington:school-of-environmental-and-forest-scien,offered_by,"{""degree_level"": ""unknown"""
+prog:university-of-wisconsin-stevens-point:--,dept:university-of-wisconsin-stevens-point:college-of-natural-resources,offered_by,"{""degree_level"": ""bachelor"""
+prog:university-of-idaho:--,dept:university-of-idaho:college-of-engineering,offered_by,"{""degree_level"": ""bachelor"""
+prog:university-of-idaho:--,dept:university-of-idaho:college-of-natural-resources,offered_by,"{""degree_level"": ""bachelor"""
+prog:university-of-idaho:--,dept:university-of-idaho:college-of-engineering,offered_by,"{""degree_level"": ""unknown"""
+prog:university-of-idaho:--,dept:university-of-idaho:college-of-natural-resources,offered_by,"{""degree_level"": ""unknown"""
+prog:university-of-missouri:--,dept:university-of-missouri:geography,offered_by,"{""degree_level"": ""unknown"""

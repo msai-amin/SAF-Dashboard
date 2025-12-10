@@ -1,0 +1,38 @@
+{
+  "summary": {
+    "universities": 51,
+    "departments": 558,
+    "programs": 31,
+    "courses": 1190,
+    "faculty": 143,
+    "research_centers": 74,
+    "valid_relationships": 2142,
+    "invalid_relationships": 63
+  },
+  "id_formats": {
+    "universities": [
+      "univ-louisiana-tech",
+      "univ-university-of-british-columbia",
+      "univ-louisiana-state-university",
+      "univ-state-university-of-new-york-esf",
+      "univ-university-of-tennessee-knoxville"
+    ],
+    "departments": [
+      "stephen-f-austin-state-university|STAT",
+      "pennsylvania-state-university|GEN",
+      "university-of-maine|ERS",
+      "university-of-georgia|ECOL",
+      "abraham-baldwin-agricultural-college|FRSC"
+    ],
+    "programs": [
+      "prog:paul-smiths-college-of-arts-and-sciences:alone-forestry-phd--research-often-field-based-limited-evidence-of-computational-modeling-or-ds-integration",
+      "prog:rutgers-university:--",
+      "prog:paul-smiths-college-of-arts-and-sciences:--",
+      "prog:university-of-new-hampshire:--",
+      "prog:mississippi-state-university:--"
+    ]
+  },
+  "issues": [
+    "Found 63 invalid relationships"
+  ]
+}
